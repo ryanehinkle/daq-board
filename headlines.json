@@ -1,7 +1,22 @@
 {
   "source": "ESPN league news feeds",
-  "refreshedAt": "2026-11-29T02:22:27Z",
+  "refreshedAt": "2026-11-29T10:44:51Z",
   "items": [
+    {
+      "league": "NHL",
+      "headline": "Connor Hellebuyck finally faces Jets for first time, backstops Devils' 2-1 win",
+      "href": "/nhl/story/_/id/50628980/hellebuyck-faces-jets-first-backstops-devils-win"
+    },
+    {
+      "league": "NHL",
+      "headline": "Which NHL coaches have the most wins in history?",
+      "href": "/nhl/story/_/id/48431082/which-nhl-coaches-most-wins-history"
+    },
+    {
+      "league": "NBA",
+      "headline": "Wizards fire head coach Brian Keefe after latest blowout loss",
+      "href": "/nba/story/_/id/50629103/wizards-fire-head-coach-brian-keefe-sources-say"
+    },
     {
       "league": "MLB",
       "headline": "Sources: Mets extend OF Carson Benge on 8-year, $130M deal",
@@ -11,11 +26,6 @@
       "league": "MLB",
       "headline": "2026-27 MLB free agency, trade grades: Offseason analysis",
       "href": "/mlb/story/_/id/50473334/2026-27-offseason-free-agency-trade-grades"
-    },
-    {
-      "league": "NHL",
-      "headline": "Flyers' Michkov out with illness, delaying return after benching",
-      "href": "/nhl/story/_/id/50627752/michkov-illness-delaying-return-flyers-lineup-benching"
     },
     {
       "league": "MLB",
@@ -31,11 +41,6 @@
       "league": "MLB",
       "headline": "Sources: White Sox, first-time All-Star Nick Martinez agree to 2-year, $44M deal",
       "href": "/mlb/story/_/id/50624714/sources-nick-martinez-white-sox-reach-2-year-44m-deal"
-    },
-    {
-      "league": "NBA",
-      "headline": "Sixers' Joel Embiid, LeBron James, Jaylen Brown all out against Rockets",
-      "href": "/nba/story/_/id/50619298/source-sixers-joel-embiid-lebron-james-jaylen-brown-all-rockets"
     },
     {
       "league": "NFL",
@@ -56,11 +61,6 @@
       "league": "NFL",
       "headline": "Falcons release Tua Tagovailoa, ending veteran QB's brief Atlanta stint",
       "href": "/nfl/story/_/id/50623183/sources-falcons-agree-part-ways-qb-tua-tagovailoa"
-    },
-    {
-      "league": "NHL",
-      "headline": "Maple Leafs' Chris Tanev injured in collision vs. Bruins, placed on IR",
-      "href": "/nhl/story/_/id/50622164/maple-leafs-place-chris-tanev-injured-reserve"
     },
     {
       "league": "NFL",
