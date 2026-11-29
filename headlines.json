@@ -1,16 +1,41 @@
 {
   "source": "ESPN league news feeds",
-  "refreshedAt": "2026-11-28T21:22:04Z",
+  "refreshedAt": "2026-11-29T02:22:27Z",
   "items": [
     {
-      "league": "NBA",
-      "headline": "Sixers' Joel Embiid, LeBron James, Jaylen Brown all out against Rockets",
-      "href": "/nba/story/_/id/50619298/source-sixers-joel-embiid-lebron-james-jaylen-brown-all-rockets"
+      "league": "MLB",
+      "headline": "Sources: Mets extend OF Carson Benge on 8-year, $130M deal",
+      "href": "/mlb/story/_/id/50626450/sources-mets-extend-carson-benge-8-year-130m-deal"
+    },
+    {
+      "league": "MLB",
+      "headline": "2026-27 MLB free agency, trade grades: Offseason analysis",
+      "href": "/mlb/story/_/id/50473334/2026-27-offseason-free-agency-trade-grades"
+    },
+    {
+      "league": "NHL",
+      "headline": "Flyers' Michkov out with illness, delaying return after benching",
+      "href": "/nhl/story/_/id/50627752/michkov-illness-delaying-return-flyers-lineup-benching"
+    },
+    {
+      "league": "MLB",
+      "headline": "Sources: Adrian Morejon, Blue Jays reach $115M contract",
+      "href": "/mlb/story/_/id/50625426/sources-adrian-morejon-blue-jays-reach-115m-contract"
+    },
+    {
+      "league": "NFL",
+      "headline": "Patriots star WR A.J. Brown placed on IR in latest setback",
+      "href": "/nfl/story/_/id/50625118/patriots-star-wr-aj-brown-placed-ir-latest-setback"
     },
     {
       "league": "MLB",
       "headline": "Sources: White Sox, first-time All-Star Nick Martinez agree to 2-year, $44M deal",
       "href": "/mlb/story/_/id/50624714/sources-nick-martinez-white-sox-reach-2-year-44m-deal"
+    },
+    {
+      "league": "NBA",
+      "headline": "Sixers' Joel Embiid, LeBron James, Jaylen Brown all out against Rockets",
+      "href": "/nba/story/_/id/50619298/source-sixers-joel-embiid-lebron-james-jaylen-brown-all-rockets"
     },
     {
       "league": "NFL",
@@ -21,11 +46,6 @@
       "league": "MLB",
       "headline": "Braves bring back trade pickups by re-signing Tyler Mahle, Mauricio Dubón",
       "href": "/mlb/story/_/id/50622711/braves-bring-back-tyler-mahle-2-year-40-million-deal"
-    },
-    {
-      "league": "MLB",
-      "headline": "2026-27 MLB free agency, trade grades: Offseason analysis",
-      "href": "/mlb/story/_/id/50473334/2026-27-offseason-free-agency-trade-grades"
     },
     {
       "league": "NFL",
@@ -51,26 +71,6 @@
       "league": "NFL",
       "headline": "Five unsung heroes of the Bears' 6-game win streak",
       "href": "/nfl/story/_/id/50616158/bears-win-streak-tj-edwards-dillon-thieneman"
-    },
-    {
-      "league": "NFL",
-      "headline": "Bo Nix, after one of his worst games for Broncos, says 'I let the team down'",
-      "href": "/nfl/story/_/id/50617060/qb-bo-nix-says-let-team-broncos-routed-steelers"
-    },
-    {
-      "league": "MLB",
-      "headline": "Source: Cubs agree to terms with Japanese pitcher Hiromi Itoh",
-      "href": "/mlb/story/_/id/50618251/cubs-agree-terms-japanese-pitcher-hiromi-itoh"
-    },
-    {
-      "league": "MLB",
-      "headline": "Reports: Diamondbacks, RHP Kona Takahashi reach 1-year, $3 million deal",
-      "href": "/mlb/story/_/id/50616551/diamondbacks-kona-takahashi-reach-1-year-deal"
-    },
-    {
-      "league": "MLB",
-      "headline": "Pirates trade C Henry Davis to Diamondbacks, sources say",
-      "href": "/mlb/story/_/id/50613350/pirates-trade-c-henry-davis-diamondbacks-sources-say"
     }
   ]
 }
