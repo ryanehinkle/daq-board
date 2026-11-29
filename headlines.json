@@ -1,21 +1,56 @@
 {
   "source": "ESPN league news feeds",
-  "refreshedAt": "2026-11-29T10:44:51Z",
+  "refreshedAt": "2026-11-29T18:54:35Z",
   "items": [
+    {
+      "league": "MLB",
+      "headline": "Twins agree to 2-year, $17.5M contract with Sosa, sources say",
+      "href": "/mlb/story/_/id/50634680/twins-agree-2-year-175m-contract-sosa-sources-say"
+    },
+    {
+      "league": "NFL",
+      "headline": "Sources: Texans' Fisher inactive due to assault accusation in video",
+      "href": "/nfl/story/_/id/50634255/sources-texans-fisher-inactive-assault-accusation"
+    },
+    {
+      "league": "MLB",
+      "headline": "2026-27 MLB free agency, trade grades: Offseason analysis",
+      "href": "/mlb/story/_/id/50473334/2026-27-offseason-free-agency-trade-grades"
+    },
+    {
+      "league": "NFL",
+      "headline": "Bengals WR Tee Higgins inactive against Saints due to hamstring injury",
+      "href": "/nfl/story/_/id/50633582/bengals-wr-tee-higgins-inactive-due-hamstring-injury"
+    },
     {
       "league": "NHL",
       "headline": "Connor Hellebuyck finally faces Jets for first time, backstops Devils' 2-1 win",
       "href": "/nhl/story/_/id/50628980/hellebuyck-faces-jets-first-backstops-devils-win"
     },
     {
-      "league": "NHL",
-      "headline": "Which NHL coaches have the most wins in history?",
-      "href": "/nhl/story/_/id/48431082/which-nhl-coaches-most-wins-history"
+      "league": "MLB",
+      "headline": "Former Cub Imanaga agrees with Rangers on $51M deal, sources say",
+      "href": "/mlb/story/_/id/50632981/imanaga-join-rangers-pitching-staff-3-year-deal-sources-say"
     },
     {
       "league": "NBA",
-      "headline": "Wizards fire head coach Brian Keefe after latest blowout loss",
+      "headline": "Wizards fire coach Brian Keefe after latest blowout loss",
       "href": "/nba/story/_/id/50629103/wizards-fire-head-coach-brian-keefe-sources-say"
+    },
+    {
+      "league": "NFL",
+      "headline": "Sources: Commanders eye Week 14 game vs. Texans for Brandon Aiyuk debut",
+      "href": "/nfl/story/_/id/50624170/sources-commanders-eye-week-14-brandon-aiyuk-debut"
+    },
+    {
+      "league": "NFL",
+      "headline": "Patriots star WR A.J. Brown placed on IR in latest setback",
+      "href": "/nfl/story/_/id/50625118/patriots-star-wr-aj-brown-placed-ir-latest-setback"
+    },
+    {
+      "league": "NHL",
+      "headline": "Which NHL coaches have the most wins in history?",
+      "href": "/nhl/story/_/id/48431082/which-nhl-coaches-most-wins-history"
     },
     {
       "league": "MLB",
@@ -24,18 +59,8 @@
     },
     {
       "league": "MLB",
-      "headline": "2026-27 MLB free agency, trade grades: Offseason analysis",
-      "href": "/mlb/story/_/id/50473334/2026-27-offseason-free-agency-trade-grades"
-    },
-    {
-      "league": "MLB",
       "headline": "Sources: Adrian Morejon, Blue Jays reach $115M contract",
       "href": "/mlb/story/_/id/50625426/sources-adrian-morejon-blue-jays-reach-115m-contract"
-    },
-    {
-      "league": "NFL",
-      "headline": "Patriots star WR A.J. Brown placed on IR in latest setback",
-      "href": "/nfl/story/_/id/50625118/patriots-star-wr-aj-brown-placed-ir-latest-setback"
     },
     {
       "league": "MLB",
@@ -43,34 +68,9 @@
       "href": "/mlb/story/_/id/50624714/sources-nick-martinez-white-sox-reach-2-year-44m-deal"
     },
     {
-      "league": "NFL",
-      "headline": "Panthers OLB Patrick Jones II (ankle) out vs. Buccaneers",
-      "href": "/nfl/story/_/id/50623254/panthers-olb-patrick-jones-ii-ankle-vs-buccaneers"
-    },
-    {
       "league": "MLB",
       "headline": "Braves bring back trade pickups by re-signing Tyler Mahle, Mauricio Dubón",
       "href": "/mlb/story/_/id/50622711/braves-bring-back-tyler-mahle-2-year-40-million-deal"
-    },
-    {
-      "league": "NFL",
-      "headline": "Rams TE Davis Allen to IR; Tyler Higbee has chest injury",
-      "href": "/nfl/story/_/id/50622799/rams-te-davis-allen-ir-tyler-higbee-chest-injury"
-    },
-    {
-      "league": "NFL",
-      "headline": "Falcons release Tua Tagovailoa, ending veteran QB's brief Atlanta stint",
-      "href": "/nfl/story/_/id/50623183/sources-falcons-agree-part-ways-qb-tua-tagovailoa"
-    },
-    {
-      "league": "NFL",
-      "headline": "Singled out in NFL officiating video, Bears' Simmons draws false-start ire from Lions",
-      "href": "/nfl/story/_/id/50618212/singled-nfl-officiating-video-bears-simmons-draws-false-start-ire-lions"
-    },
-    {
-      "league": "NFL",
-      "headline": "Five unsung heroes of the Bears' 6-game win streak",
-      "href": "/nfl/story/_/id/50616158/bears-win-streak-tj-edwards-dillon-thieneman"
     }
   ]
 }
