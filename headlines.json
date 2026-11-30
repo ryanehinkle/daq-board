@@ -1,46 +1,36 @@
 {
   "source": "ESPN league news feeds",
-  "refreshedAt": "2026-11-30T01:03:52Z",
+  "refreshedAt": "2026-11-30T09:46:03Z",
   "items": [
     {
-      "league": "NBA",
-      "headline": "Sources: Jazz signing free agent guard Cam Thomas to 2-year deal",
-      "href": "/nba/story/_/id/50640024/sources-jazz-signing-free-agent-guard-thomas-2-year-deal"
+      "league": "MLB",
+      "headline": "Sources: Padres sign Suzuki, Bieber, Abreu while retaining King, France",
+      "href": "/mlb/story/_/id/50641289/padres-sign-suzuki-bieber-abreu-king-france-flurry"
+    },
+    {
+      "league": "NFL",
+      "headline": "Raiders QB Fernando Mendoza leads comeback vs. Browns for first win as starter",
+      "href": "/nfl/story/_/id/50642409/raiders-qb-fernando-mendoza-leads-second-half-comeback-vs-browns-first-win-starter"
     },
     {
       "league": "MLB",
-      "headline": "Sources: Adrian Morejon, Blue Jays agree to $115M contract",
-      "href": "/mlb/story/_/id/50625426/sources-adrian-morejon-blue-jays-reach-115m-contract"
+      "headline": "Sources: Giants, veteran closer Kenley Jansen reach 1-year, $9 million deal",
+      "href": "/mlb/story/_/id/50642323/san-francisco-giants-kenley-jansen-reach-1-year-deal"
     },
     {
       "league": "NFL",
-      "headline": "Bailey hurts knee after setting Jets rookie sack record but optimistic on injury",
-      "href": "/nfl/story/_/id/50639481/david-bailey-hurts-knee-setting-jets-rookie-sack-record"
-    },
-    {
-      "league": "NFL",
-      "headline": "Jaguars lose three more key players in win over Titans",
-      "href": "/nfl/story/_/id/50639379/jaguars-lose-three-more-key-players-win-titans"
-    },
-    {
-      "league": "NFL",
-      "headline": "Xavier Gipson's up-and-down NFL journey hits high with 2-TD game in Giants' win",
-      "href": "/nfl/story/_/id/50638924/xavier-gipson-sparks-giants-two-td-game-vs-colts"
-    },
-    {
-      "league": "MLB",
-      "headline": "Sources: Free agent Luis Arraez, Yankees agree to 3-year, $45M deal",
-      "href": "/mlb/story/_/id/50637818/sources-free-agent-luis-arraez-yankees-reach-deal"
+      "headline": "Deshaun Watson suffers 'significant' knee injury in closing minutes of Browns' loss",
+      "href": "/nfl/story/_/id/50641755/browns-qb-deshaun-watson-suffers-significant-leg-injury"
     },
     {
       "league": "NBA",
-      "headline": "Trail Blazers' Ja Morant returns after missing month with hamstring strain",
-      "href": "/nba/story/_/id/50637728/ja-morant-returns-missing-month-hamstring-strain"
+      "headline": "Warriors' Stephen Curry targeting Dec. 7 or 10 return from oblique injury",
+      "href": "/nba/story/_/id/50640635/warriors-stephen-curry-targeting-december-7-return-oblique-injury-vs-pelicans"
     },
     {
-      "league": "NFL",
-      "headline": "Bengals' Joe Burrow downplays potential ankle injury after win over Saints",
-      "href": "/nfl/story/_/id/50638023/bengals-joe-burrow-downplays-potential-ankle-injury-win"
+      "league": "NBA",
+      "headline": "Giannis Antetokounmpo comes off bench in win, says he needed extra warm-up time",
+      "href": "/nba/story/_/id/50641548/giannis-comes-bench-win-needed-extra-warm"
     },
     {
       "league": "MLB",
@@ -49,23 +39,33 @@
     },
     {
       "league": "MLB",
-      "headline": "Twins agree to 2-year, $17.5M contract with Sosa, sources say",
-      "href": "/mlb/story/_/id/50634680/twins-agree-2-year-175m-contract-sosa-sources-say"
-    },
-    {
-      "league": "NHL",
-      "headline": "Connor Hellebuyck finally faces Jets for first time, backstops Devils' 2-1 win",
-      "href": "/nhl/story/_/id/50628980/hellebuyck-faces-jets-first-backstops-devils-win"
-    },
-    {
-      "league": "MLB",
-      "headline": "Former Cub Imanaga agrees with Rangers on $51M deal, sources say",
-      "href": "/mlb/story/_/id/50632981/imanaga-join-rangers-pitching-staff-3-year-deal-sources-say"
+      "headline": "Sources: 1B Alec Burleson, Cardinals reach 4-year, $55 million extension",
+      "href": "/mlb/story/_/id/50641375/alec-burleson-st-louis-cardinals-reach-4-year-extension"
     },
     {
       "league": "NBA",
-      "headline": "Wizards fire coach Brian Keefe after latest blowout loss",
-      "href": "/nba/story/_/id/50629103/wizards-fire-head-coach-brian-keefe-sources-say"
+      "headline": "Ja Morant returns with 24 points, 10 assists to key Blazers' rally",
+      "href": "/nba/story/_/id/50640607/ja-returns-24-points-10-assists-key-blazers-rally"
+    },
+    {
+      "league": "NBA",
+      "headline": "Luka Doncic makes cameo on 'The Simpsons' with mock jersey retirement",
+      "href": "/nba/story/_/id/50640781/luka-doncic-simpsons-cameo"
+    },
+    {
+      "league": "NBA",
+      "headline": "Blazers' leading scorer Avdija suffers quad contusion in win",
+      "href": "/nba/story/_/id/50640065/avdija-departs-blazers-game-pelicans-injury"
+    },
+    {
+      "league": "MLB",
+      "headline": "Sources: Free agent Luis Arraez, Yankees agree to 3-year, $45M deal",
+      "href": "/mlb/story/_/id/50637818/sources-free-agent-luis-arraez-yankees-reach-deal"
+    },
+    {
+      "league": "MLB",
+      "headline": "Sources: Adrian Morejon, Blue Jays agree to $115M contract",
+      "href": "/mlb/story/_/id/50625426/sources-adrian-morejon-blue-jays-reach-115m-contract"
     },
     {
       "league": "NHL",
