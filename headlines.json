@@ -1,16 +1,46 @@
 {
   "source": "ESPN league news feeds",
-  "refreshedAt": "2026-11-29T18:54:35Z",
+  "refreshedAt": "2026-11-30T01:03:52Z",
   "items": [
     {
+      "league": "NBA",
+      "headline": "Sources: Jazz signing free agent guard Cam Thomas to 2-year deal",
+      "href": "/nba/story/_/id/50640024/sources-jazz-signing-free-agent-guard-thomas-2-year-deal"
+    },
+    {
       "league": "MLB",
-      "headline": "Twins agree to 2-year, $17.5M contract with Sosa, sources say",
-      "href": "/mlb/story/_/id/50634680/twins-agree-2-year-175m-contract-sosa-sources-say"
+      "headline": "Sources: Adrian Morejon, Blue Jays agree to $115M contract",
+      "href": "/mlb/story/_/id/50625426/sources-adrian-morejon-blue-jays-reach-115m-contract"
     },
     {
       "league": "NFL",
-      "headline": "Sources: Texans' Fisher inactive due to assault accusation in video",
-      "href": "/nfl/story/_/id/50634255/sources-texans-fisher-inactive-assault-accusation"
+      "headline": "Bailey hurts knee after setting Jets rookie sack record but optimistic on injury",
+      "href": "/nfl/story/_/id/50639481/david-bailey-hurts-knee-setting-jets-rookie-sack-record"
+    },
+    {
+      "league": "NFL",
+      "headline": "Jaguars lose three more key players in win over Titans",
+      "href": "/nfl/story/_/id/50639379/jaguars-lose-three-more-key-players-win-titans"
+    },
+    {
+      "league": "NFL",
+      "headline": "Xavier Gipson's up-and-down NFL journey hits high with 2-TD game in Giants' win",
+      "href": "/nfl/story/_/id/50638924/xavier-gipson-sparks-giants-two-td-game-vs-colts"
+    },
+    {
+      "league": "MLB",
+      "headline": "Sources: Free agent Luis Arraez, Yankees agree to 3-year, $45M deal",
+      "href": "/mlb/story/_/id/50637818/sources-free-agent-luis-arraez-yankees-reach-deal"
+    },
+    {
+      "league": "NBA",
+      "headline": "Trail Blazers' Ja Morant returns after missing month with hamstring strain",
+      "href": "/nba/story/_/id/50637728/ja-morant-returns-missing-month-hamstring-strain"
+    },
+    {
+      "league": "NFL",
+      "headline": "Bengals' Joe Burrow downplays potential ankle injury after win over Saints",
+      "href": "/nfl/story/_/id/50638023/bengals-joe-burrow-downplays-potential-ankle-injury-win"
     },
     {
       "league": "MLB",
@@ -18,9 +48,9 @@
       "href": "/mlb/story/_/id/50473334/2026-27-offseason-free-agency-trade-grades"
     },
     {
-      "league": "NFL",
-      "headline": "Bengals WR Tee Higgins inactive against Saints due to hamstring injury",
-      "href": "/nfl/story/_/id/50633582/bengals-wr-tee-higgins-inactive-due-hamstring-injury"
+      "league": "MLB",
+      "headline": "Twins agree to 2-year, $17.5M contract with Sosa, sources say",
+      "href": "/mlb/story/_/id/50634680/twins-agree-2-year-175m-contract-sosa-sources-say"
     },
     {
       "league": "NHL",
@@ -38,39 +68,9 @@
       "href": "/nba/story/_/id/50629103/wizards-fire-head-coach-brian-keefe-sources-say"
     },
     {
-      "league": "NFL",
-      "headline": "Sources: Commanders eye Week 14 game vs. Texans for Brandon Aiyuk debut",
-      "href": "/nfl/story/_/id/50624170/sources-commanders-eye-week-14-brandon-aiyuk-debut"
-    },
-    {
-      "league": "NFL",
-      "headline": "Patriots star WR A.J. Brown placed on IR in latest setback",
-      "href": "/nfl/story/_/id/50625118/patriots-star-wr-aj-brown-placed-ir-latest-setback"
-    },
-    {
       "league": "NHL",
       "headline": "Which NHL coaches have the most wins in history?",
       "href": "/nhl/story/_/id/48431082/which-nhl-coaches-most-wins-history"
-    },
-    {
-      "league": "MLB",
-      "headline": "Sources: Mets extend OF Carson Benge on 8-year, $130M deal",
-      "href": "/mlb/story/_/id/50626450/sources-mets-extend-carson-benge-8-year-130m-deal"
-    },
-    {
-      "league": "MLB",
-      "headline": "Sources: Adrian Morejon, Blue Jays reach $115M contract",
-      "href": "/mlb/story/_/id/50625426/sources-adrian-morejon-blue-jays-reach-115m-contract"
-    },
-    {
-      "league": "MLB",
-      "headline": "Sources: White Sox, first-time All-Star Nick Martinez agree to 2-year, $44M deal",
-      "href": "/mlb/story/_/id/50624714/sources-nick-martinez-white-sox-reach-2-year-44m-deal"
-    },
-    {
-      "league": "MLB",
-      "headline": "Braves bring back trade pickups by re-signing Tyler Mahle, Mauricio Dubón",
-      "href": "/mlb/story/_/id/50622711/braves-bring-back-tyler-mahle-2-year-40-million-deal"
     }
   ]
 }
