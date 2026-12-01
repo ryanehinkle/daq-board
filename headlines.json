@@ -1,11 +1,26 @@
 {
   "source": "ESPN league news feeds",
-  "refreshedAt": "2026-11-30T22:56:35Z",
+  "refreshedAt": "2026-12-01T11:33:24Z",
   "items": [
     {
+      "league": "NFL",
+      "headline": "Chuba Hubbard continues career year as Panthers beat Bucs, extend division lead",
+      "href": "/nfl/story/_/id/50651265/chuba-hubbard-runs-away-bucs-panthers-increase-nfc-south-lead"
+    },
+    {
+      "league": "NFL",
+      "headline": "Buccaneers lose again, but Mayfield's struggles 'not injury-related at all'",
+      "href": "/nfl/story/_/id/50650999/mayfield-refuses-blame-injuries-buccaneers-loss"
+    },
+    {
       "league": "NBA",
-      "headline": "Sources: Wizards pres. called players soft weeks before Keefe's firing",
-      "href": "/nba/story/_/id/50648045/wiz-pres-called-team-weeks-keefe-fired"
+      "headline": "Lakers' Redick to reach out to league about Luka Doncic officiating",
+      "href": "/nba/story/_/id/50650972/lakers-redick-league-luka-doncic-officiating"
+    },
+    {
+      "league": "MLB",
+      "headline": "2026-27 MLB free agency, trade grades: Offseason analysis",
+      "href": "/mlb/story/_/id/50473334/2026-27-offseason-free-agency-trade-grades"
     },
     {
       "league": "NFL",
@@ -13,59 +28,44 @@
       "href": "/nfl/story/_/id/50648036/cardinals-start-kedon-slovis-qb-carson-beck-out"
     },
     {
-      "league": "NFL",
-      "headline": "Vikings waive WR Jauan Jennings, claim WR Cody White",
-      "href": "/nfl/story/_/id/50647954/vikings-waive-wr-jennings-weeks-trade-talks-49ers"
-    },
-    {
-      "league": "MLB",
-      "headline": "Sources: Yankees, former All-Star Blackburn agree on 2-year, $12 million deal",
-      "href": "/mlb/story/_/id/50647972/yankees-blackburn-agree-2-year-12-million-deal"
-    },
-    {
-      "league": "NFL",
-      "headline": "49ers optimistic QB Purdy will return to practice this week",
-      "href": "/nfl/story/_/id/50647675/49ers-optimistic-qb-purdy-return-practice-week"
-    },
-    {
-      "league": "MLB",
-      "headline": "Sources: Dodgers, RHP Clay Holmes agree to 2-year, $34M deal",
-      "href": "/mlb/story/_/id/50647808/sources-dodgers-rhp-clay-holmes-agree-2-year-34m-deal"
-    },
-    {
       "league": "NBA",
-      "headline": "Commissioner Adam Silver says Miami perfect host for 2028 All-Star Weekend",
-      "href": "/nba/story/_/id/50647734/adam-silver-says-miami-perfect-host-2028-all-star-weekend"
-    },
-    {
-      "league": "NFL",
-      "headline": "Former Colts QB Daniel Jones signing with Falcons, sources say",
-      "href": "/nfl/story/_/id/50646527/former-colts-qb-daniel-jones-signing-falcons-sources-say"
+      "headline": "Sources: Doncic contacted Spurs fan, urged NBA not to ban him for shove",
+      "href": "/nba/story/_/id/50649672/sources-luka-asked-nba-not-discipline-spurs-fan-shove"
     },
     {
       "league": "MLB",
-      "headline": "Skubal replaced on MLBPA subcommittee in rare change ahead of expected stoppage",
+      "headline": "Busy Yankees trade José Caballero to Mariners, clear path for Anthony Volpe",
+      "href": "/mlb/story/_/id/50650127/yankees-trade-caballero-mariners-clear-path-volpe"
+    },
+    {
+      "league": "NHL",
+      "headline": "Man charged in death of Gaudreau brothers agrees to plead guilty",
+      "href": "/nhl/story/_/id/50648806/man-charged-death-gaudreau-brothers-pleads-guilty"
+    },
+    {
+      "league": "NFL",
+      "headline": "Mike McCarthy says he's not worried about losing Steelers' locker room",
+      "href": "/nfl/story/_/id/50648472/mike-mccarthy-not-worried-losing-steelers-locker-room"
+    },
+    {
+      "league": "NFL",
+      "headline": "Sources: MRI on Jets star rookie OLB David Bailey's knee comes back fine",
+      "href": "/nfl/story/_/id/50648607/mri-jets-olb-david-bailey-knee-comes-back-fine"
+    },
+    {
+      "league": "MLB",
+      "headline": "Sources: Phillies reach 1-year, $12M deals with Daulton Varsho, Gleyber Torres",
+      "href": "/mlb/story/_/id/50648132/phillies-reach-1-year-deals-daulton-varsho-gleyber-torres"
+    },
+    {
+      "league": "MLB",
+      "headline": "Skubal replaced on MLBPA subcommittee after 'miscommunication'",
       "href": "/mlb/story/_/id/50647404/tarik-skubal-replaced-mlbpa-subcommittee-rare-change"
     },
     {
       "league": "MLB",
-      "headline": "Sources: Rays agree to 3-year, $60M deal with Rasmussen, add lefty Boyd",
-      "href": "/mlb/story/_/id/50646804/rays-give-drew-rasmussen-3-year-60m-extension-sources-say"
-    },
-    {
-      "league": "MLB",
-      "headline": "Ranking, contract projections for top remaining 2026-27 MLB free agents",
-      "href": "/mlb/story/_/id/50644599/rankings-contract-projections-remaining-mlb-free-agents"
-    },
-    {
-      "league": "NFL",
-      "headline": "Bengals' Joe Burrow (ankle) in line to face Browns, coach Zac Taylor says",
-      "href": "/nfl/story/_/id/50647418/bengals-joe-burrow-ankle-line-face-browns"
-    },
-    {
-      "league": "NFL",
-      "headline": "Commanders rookie WR Antonio Williams to have surgery on meniscus",
-      "href": "/nfl/story/_/id/50646261/sources-commanders-wr-williams-surgery-meniscus"
+      "headline": "Reports: Twins, Taj Bradley agree to 5-year, $72 million deal",
+      "href": "/mlb/story/_/id/50648715/twins-taj-bradley-agree-5-year-72-million-deal"
     },
     {
       "league": "NHL",
