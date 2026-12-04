@@ -1,6 +1,6 @@
 {
   "source": "ESPN league news feeds",
-  "refreshedAt": "2026-12-04T07:25:55Z",
+  "refreshedAt": "2026-12-04T16:16:34Z",
   "items": [
     {
       "league": "MLB",
@@ -8,49 +8,29 @@
       "href": "/mlb/story/_/id/50682472/mlbpa-start-stipend-payments-amid-lockout-2028"
     },
     {
-      "league": "NFL",
-      "headline": "Justin Tucker hopes to win over Chiefs fans after hitting 3 FGs in debut vs. Rams",
-      "href": "/nfl/story/_/id/50682463/justin-tucker-debuts-3-fgs-hopes-win-chiefs-fans"
-    },
-    {
-      "league": "NHL",
-      "headline": "Which NHL coaches have the most wins in history?",
-      "href": "/nhl/story/_/id/48431082/which-nhl-coaches-most-wins-history"
-    },
-    {
-      "league": "NFL",
-      "headline": "Rams' Myles Garrett, Matthew Stafford downplay injury concerns after loss",
-      "href": "/nfl/story/_/id/50682233/rams-myles-garrett-matthew-stafford-not-sweating-injuries"
-    },
-    {
-      "league": "NFL",
-      "headline": "Patrick Mahomes, Kenneth Walker lead Chiefs to 17-10 win over Rams",
-      "href": "/nfl/story/_/id/50679770/2026-nfl-week-13-rams-chiefs-mahomes-stafford"
-    },
-    {
-      "league": "NHL",
-      "headline": "Source: Red Wings match Kraken offer sheet for Simon Edvinsson",
-      "href": "/nhl/story/_/id/50680158/source-red-wings-match-kraken-offer-simon-edvinsson"
-    },
-    {
-      "league": "NFL",
-      "headline": "Von Miller says he can still contribute as he joins Giants",
-      "href": "/nfl/story/_/id/50678895/von-miller-says-contribute-joins-giants"
-    },
-    {
-      "league": "NFL",
-      "headline": "Seahawks' Drew Lock might need surgery, likely done for season",
-      "href": "/nfl/story/_/id/50679113/seahawks-drew-lock-need-surgery-likely-done-season"
-    },
-    {
-      "league": "NFL",
-      "headline": "Packers' Josh Jacobs hoping to return vs. Saints, may need to alter how he plays",
-      "href": "/nfl/story/_/id/50678577/packers-josh-jacobs-hoping-return-vs-saints"
+      "league": "MLB",
+      "headline": "Winners, losers and takeaways from MLB's free agent frenzy",
+      "href": "/mlb/story/_/id/50677325/winners-losers-offseason-free-agent-frenzy"
     },
     {
       "league": "NBA",
       "headline": "Kings fire Doug Christie after NBA-worst 2-19 start to season",
       "href": "/nba/story/_/id/50676360/sources-kings-fire-doug-christie-2-19-start-season"
+    },
+    {
+      "league": "NHL",
+      "headline": "Winners and losers of the Red Wings matching Simon Edvinsson's offer sheet",
+      "href": "/nhl/story/_/id/50683712/nhl-2026-27-red-wings-simon-edvinsson-offer-sheet-seattle-kraker-winners-losers"
+    },
+    {
+      "league": "NHL",
+      "headline": "Wild's Quinn Hughes extends point streak to 14 games in return vs. Kings",
+      "href": "/nhl/story/_/id/50682641/wild-hughes-extends-point-streak-14-games-return-injury"
+    },
+    {
+      "league": "NHL",
+      "headline": "Which NHL coaches have the most wins in history?",
+      "href": "/nhl/story/_/id/48431082/which-nhl-coaches-most-wins-history"
     },
     {
       "league": "NBA",
@@ -68,9 +48,29 @@
       "href": "/mlb/story/_/id/50657752/mlb-lock-players-reaching-impasse-salary-cap"
     },
     {
-      "league": "NBA",
-      "headline": "Luka Doncic makes NBA history with 45-point triple-double as Lakers rally to win",
-      "href": "/nba/story/_/id/50672733/luka-doncic-45-point-triple-double-fuels-lakers-comeback-win"
+      "league": "MLB",
+      "headline": "2026-27 MLB free agency, trade grades: Offseason analysis",
+      "href": "/mlb/story/_/id/50473334/2026-27-offseason-free-agency-trade-grades"
+    },
+    {
+      "league": "MLB",
+      "headline": "MLBPA says it won't be bullied into salary cap amid lockout",
+      "href": "/mlb/story/_/id/50665111/mlbpa-says-bullied-salary-cap-amid-lockout"
+    },
+    {
+      "league": "MLB",
+      "headline": "Ranking, contract projections for top remaining 2026-27 MLB free agents",
+      "href": "/mlb/story/_/id/50644599/rankings-contract-projections-remaining-mlb-free-agents"
+    },
+    {
+      "league": "MLB",
+      "headline": "Red Sox trade Jarren Duran to Padres for trio of prospects",
+      "href": "/mlb/story/_/id/50658424/sources-red-sox-trade-jarren-duran-padres"
+    },
+    {
+      "league": "MLB",
+      "headline": "GM Brian Cashman says Yankees looking at all options to fill needs",
+      "href": "/mlb/story/_/id/50660329/gm-brian-cashman-says-yankees-looking-all-options-fill-needs"
     }
   ]
 }
