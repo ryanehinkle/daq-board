@@ -1,21 +1,61 @@
 {
   "source": "ESPN league news feeds",
-  "refreshedAt": "2026-12-03T11:50:03Z",
+  "refreshedAt": "2026-12-04T07:25:55Z",
   "items": [
     {
-      "league": "NBA",
-      "headline": "Luka Doncic makes NBA history with 45-point triple-double as Lakers rally to win",
-      "href": "/nba/story/_/id/50672733/luka-doncic-45-point-triple-double-fuels-lakers-comeback-win"
+      "league": "MLB",
+      "headline": "Sources: MLBPA to start stipend payments amid lockout",
+      "href": "/mlb/story/_/id/50682472/mlbpa-start-stipend-payments-amid-lockout-2028"
+    },
+    {
+      "league": "NFL",
+      "headline": "Justin Tucker hopes to win over Chiefs fans after hitting 3 FGs in debut vs. Rams",
+      "href": "/nfl/story/_/id/50682463/justin-tucker-debuts-3-fgs-hopes-win-chiefs-fans"
+    },
+    {
+      "league": "NHL",
+      "headline": "Which NHL coaches have the most wins in history?",
+      "href": "/nhl/story/_/id/48431082/which-nhl-coaches-most-wins-history"
+    },
+    {
+      "league": "NFL",
+      "headline": "Rams' Myles Garrett, Matthew Stafford downplay injury concerns after loss",
+      "href": "/nfl/story/_/id/50682233/rams-myles-garrett-matthew-stafford-not-sweating-injuries"
+    },
+    {
+      "league": "NFL",
+      "headline": "Patrick Mahomes, Kenneth Walker lead Chiefs to 17-10 win over Rams",
+      "href": "/nfl/story/_/id/50679770/2026-nfl-week-13-rams-chiefs-mahomes-stafford"
+    },
+    {
+      "league": "NHL",
+      "headline": "Source: Red Wings match Kraken offer sheet for Simon Edvinsson",
+      "href": "/nhl/story/_/id/50680158/source-red-wings-match-kraken-offer-simon-edvinsson"
+    },
+    {
+      "league": "NFL",
+      "headline": "Von Miller says he can still contribute as he joins Giants",
+      "href": "/nfl/story/_/id/50678895/von-miller-says-contribute-joins-giants"
+    },
+    {
+      "league": "NFL",
+      "headline": "Seahawks' Drew Lock might need surgery, likely done for season",
+      "href": "/nfl/story/_/id/50679113/seahawks-drew-lock-need-surgery-likely-done-season"
+    },
+    {
+      "league": "NFL",
+      "headline": "Packers' Josh Jacobs hoping to return vs. Saints, may need to alter how he plays",
+      "href": "/nfl/story/_/id/50678577/packers-josh-jacobs-hoping-return-vs-saints"
     },
     {
       "league": "NBA",
-      "headline": "Maxey uses dustup with Nuggets' Gordon to jumpstart blowout win",
-      "href": "/nba/story/_/id/50672256/maxey-uses-dust-nuggets-gordon-key-blowout-win"
+      "headline": "Kings fire Doug Christie after NBA-worst 2-19 start to season",
+      "href": "/nba/story/_/id/50676360/sources-kings-fire-doug-christie-2-19-start-season"
     },
     {
       "league": "NBA",
-      "headline": "NBA trade tracker: Every deal of the 2026-27 season",
-      "href": "/nba/story/_/id/50433531/nba-trade-tracker-deal-details-2026-27-season"
+      "headline": "Try the NBA trade builder: ESPN Analytics' new tool for mock deals",
+      "href": "/nba/story/_/id/50220458/nba-trade-builder-lab-analytics-deals"
     },
     {
       "league": "NBA",
@@ -23,54 +63,14 @@
       "href": "/nba/story/_/id/50423627/2026-27-nba-trade-grades-contracts-new-deals-rosters-teams"
     },
     {
+      "league": "MLB",
+      "headline": "MLB locks out players after reaching deadlock over salary cap",
+      "href": "/mlb/story/_/id/50657752/mlb-lock-players-reaching-impasse-salary-cap"
+    },
+    {
       "league": "NBA",
-      "headline": "Sources: Suns trading Jalen Green to Pelicans for Dejounte Murray",
-      "href": "/nba/story/_/id/50670615/sources-suns-trading-jalen-green-pels-dejounte-murray"
-    },
-    {
-      "league": "NFL",
-      "headline": "Chargers QB Justin Herbert returns to practice on limited basis",
-      "href": "/nfl/story/_/id/50670317/chargers-qb-justin-herbert-returns-practice-limited-basis"
-    },
-    {
-      "league": "NFL",
-      "headline": "Broncos waive RB J.K. Dobbins a week after suspending him",
-      "href": "/nfl/story/_/id/50666481/broncos-rb-jk-dobbins-process-parting-ways"
-    },
-    {
-      "league": "NFL",
-      "headline": "Saints don't plan to put Tyler Shough on IR due to shoulder injury",
-      "href": "/nfl/story/_/id/50668765/saints-plan-put-tyler-shough-shoulder-ir"
-    },
-    {
-      "league": "NFL",
-      "headline": "Brandon Aiyuk won't say if he paid $1.1M for No. 11 jersey with Commanders",
-      "href": "/nfl/story/_/id/50667468/commanders-brandon-aiyuk-say-paid-11m-no-11"
-    },
-    {
-      "league": "NFL",
-      "headline": "Falcons' Kevin Stefanski maps out QB plan for Michael Penix Jr., Daniel Jones",
-      "href": "/nfl/story/_/id/50667708/falcons-map-michael-penix-jr-daniel-jones-qb-plan"
-    },
-    {
-      "league": "NHL",
-      "headline": "Kraken forward Berkly Catton out at least 5 months with fractured patella",
-      "href": "/nhl/story/_/id/50666641/kraken-berkly-catton-fractured-patella-least-5-months"
-    },
-    {
-      "league": "MLB",
-      "headline": "2026-27 MLB free agency, trade grades: Offseason analysis",
-      "href": "/mlb/story/_/id/50473334/2026-27-offseason-free-agency-trade-grades"
-    },
-    {
-      "league": "MLB",
-      "headline": "MLBPA says it won't be bullied into salary cap amid lockout",
-      "href": "/mlb/story/_/id/50665111/mlbpa-says-bullied-salary-cap-amid-lockout"
-    },
-    {
-      "league": "NHL",
-      "headline": "Red Wings match? A trade on the way? The six Simon Edvinsson offer sheet scenarios explained",
-      "href": "/nhl/story/_/id/50662842/nhl-2026-27-simon-edvinsson-offer-sheet-red-wings-kraken-trade-draft-picks"
+      "headline": "Luka Doncic makes NBA history with 45-point triple-double as Lakers rally to win",
+      "href": "/nba/story/_/id/50672733/luka-doncic-45-point-triple-double-fuels-lakers-comeback-win"
     }
   ]
 }
