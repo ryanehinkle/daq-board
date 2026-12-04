@@ -1,11 +1,56 @@
 {
   "source": "ESPN league news feeds",
-  "refreshedAt": "2026-12-04T16:16:34Z",
+  "refreshedAt": "2026-12-04T23:20:18Z",
   "items": [
     {
-      "league": "MLB",
-      "headline": "Sources: MLBPA to start stipend payments amid lockout",
-      "href": "/mlb/story/_/id/50682472/mlbpa-start-stipend-payments-amid-lockout-2028"
+      "league": "NBA",
+      "headline": "Pistons' Cade Cunningham ruled out for NBA Cup game vs. Celtics",
+      "href": "/nba/story/_/id/50687378/pistons-cade-cunningham-nba-cup-game-vs-celtics"
+    },
+    {
+      "league": "NBA",
+      "headline": "Stephen Curry back at Warriors practice as he nears return",
+      "href": "/nba/story/_/id/50687095/stephen-curry-back-warriors-practice-nears-return"
+    },
+    {
+      "league": "NFL",
+      "headline": "Giants rule out Cam Skattebo vs. 49ers; Malik Nabers, Abdul Carter questionable",
+      "href": "/nfl/story/_/id/50686885/giants-rule-cam-skattebo-49ers-game-malik-nabers-abdul-carter-questionable"
+    },
+    {
+      "league": "NFL",
+      "headline": "49ers QB Brock Purdy (ankle) 'good to go' vs. Giants, says Kyle Shanahan",
+      "href": "/nfl/story/_/id/50686648/49ers-qb-purdy-ankle-good-go-vs-giants-says-shanahan"
+    },
+    {
+      "league": "NFL",
+      "headline": "Do the 49ers have the best red zone offense ever? Here's what the numbers say",
+      "href": "/nfl/story/_/id/50677030/san-francisco-49ers-red-zone-offense-shanahan-purdy-kittle"
+    },
+    {
+      "league": "NFL",
+      "headline": "Bears rule out TE Colston Loveland; RT Wright questionable after practice injury",
+      "href": "/nfl/story/_/id/50686323/bears-te-loveland-rt-wright-cb-gordon-questionable"
+    },
+    {
+      "league": "NFL",
+      "headline": "Sources: Seahawks QB Drew Lock to have elbow surgery, out for rest of 2026",
+      "href": "/nfl/story/_/id/50686168/sources-qb-drew-lock-elbow-surgery-season"
+    },
+    {
+      "league": "NBA",
+      "headline": "Pacers' Quenton Jackson out 10-12 weeks with foot fracture",
+      "href": "/nba/story/_/id/50686106/pacers-quenton-jackson-10-12-weeks-foot-fracture"
+    },
+    {
+      "league": "NFL",
+      "headline": "Cardinals QB Kedon Slovis to make 1st career start with Carson Beck ruled out",
+      "href": "/nfl/story/_/id/50685826/cardinals-slovis-make-1st-career-start-beck-ruled-out"
+    },
+    {
+      "league": "NFL",
+      "headline": "Titans shut down Chimere Dike, say WR to have shoulder surgery",
+      "href": "/nfl/story/_/id/50685450/titans-wr-chimere-dike-season-shoulder-injury"
     },
     {
       "league": "MLB",
@@ -13,9 +58,9 @@
       "href": "/mlb/story/_/id/50677325/winners-losers-offseason-free-agent-frenzy"
     },
     {
-      "league": "NBA",
-      "headline": "Kings fire Doug Christie after NBA-worst 2-19 start to season",
-      "href": "/nba/story/_/id/50676360/sources-kings-fire-doug-christie-2-19-start-season"
+      "league": "MLB",
+      "headline": "Sources: MLBPA to start stipend payments amid lockout",
+      "href": "/mlb/story/_/id/50682472/mlbpa-start-stipend-payments-amid-lockout-2028"
     },
     {
       "league": "NHL",
@@ -26,51 +71,6 @@
       "league": "NHL",
       "headline": "Wild's Quinn Hughes extends point streak to 14 games in return vs. Kings",
       "href": "/nhl/story/_/id/50682641/wild-hughes-extends-point-streak-14-games-return-injury"
-    },
-    {
-      "league": "NHL",
-      "headline": "Which NHL coaches have the most wins in history?",
-      "href": "/nhl/story/_/id/48431082/which-nhl-coaches-most-wins-history"
-    },
-    {
-      "league": "NBA",
-      "headline": "Try the NBA trade builder: ESPN Analytics' new tool for mock deals",
-      "href": "/nba/story/_/id/50220458/nba-trade-builder-lab-analytics-deals"
-    },
-    {
-      "league": "NBA",
-      "headline": "2026-27 NBA trade grades: Pels send Murray, picks to Suns for Green",
-      "href": "/nba/story/_/id/50423627/2026-27-nba-trade-grades-contracts-new-deals-rosters-teams"
-    },
-    {
-      "league": "MLB",
-      "headline": "MLB locks out players after reaching deadlock over salary cap",
-      "href": "/mlb/story/_/id/50657752/mlb-lock-players-reaching-impasse-salary-cap"
-    },
-    {
-      "league": "MLB",
-      "headline": "2026-27 MLB free agency, trade grades: Offseason analysis",
-      "href": "/mlb/story/_/id/50473334/2026-27-offseason-free-agency-trade-grades"
-    },
-    {
-      "league": "MLB",
-      "headline": "MLBPA says it won't be bullied into salary cap amid lockout",
-      "href": "/mlb/story/_/id/50665111/mlbpa-says-bullied-salary-cap-amid-lockout"
-    },
-    {
-      "league": "MLB",
-      "headline": "Ranking, contract projections for top remaining 2026-27 MLB free agents",
-      "href": "/mlb/story/_/id/50644599/rankings-contract-projections-remaining-mlb-free-agents"
-    },
-    {
-      "league": "MLB",
-      "headline": "Red Sox trade Jarren Duran to Padres for trio of prospects",
-      "href": "/mlb/story/_/id/50658424/sources-red-sox-trade-jarren-duran-padres"
-    },
-    {
-      "league": "MLB",
-      "headline": "GM Brian Cashman says Yankees looking at all options to fill needs",
-      "href": "/mlb/story/_/id/50660329/gm-brian-cashman-says-yankees-looking-all-options-fill-needs"
     }
   ]
 }
