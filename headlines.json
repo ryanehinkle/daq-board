@@ -1,31 +1,46 @@
 {
   "source": "ESPN league news feeds",
-  "refreshedAt": "2026-12-05T04:30:57Z",
+  "refreshedAt": "2026-12-05T13:41:00Z",
   "items": [
-    {
-      "league": "NBA",
-      "headline": "Hawks' Lu Dort exits NBA Cup quarterfinal win with left shoulder contusion",
-      "href": "/nba/story/_/id/50689282/hawks-lu-dort-exits-nba-cup-game-vs-76ers-left-shoulder-contusion"
-    },
-    {
-      "league": "NFL",
-      "headline": "49ers QB Brock Purdy (ankle) 'good to go' vs. Giants, says Kyle Shanahan",
-      "href": "/nfl/story/_/id/50686648/49ers-qb-purdy-ankle-good-go-vs-giants-says-shanahan"
-    },
-    {
-      "league": "NFL",
-      "headline": "Do the 49ers have the best red zone offense ever? Here's what the numbers say",
-      "href": "/nfl/story/_/id/50677030/san-francisco-49ers-red-zone-offense-shanahan-purdy-kittle"
-    },
     {
       "league": "NBA",
       "headline": "Stephen Curry back at Warriors practice as he nears return",
       "href": "/nba/story/_/id/50687095/stephen-curry-back-warriors-practice-nears-return"
     },
     {
+      "league": "NFL",
+      "headline": "Bengals' Joe Burrow navigates ankle injury like wily vet",
+      "href": "/nfl/story/_/id/50686588/bengals-joe-burrow-navigates-ankle"
+    },
+    {
+      "league": "NBA",
+      "headline": "Victor Wembanyama calls Spurs' starting five NBA's best after scoring 40 in win",
+      "href": "/nba/story/_/id/50690481/victor-wembanyama-calls-spurs-starting-five-nba-best-nba-cup-win"
+    },
+    {
+      "league": "NBA",
+      "headline": "Hawks end Sixers' perfect run in clutch games, advance to NBA Cup semifinals",
+      "href": "/nba/story/_/id/50690040/hawks-rally-sixers-clutch-advance-nba-cup-semifinals"
+    },
+    {
+      "league": "NHL",
+      "headline": "Which NHL coaches have the most wins in history?",
+      "href": "/nhl/story/_/id/48431082/which-nhl-coaches-most-wins-history"
+    },
+    {
+      "league": "NBA",
+      "headline": "Hawks' Lu Dort exits NBA Cup quarterfinal win with left shoulder contusion",
+      "href": "/nba/story/_/id/50689282/hawks-lu-dort-exits-nba-cup-game-vs-76ers-left-shoulder-contusion"
+    },
+    {
       "league": "NBA",
       "headline": "Pistons' Cade Cunningham ruled out for NBA Cup game vs. Celtics",
       "href": "/nba/story/_/id/50687378/pistons-cade-cunningham-nba-cup-game-vs-celtics"
+    },
+    {
+      "league": "NFL",
+      "headline": "Do the 49ers have the best red zone offense ever? Here's what the numbers say",
+      "href": "/nfl/story/_/id/50677030/san-francisco-49ers-red-zone-offense-shanahan-purdy-kittle"
     },
     {
       "league": "NFL",
@@ -43,16 +58,6 @@
       "href": "/nfl/story/_/id/50686168/sources-qb-drew-lock-elbow-surgery-season"
     },
     {
-      "league": "NBA",
-      "headline": "Pacers' Quenton Jackson out 10-12 weeks with foot fracture",
-      "href": "/nba/story/_/id/50686106/pacers-quenton-jackson-10-12-weeks-foot-fracture"
-    },
-    {
-      "league": "NFL",
-      "headline": "Cardinals QB Kedon Slovis to make 1st career start with Carson Beck ruled out",
-      "href": "/nfl/story/_/id/50685826/cardinals-slovis-make-1st-career-start-beck-ruled-out"
-    },
-    {
       "league": "MLB",
       "headline": "Winners, losers and takeaways from MLB's free agent frenzy",
       "href": "/mlb/story/_/id/50677325/winners-losers-offseason-free-agent-frenzy"
@@ -66,11 +71,6 @@
       "league": "NHL",
       "headline": "Winners and losers of the Red Wings matching Simon Edvinsson's offer sheet",
       "href": "/nhl/story/_/id/50683712/nhl-2026-27-red-wings-simon-edvinsson-offer-sheet-seattle-kraker-winners-losers"
-    },
-    {
-      "league": "NHL",
-      "headline": "Wild's Quinn Hughes extends point streak to 14 games in return vs. Kings",
-      "href": "/nhl/story/_/id/50682641/wild-hughes-extends-point-streak-14-games-return-injury"
     }
   ]
 }
