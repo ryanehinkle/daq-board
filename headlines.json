@@ -1,7 +1,42 @@
 {
   "source": "ESPN league news feeds",
-  "refreshedAt": "2026-12-05T13:41:00Z",
+  "refreshedAt": "2026-12-05T21:31:27Z",
   "items": [
+    {
+      "league": "NFL",
+      "headline": "Sources: Commanders not adding Brandon Aiyuk off practice squad",
+      "href": "/nfl/story/_/id/50693361/sources-commanders-not-adding-brandon-aiyuk-practice-squad"
+    },
+    {
+      "league": "NFL",
+      "headline": "Sources: QB Shough fined $50K for taking knee, not leaving field after injury",
+      "href": "/nfl/story/_/id/50693489/sources-saints-shough-fined-50k-attempt-delay-game"
+    },
+    {
+      "league": "NFL",
+      "headline": "Sources: Chargers QB Justin Herbert ready for return, to start vs. Buccaneers",
+      "href": "/nfl/story/_/id/50693557/sources-chargers-qb-herbert-return-buccaneers"
+    },
+    {
+      "league": "NBA",
+      "headline": "Hawks' Lu Dort exits NBA Cup quarterfinal win with left shoulder contusion",
+      "href": "/nba/story/_/id/50689282/hawks-lu-dort-exits-nba-cup-game-vs-76ers-left-shoulder-contusion"
+    },
+    {
+      "league": "NBA",
+      "headline": "Hawks end Sixers' perfect run in clutch games, advance to NBA Cup semifinals",
+      "href": "/nba/story/_/id/50690040/hawks-rally-sixers-clutch-advance-nba-cup-semifinals"
+    },
+    {
+      "league": "NBA",
+      "headline": "Victor Wembanyama calls Spurs' starting five NBA's best after scoring 40 in win",
+      "href": "/nba/story/_/id/50690481/victor-wembanyama-calls-spurs-starting-five-nba-best-nba-cup-win"
+    },
+    {
+      "league": "NFL",
+      "headline": "Jaguars sign safety Jessie Bates to 3-year, $66M extension",
+      "href": "/nfl/story/_/id/50692102/jaguars-sign-safety-jessie-bates-3-year-66m-extension"
+    },
     {
       "league": "NBA",
       "headline": "Stephen Curry back at Warriors practice as he nears return",
@@ -13,49 +48,14 @@
       "href": "/nfl/story/_/id/50686588/bengals-joe-burrow-navigates-ankle"
     },
     {
-      "league": "NBA",
-      "headline": "Victor Wembanyama calls Spurs' starting five NBA's best after scoring 40 in win",
-      "href": "/nba/story/_/id/50690481/victor-wembanyama-calls-spurs-starting-five-nba-best-nba-cup-win"
-    },
-    {
-      "league": "NBA",
-      "headline": "Hawks end Sixers' perfect run in clutch games, advance to NBA Cup semifinals",
-      "href": "/nba/story/_/id/50690040/hawks-rally-sixers-clutch-advance-nba-cup-semifinals"
-    },
-    {
       "league": "NHL",
       "headline": "Which NHL coaches have the most wins in history?",
       "href": "/nhl/story/_/id/48431082/which-nhl-coaches-most-wins-history"
     },
     {
       "league": "NBA",
-      "headline": "Hawks' Lu Dort exits NBA Cup quarterfinal win with left shoulder contusion",
-      "href": "/nba/story/_/id/50689282/hawks-lu-dort-exits-nba-cup-game-vs-76ers-left-shoulder-contusion"
-    },
-    {
-      "league": "NBA",
       "headline": "Pistons' Cade Cunningham ruled out for NBA Cup game vs. Celtics",
       "href": "/nba/story/_/id/50687378/pistons-cade-cunningham-nba-cup-game-vs-celtics"
-    },
-    {
-      "league": "NFL",
-      "headline": "Do the 49ers have the best red zone offense ever? Here's what the numbers say",
-      "href": "/nfl/story/_/id/50677030/san-francisco-49ers-red-zone-offense-shanahan-purdy-kittle"
-    },
-    {
-      "league": "NFL",
-      "headline": "Giants rule out Cam Skattebo vs. 49ers; Malik Nabers, Abdul Carter questionable",
-      "href": "/nfl/story/_/id/50686885/giants-rule-cam-skattebo-49ers-game-malik-nabers-abdul-carter-questionable"
-    },
-    {
-      "league": "NFL",
-      "headline": "Bears rule out TE Colston Loveland; RT Wright questionable after practice injury",
-      "href": "/nfl/story/_/id/50686323/bears-te-loveland-rt-wright-cb-gordon-questionable"
-    },
-    {
-      "league": "NFL",
-      "headline": "Sources: Seahawks QB Drew Lock to have elbow surgery, out for rest of 2026",
-      "href": "/nfl/story/_/id/50686168/sources-qb-drew-lock-elbow-surgery-season"
     },
     {
       "league": "MLB",
