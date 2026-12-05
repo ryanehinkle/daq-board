@@ -1,21 +1,11 @@
 {
   "source": "ESPN league news feeds",
-  "refreshedAt": "2026-12-04T23:20:18Z",
+  "refreshedAt": "2026-12-05T04:30:57Z",
   "items": [
     {
       "league": "NBA",
-      "headline": "Pistons' Cade Cunningham ruled out for NBA Cup game vs. Celtics",
-      "href": "/nba/story/_/id/50687378/pistons-cade-cunningham-nba-cup-game-vs-celtics"
-    },
-    {
-      "league": "NBA",
-      "headline": "Stephen Curry back at Warriors practice as he nears return",
-      "href": "/nba/story/_/id/50687095/stephen-curry-back-warriors-practice-nears-return"
-    },
-    {
-      "league": "NFL",
-      "headline": "Giants rule out Cam Skattebo vs. 49ers; Malik Nabers, Abdul Carter questionable",
-      "href": "/nfl/story/_/id/50686885/giants-rule-cam-skattebo-49ers-game-malik-nabers-abdul-carter-questionable"
+      "headline": "Hawks' Lu Dort exits NBA Cup quarterfinal win with left shoulder contusion",
+      "href": "/nba/story/_/id/50689282/hawks-lu-dort-exits-nba-cup-game-vs-76ers-left-shoulder-contusion"
     },
     {
       "league": "NFL",
@@ -26,6 +16,21 @@
       "league": "NFL",
       "headline": "Do the 49ers have the best red zone offense ever? Here's what the numbers say",
       "href": "/nfl/story/_/id/50677030/san-francisco-49ers-red-zone-offense-shanahan-purdy-kittle"
+    },
+    {
+      "league": "NBA",
+      "headline": "Stephen Curry back at Warriors practice as he nears return",
+      "href": "/nba/story/_/id/50687095/stephen-curry-back-warriors-practice-nears-return"
+    },
+    {
+      "league": "NBA",
+      "headline": "Pistons' Cade Cunningham ruled out for NBA Cup game vs. Celtics",
+      "href": "/nba/story/_/id/50687378/pistons-cade-cunningham-nba-cup-game-vs-celtics"
+    },
+    {
+      "league": "NFL",
+      "headline": "Giants rule out Cam Skattebo vs. 49ers; Malik Nabers, Abdul Carter questionable",
+      "href": "/nfl/story/_/id/50686885/giants-rule-cam-skattebo-49ers-game-malik-nabers-abdul-carter-questionable"
     },
     {
       "league": "NFL",
@@ -46,11 +51,6 @@
       "league": "NFL",
       "headline": "Cardinals QB Kedon Slovis to make 1st career start with Carson Beck ruled out",
       "href": "/nfl/story/_/id/50685826/cardinals-slovis-make-1st-career-start-beck-ruled-out"
-    },
-    {
-      "league": "NFL",
-      "headline": "Titans shut down Chimere Dike, say WR to have shoulder surgery",
-      "href": "/nfl/story/_/id/50685450/titans-wr-chimere-dike-season-shoulder-injury"
     },
     {
       "league": "MLB",
