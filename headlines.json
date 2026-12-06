@@ -1,7 +1,32 @@
 {
   "source": "ESPN league news feeds",
-  "refreshedAt": "2026-12-06T02:41:19Z",
+  "refreshedAt": "2026-12-06T10:54:58Z",
   "items": [
+    {
+      "league": "NBA",
+      "headline": "Jayson Tatum takes 'big step' with efficient night in Celtics' NBA Cup win",
+      "href": "/nba/story/_/id/50699248/tatum-pritchard-combine-50-nba-cup-win-pistons"
+    },
+    {
+      "league": "NHL",
+      "headline": "Which NHL coaches have the most wins in history?",
+      "href": "/nhl/story/_/id/48431082/which-nhl-coaches-most-wins-history"
+    },
+    {
+      "league": "NHL",
+      "headline": "Rangers sign Vladimir Tarasenko to bolster injury-depleted lineup",
+      "href": "/nhl/story/_/id/50699606/rangers-sign-tarasenko-bolster-injury-depleted-lineup"
+    },
+    {
+      "league": "NHL",
+      "headline": "Toronto Maple Leafs rookie Gavin McKenna misses 1st game with upper-body injury",
+      "href": "/nhl/story/_/id/50699525/gavin-mckenna-misses-first-nhl-game-maple-leafs-fall"
+    },
+    {
+      "league": "NFL",
+      "headline": "Sources: QB Shough fined $50K for taking knee, not leaving field after injury",
+      "href": "/nfl/story/_/id/50693489/sources-saints-shough-fined-50k-attempt-delay-game"
+    },
     {
       "league": "NFL",
       "headline": "Seahawks rookie RB Price to miss rest of season after tearing ACL in practice",
@@ -16,11 +41,6 @@
       "league": "NFL",
       "headline": "Sources: Commanders not adding Brandon Aiyuk off practice squad",
       "href": "/nfl/story/_/id/50693361/sources-commanders-not-adding-brandon-aiyuk-practice-squad"
-    },
-    {
-      "league": "NFL",
-      "headline": "Sources: QB Shough fined $50K for taking knee, not leaving field after injury",
-      "href": "/nfl/story/_/id/50693489/sources-saints-shough-fined-50k-attempt-delay-game"
     },
     {
       "league": "NFL",
@@ -43,21 +63,6 @@
       "href": "/nba/story/_/id/50690481/victor-wembanyama-calls-spurs-starting-five-nba-best-nba-cup-win"
     },
     {
-      "league": "NFL",
-      "headline": "Jaguars sign safety Jessie Bates to 3-year, $66M extension",
-      "href": "/nfl/story/_/id/50692102/jaguars-sign-safety-jessie-bates-3-year-66m-extension"
-    },
-    {
-      "league": "NBA",
-      "headline": "Stephen Curry back at Warriors practice as he nears return",
-      "href": "/nba/story/_/id/50687095/stephen-curry-back-warriors-practice-nears-return"
-    },
-    {
-      "league": "NHL",
-      "headline": "Which NHL coaches have the most wins in history?",
-      "href": "/nhl/story/_/id/48431082/which-nhl-coaches-most-wins-history"
-    },
-    {
       "league": "MLB",
       "headline": "Winners, losers and takeaways from MLB's free agent frenzy",
       "href": "/mlb/story/_/id/50677325/winners-losers-offseason-free-agent-frenzy"
@@ -66,11 +71,6 @@
       "league": "MLB",
       "headline": "Sources: MLBPA to start stipend payments amid lockout",
       "href": "/mlb/story/_/id/50682472/mlbpa-start-stipend-payments-amid-lockout-2028"
-    },
-    {
-      "league": "NHL",
-      "headline": "Winners and losers of the Red Wings matching Simon Edvinsson's offer sheet",
-      "href": "/nhl/story/_/id/50683712/nhl-2026-27-red-wings-simon-edvinsson-offer-sheet-seattle-kraker-winners-losers"
     }
   ]
 }
