@@ -1,7 +1,17 @@
 {
   "source": "ESPN league news feeds",
-  "refreshedAt": "2026-12-05T21:31:27Z",
+  "refreshedAt": "2026-12-06T02:41:19Z",
   "items": [
+    {
+      "league": "NFL",
+      "headline": "Seahawks rookie RB Price to miss rest of season after tearing ACL in practice",
+      "href": "/nfl/story/_/id/50694733/source-seahawks-rookie-rb-jadarian-price-torn-acl"
+    },
+    {
+      "league": "NBA",
+      "headline": "Sources: Warriors expect Stephen Curry back vs. Pelicans on Monday",
+      "href": "/nba/story/_/id/50695591/sources-warriors-expect-stephen-curry-back-vs-pelicans"
+    },
     {
       "league": "NFL",
       "headline": "Sources: Commanders not adding Brandon Aiyuk off practice squad",
@@ -43,19 +53,9 @@
       "href": "/nba/story/_/id/50687095/stephen-curry-back-warriors-practice-nears-return"
     },
     {
-      "league": "NFL",
-      "headline": "Bengals' Joe Burrow navigates ankle injury like wily vet",
-      "href": "/nfl/story/_/id/50686588/bengals-joe-burrow-navigates-ankle"
-    },
-    {
       "league": "NHL",
       "headline": "Which NHL coaches have the most wins in history?",
       "href": "/nhl/story/_/id/48431082/which-nhl-coaches-most-wins-history"
-    },
-    {
-      "league": "NBA",
-      "headline": "Pistons' Cade Cunningham ruled out for NBA Cup game vs. Celtics",
-      "href": "/nba/story/_/id/50687378/pistons-cade-cunningham-nba-cup-game-vs-celtics"
     },
     {
       "league": "MLB",
