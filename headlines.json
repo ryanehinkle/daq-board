@@ -1,31 +1,26 @@
 {
   "source": "ESPN league news feeds",
-  "refreshedAt": "2026-12-06T19:01:44Z",
+  "refreshedAt": "2026-12-07T01:07:56Z",
   "items": [
     {
       "league": "NFL",
-      "headline": "Falcons quarterback Michael Penix suffers shoulder injury against Lions",
-      "href": "/nfl/story/_/id/50704717/falcons-quarterback-michael-penix-suffers-shoulder-injury"
+      "headline": "Shedeur Sanders pays homage to dad, Deion, with high step in Browns' win",
+      "href": "/nfl/story/_/id/50708715/shedeur-sanders-pays-homage-dad-deion-high-step-win"
+    },
+    {
+      "league": "NFL",
+      "headline": "Brock Purdy caps whirlwind weekend by leading 49ers to win",
+      "href": "/nfl/story/_/id/50708996/brock-purdy-whirlwind-weekend-49ers-win-giants"
+    },
+    {
+      "league": "NFL",
+      "headline": "Malik Mustapha, C.J. West exit Niners' win with injuries",
+      "href": "/nfl/story/_/id/50708134/malik-mustapha-cj-west-exit-niners-win-injuries"
     },
     {
       "league": "NHL",
       "headline": "Maple Leafs rookie Gavin McKenna misses first game with upper-body injury",
       "href": "/nhl/story/_/id/50699525/gavin-mckenna-misses-first-nhl-game-maple-leafs-fall"
-    },
-    {
-      "league": "NFL",
-      "headline": "Bengals WR Tee Higgins a last-minute scratch vs. Browns, 2nd straight game out",
-      "href": "/nfl/story/_/id/50703237/bengals-wr-tee-higgins-last-minute-scratch-browns"
-    },
-    {
-      "league": "NFL",
-      "headline": "Deshaun Watson set for March surgery after LCL repair, but QB's future in doubt",
-      "href": "/nfl/story/_/id/50691775/deshaun-watson-set-2nd-surgery-march-lcl-repair"
-    },
-    {
-      "league": "NFL",
-      "headline": "Falcons QB Michael Penix Jr. expected to start vs. Lions, sources say",
-      "href": "/nfl/story/_/id/50701416/sources-falcons-qb-michael-penix-jr-set-start-vs-lions"
     },
     {
       "league": "NHL",
@@ -38,29 +33,29 @@
       "href": "/nba/story/_/id/50699248/tatum-pritchard-combine-50-nba-cup-win-pistons"
     },
     {
-      "league": "NFL",
-      "headline": "Sources: QB Shough fined $50K for taking knee, not leaving field after injury",
-      "href": "/nfl/story/_/id/50693489/sources-saints-shough-fined-50k-attempt-delay-game"
-    },
-    {
-      "league": "NFL",
-      "headline": "Sources: Seahawks tried to sign Daniel Jones, but QB chose to stay with Falcons",
-      "href": "/nfl/story/_/id/50697224/sources-seahawks-tried-sign-daniel-jones-falcons"
-    },
-    {
       "league": "NHL",
       "headline": "Which NHL coaches have the most wins in history?",
       "href": "/nhl/story/_/id/48431082/which-nhl-coaches-most-wins-history"
     },
     {
-      "league": "NFL",
-      "headline": "Seahawks rookie RB Price to miss rest of season after tearing ACL in practice",
-      "href": "/nfl/story/_/id/50694733/source-seahawks-rookie-rb-jadarian-price-torn-acl"
-    },
-    {
       "league": "NBA",
       "headline": "Sources: Warriors expect Stephen Curry back vs. Pelicans on Monday",
       "href": "/nba/story/_/id/50695591/sources-warriors-expect-stephen-curry-back-vs-pelicans"
+    },
+    {
+      "league": "NBA",
+      "headline": "Hawks' Lu Dort exits NBA Cup quarterfinal win with left shoulder contusion",
+      "href": "/nba/story/_/id/50689282/hawks-lu-dort-exits-nba-cup-game-vs-76ers-left-shoulder-contusion"
+    },
+    {
+      "league": "NBA",
+      "headline": "Hawks end Sixers' perfect run in clutch games, advance to NBA Cup semifinals",
+      "href": "/nba/story/_/id/50690040/hawks-rally-sixers-clutch-advance-nba-cup-semifinals"
+    },
+    {
+      "league": "NBA",
+      "headline": "Victor Wembanyama calls Spurs' starting five NBA's best after scoring 40 in win",
+      "href": "/nba/story/_/id/50690481/victor-wembanyama-calls-spurs-starting-five-nba-best-nba-cup-win"
     },
     {
       "league": "MLB",
