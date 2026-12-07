@@ -1,36 +1,16 @@
 {
   "source": "ESPN league news feeds",
-  "refreshedAt": "2026-12-07T01:07:56Z",
+  "refreshedAt": "2026-12-07T09:46:03Z",
   "items": [
     {
-      "league": "NFL",
-      "headline": "Shedeur Sanders pays homage to dad, Deion, with high step in Browns' win",
-      "href": "/nfl/story/_/id/50708715/shedeur-sanders-pays-homage-dad-deion-high-step-win"
-    },
-    {
-      "league": "NFL",
-      "headline": "Brock Purdy caps whirlwind weekend by leading 49ers to win",
-      "href": "/nfl/story/_/id/50708996/brock-purdy-whirlwind-weekend-49ers-win-giants"
-    },
-    {
-      "league": "NFL",
-      "headline": "Malik Mustapha, C.J. West exit Niners' win with injuries",
-      "href": "/nfl/story/_/id/50708134/malik-mustapha-cj-west-exit-niners-win-injuries"
-    },
-    {
-      "league": "NHL",
-      "headline": "Maple Leafs rookie Gavin McKenna misses first game with upper-body injury",
-      "href": "/nhl/story/_/id/50699525/gavin-mckenna-misses-first-nhl-game-maple-leafs-fall"
-    },
-    {
-      "league": "NHL",
-      "headline": "Rangers sign Vladimir Tarasenko to bolster injury-depleted lineup",
-      "href": "/nhl/story/_/id/50699606/rangers-sign-tarasenko-bolster-injury-depleted-lineup"
-    },
-    {
       "league": "NBA",
-      "headline": "Jayson Tatum takes 'big step' with efficient night in Celtics' NBA Cup win",
-      "href": "/nba/story/_/id/50699248/tatum-pritchard-combine-50-nba-cup-win-pistons"
+      "headline": "Luka Doncic battles through calf contusion, steers Lakers' win over Thunder",
+      "href": "/nba/story/_/id/50711577/hobbled-calf-contusion-doncic-keys-lakers-win-thunder"
+    },
+    {
+      "league": "NFL",
+      "headline": "Steelers poke fun at Texans after SNF win to headline NFL Week 13 trolls",
+      "href": "/nfl/story/_/id/50707547/nfl-week-13-trolls"
     },
     {
       "league": "NHL",
@@ -39,23 +19,13 @@
     },
     {
       "league": "NBA",
-      "headline": "Sources: Warriors expect Stephen Curry back vs. Pelicans on Monday",
-      "href": "/nba/story/_/id/50695591/sources-warriors-expect-stephen-curry-back-vs-pelicans"
+      "headline": "Wizards win for first time under Caporn, hand Knicks 5th straight loss",
+      "href": "/nba/story/_/id/50710141/wiz-get-caporn-first-win-hand-knicks-5th-straight-loss"
     },
     {
-      "league": "NBA",
-      "headline": "Hawks' Lu Dort exits NBA Cup quarterfinal win with left shoulder contusion",
-      "href": "/nba/story/_/id/50689282/hawks-lu-dort-exits-nba-cup-game-vs-76ers-left-shoulder-contusion"
-    },
-    {
-      "league": "NBA",
-      "headline": "Hawks end Sixers' perfect run in clutch games, advance to NBA Cup semifinals",
-      "href": "/nba/story/_/id/50690040/hawks-rally-sixers-clutch-advance-nba-cup-semifinals"
-    },
-    {
-      "league": "NBA",
-      "headline": "Victor Wembanyama calls Spurs' starting five NBA's best after scoring 40 in win",
-      "href": "/nba/story/_/id/50690481/victor-wembanyama-calls-spurs-starting-five-nba-best-nba-cup-win"
+      "league": "NFL",
+      "headline": "Bears find way to 'crack the code' in seventh straight win",
+      "href": "/nfl/story/_/id/50709168/bears-defense-ben-johnson-caleb-williams"
     },
     {
       "league": "MLB",
