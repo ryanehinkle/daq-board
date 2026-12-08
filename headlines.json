@@ -1,11 +1,41 @@
 {
   "source": "ESPN league news feeds",
-  "refreshedAt": "2026-12-07T23:23:11Z",
+  "refreshedAt": "2026-12-08T08:23:54Z",
   "items": [
     {
+      "league": "NBA",
+      "headline": "Draymond Green, reflecting on incident with Jordan Poole, says 'He was wronged'",
+      "href": "/nba/story/_/id/50720165/after-postgame-game-hug-jordan-poole-draymond-green-reflects-situation-says-was-immature-one"
+    },
+    {
+      "league": "NBA",
+      "headline": "Curry, 'national treasure,' returns from 9-game absence, nets 47 in Warriors' win",
+      "href": "/nba/story/_/id/50719655/stephen-curry-scores-47-return-warriors-top-pelicans"
+    },
+    {
+      "league": "NHL",
+      "headline": "Devils win eighth straight, tie franchise record with 9 goals in rout of Rangers",
+      "href": "/nhl/story/_/id/50719997/devils-tie-franchise-record-goals-9-2-rout-rangers"
+    },
+    {
+      "league": "NBA",
+      "headline": "Scottie Barnes ties Raptors' record with 54 points in win",
+      "href": "/nba/story/_/id/50719275/scottie-barnes-ties-raptors-record-54-points-win"
+    },
+    {
+      "league": "NBA",
+      "headline": "Sources: Buss family expected to sell Lakers stake to Josh Kushner, Bob Iger",
+      "href": "/nba/story/_/id/50719313/buss-family-expected-agree-sell-lakers-stake-josh-kushner-bob-iger"
+    },
+    {
       "league": "NFL",
-      "headline": "Bears coach Ben Johnson unconcerned about Caleb Williams' finger injury",
-      "href": "/nfl/story/_/id/50717005/bears-johnson-unconcerned-caleb-williams-finger-injury"
+      "headline": "Seahawks poke fun at Cowboys after MNF win to headline NFL Week 13 trolls",
+      "href": "/nfl/story/_/id/50707547/nfl-week-13-trolls"
+    },
+    {
+      "league": "NFL",
+      "headline": "Eagles QB Jalen Hurts FAQ: Recovery, contract, NFLPA review and more",
+      "href": "/nfl/story/_/id/50676285/eagles-jalen-hurts-faq-recovery-contract-nflpa-review"
     },
     {
       "league": "NFL",
@@ -14,13 +44,13 @@
     },
     {
       "league": "NFL",
-      "headline": "RB J.K. Dobbins signs one-year deal with Jaguars",
-      "href": "/nfl/story/_/id/50714612/agents-rb-jk-dobbins-signing-one-year-deal-jaguars"
+      "headline": "49ers' C.J. West expected to miss 3-4 weeks after tests show MCL injury",
+      "href": "/nfl/story/_/id/50717487/49ers-cj-west-likely-3-4-weeks-mcl-injury"
     },
     {
       "league": "NFL",
-      "headline": "Woeful Chargers fire OC Mike McDaniel amid first season with team",
-      "href": "/nfl/story/_/id/50714954/woeful-chargers-fire-oc-mike-mcdaniel"
+      "headline": "Bears coach Ben Johnson unconcerned about Caleb Williams' finger injury",
+      "href": "/nfl/story/_/id/50717005/bears-johnson-unconcerned-caleb-williams-finger-injury"
     },
     {
       "league": "NHL",
@@ -38,39 +68,9 @@
       "href": "/nfl/story/_/id/50715994/justin-tucker-likely-remain-chiefs-kicker-andy-reid-says"
     },
     {
-      "league": "NFL",
-      "headline": "Falcons rule out Michael Penix Jr. (shoulder) for Week 14",
-      "href": "/nfl/story/_/id/50715286/falcons-rule-michael-penix-jr-shoulder-week-14"
-    },
-    {
-      "league": "NFL",
-      "headline": "Rams' McVay expects Garrett to play against 49ers despite hamstring injury",
-      "href": "/nfl/story/_/id/50715337/rams-sean-mcvay-expects-myles-garrett-play-vs-49ers"
-    },
-    {
-      "league": "NFL",
-      "headline": "Bo Nix flies in Broncos linemen's youth coaches for Sunday's win",
-      "href": "/nfl/story/_/id/50714953/bo-nix-denver-broncos-linemen-youth-coaches"
-    },
-    {
-      "league": "NHL",
-      "headline": "Simon Edvinsson says dispute with Red Wings was personal",
-      "href": "/nhl/story/_/id/50715118/simon-edvinsson-says-dispute-red-wings-was-personal"
-    },
-    {
       "league": "MLB",
       "headline": "Report: MLB, union suspend drug testing following lapse of agreement",
       "href": "/mlb/story/_/id/50714680/mlb-union-suspend-drug-testing-according-report"
-    },
-    {
-      "league": "NBA",
-      "headline": "Wizards win for first time under Caporn, hand Knicks 5th straight loss",
-      "href": "/nba/story/_/id/50710141/wiz-get-caporn-first-win-hand-knicks-5th-straight-loss"
-    },
-    {
-      "league": "NBA",
-      "headline": "Luka Doncic battles through calf contusion, steers Lakers' win over Thunder",
-      "href": "/nba/story/_/id/50711577/hobbled-calf-contusion-doncic-keys-lakers-win-thunder"
     }
   ]
 }
