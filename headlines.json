@@ -1,7 +1,37 @@
 {
   "source": "ESPN league news feeds",
-  "refreshedAt": "2026-12-08T08:23:54Z",
+  "refreshedAt": "2026-12-08T20:41:22Z",
   "items": [
+    {
+      "league": "NFL",
+      "headline": "Roethlisberger, Peterson, Gronkowski, Brown, Sherman advance in HOF voting",
+      "href": "/nfl/story/_/id/50723014/pro-football-hall-fame-trims-2027-player-nominees-25"
+    },
+    {
+      "league": "NBA",
+      "headline": "Sources: Nancy Walton Laurie group favorite to win bid for NBA's Las Vegas team",
+      "href": "/nba/story/_/id/50721156/sources-walmart-heiress-favorite-win-bid-nba-vegas-team"
+    },
+    {
+      "league": "NBA",
+      "headline": "Grizzlies' leading scorer Ty Jerome (hamstring) to miss NBA Cup semi vs. Spurs",
+      "href": "/nba/story/_/id/50723633/grizzlies-jerome-hamstring-miss-nba-cup-semi-vs-spurs"
+    },
+    {
+      "league": "MLB",
+      "headline": "Writer Scott Miller, who died in 2025, wins BBWAA Career Excellence Award",
+      "href": "/mlb/story/_/id/50723479/late-writer-scott-miller-wins-bbwaa-career-excellence-award"
+    },
+    {
+      "league": "NFL",
+      "headline": "Vikings LB Andrew Van Ginkel (shoulder) out for season",
+      "href": "/nfl/story/_/id/50722679/vikings-andrew-van-ginkel-shoulder-year-sources-say"
+    },
+    {
+      "league": "NHL",
+      "headline": "NHL trade tiers: Could we see another superstar on the move?",
+      "href": "/nhl/story/_/id/50716840/nhl-2026-27-trades-rankings-tiers-top-players-free-agents-contracts"
+    },
     {
       "league": "NBA",
       "headline": "Draymond Green, reflecting on incident with Jordan Poole, says 'He was wronged'",
@@ -28,44 +58,14 @@
       "href": "/nba/story/_/id/50719313/buss-family-expected-agree-sell-lakers-stake-josh-kushner-bob-iger"
     },
     {
-      "league": "NFL",
-      "headline": "Seahawks poke fun at Cowboys after MNF win to headline NFL Week 13 trolls",
-      "href": "/nfl/story/_/id/50707547/nfl-week-13-trolls"
-    },
-    {
-      "league": "NFL",
-      "headline": "Eagles QB Jalen Hurts FAQ: Recovery, contract, NFLPA review and more",
-      "href": "/nfl/story/_/id/50676285/eagles-jalen-hurts-faq-recovery-contract-nflpa-review"
-    },
-    {
-      "league": "NFL",
-      "headline": "Testing shows Eagles QB Jalen Hurts' blood clots have decreased, agent says",
-      "href": "/nfl/story/_/id/50716959/agent-eagles-jalen-hurts-making-positive-progress-recovery"
-    },
-    {
-      "league": "NFL",
-      "headline": "49ers' C.J. West expected to miss 3-4 weeks after tests show MCL injury",
-      "href": "/nfl/story/_/id/50717487/49ers-cj-west-likely-3-4-weeks-mcl-injury"
-    },
-    {
-      "league": "NFL",
-      "headline": "Bears coach Ben Johnson unconcerned about Caleb Williams' finger injury",
-      "href": "/nfl/story/_/id/50717005/bears-johnson-unconcerned-caleb-williams-finger-injury"
-    },
-    {
       "league": "NHL",
       "headline": "Avalanche win 8th straight with shootout victory vs. Islanders",
       "href": "/nhl/story/_/id/50716670/avalanche-win-8th-straight-shootout-victory-vs-islanders"
     },
     {
-      "league": "NFL",
-      "headline": "Lions OT Sewell (knee) has 'chance' to return in 6 weeks; RB Gibbs (ankle) 'sore'",
-      "href": "/nfl/story/_/id/50715988/lions-ot-sewell-knee-chance-return-six-weeks"
-    },
-    {
-      "league": "NFL",
-      "headline": "Justin Tucker likely to remain Chiefs' kicker, Andy Reid says",
-      "href": "/nfl/story/_/id/50715994/justin-tucker-likely-remain-chiefs-kicker-andy-reid-says"
+      "league": "NHL",
+      "headline": "Simon Edvinsson says dispute with Red Wings was personal",
+      "href": "/nhl/story/_/id/50715118/simon-edvinsson-says-dispute-red-wings-was-personal"
     },
     {
       "league": "MLB",
