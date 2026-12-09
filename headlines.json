@@ -1,11 +1,36 @@
 {
   "source": "ESPN league news feeds",
-  "refreshedAt": "2026-12-08T20:41:22Z",
+  "refreshedAt": "2026-12-09T05:05:53Z",
   "items": [
     {
+      "league": "NBA",
+      "headline": "Spurs' Dylan Harper ruled out of NBA Cup semifinal with ankle injury",
+      "href": "/nba/story/_/id/50728431/spurs-dylan-harper-exits-nba-cup-semifinal-vs-grizzlies-ankle-injury"
+    },
+    {
+      "league": "NHL",
+      "headline": "Which NHL coaches have the most wins in history?",
+      "href": "/nhl/story/_/id/48431082/which-nhl-coaches-most-wins-history"
+    },
+    {
+      "league": "NBA",
+      "headline": "Raptors' Kawhi Leonard (knee) says not playing is 'frustrating'",
+      "href": "/nba/story/_/id/50727843/raptors-kawhi-leonard-knee-says-not-playing-frustrating"
+    },
+    {
+      "league": "NBA",
+      "headline": "Celtics beat Hawks to reach NBA Cup final for first time",
+      "href": "/nba/story/_/id/50727809/boston-celtics-beat-atlanta-hawks-reach-nba-cup-final"
+    },
+    {
       "league": "NFL",
-      "headline": "Roethlisberger, Peterson, Gronkowski, Brown, Sherman advance in HOF voting",
-      "href": "/nfl/story/_/id/50723014/pro-football-hall-fame-trims-2027-player-nominees-25"
+      "headline": "Source: Seahawks adding Joe Mixon to practice squad to bolster backfield depth",
+      "href": "/nfl/story/_/id/50727080/seahawks-signing-veteran-joe-mixon-practice-squad"
+    },
+    {
+      "league": "MLB",
+      "headline": "Major League Baseball, MLBPA set to resume bargaining meetings Thursday",
+      "href": "/mlb/story/_/id/50726030/mlb-players-union-set-resume-labor-talks-thursday"
     },
     {
       "league": "NBA",
@@ -13,19 +38,14 @@
       "href": "/nba/story/_/id/50721156/sources-walmart-heiress-favorite-win-bid-nba-vegas-team"
     },
     {
-      "league": "NBA",
-      "headline": "Grizzlies' leading scorer Ty Jerome (hamstring) to miss NBA Cup semi vs. Spurs",
-      "href": "/nba/story/_/id/50723633/grizzlies-jerome-hamstring-miss-nba-cup-semi-vs-spurs"
+      "league": "NFL",
+      "headline": "Roethlisberger, Peterson, Gronkowski, Brown, Sherman advance in HOF voting",
+      "href": "/nfl/story/_/id/50723014/pro-football-hall-fame-trims-2027-player-nominees-25"
     },
     {
       "league": "MLB",
       "headline": "Writer Scott Miller, who died in 2025, wins BBWAA Career Excellence Award",
       "href": "/mlb/story/_/id/50723479/late-writer-scott-miller-wins-bbwaa-career-excellence-award"
-    },
-    {
-      "league": "NFL",
-      "headline": "Vikings LB Andrew Van Ginkel (shoulder) out for season",
-      "href": "/nfl/story/_/id/50722679/vikings-andrew-van-ginkel-shoulder-year-sources-say"
     },
     {
       "league": "NHL",
@@ -51,26 +71,6 @@
       "league": "NBA",
       "headline": "Scottie Barnes ties Raptors' record with 54 points in win",
       "href": "/nba/story/_/id/50719275/scottie-barnes-ties-raptors-record-54-points-win"
-    },
-    {
-      "league": "NBA",
-      "headline": "Sources: Buss family expected to sell Lakers stake to Josh Kushner, Bob Iger",
-      "href": "/nba/story/_/id/50719313/buss-family-expected-agree-sell-lakers-stake-josh-kushner-bob-iger"
-    },
-    {
-      "league": "NHL",
-      "headline": "Avalanche win 8th straight with shootout victory vs. Islanders",
-      "href": "/nhl/story/_/id/50716670/avalanche-win-8th-straight-shootout-victory-vs-islanders"
-    },
-    {
-      "league": "NHL",
-      "headline": "Simon Edvinsson says dispute with Red Wings was personal",
-      "href": "/nhl/story/_/id/50715118/simon-edvinsson-says-dispute-red-wings-was-personal"
-    },
-    {
-      "league": "MLB",
-      "headline": "Report: MLB, union suspend drug testing following lapse of agreement",
-      "href": "/mlb/story/_/id/50714680/mlb-union-suspend-drug-testing-according-report"
     }
   ]
 }
