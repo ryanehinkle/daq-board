@@ -1,16 +1,11 @@
 {
   "source": "ESPN league news feeds",
-  "refreshedAt": "2026-12-09T05:05:53Z",
+  "refreshedAt": "2026-12-09T18:52:25Z",
   "items": [
     {
-      "league": "NBA",
-      "headline": "Spurs' Dylan Harper ruled out of NBA Cup semifinal with ankle injury",
-      "href": "/nba/story/_/id/50728431/spurs-dylan-harper-exits-nba-cup-semifinal-vs-grizzlies-ankle-injury"
-    },
-    {
-      "league": "NHL",
-      "headline": "Which NHL coaches have the most wins in history?",
-      "href": "/nhl/story/_/id/48431082/which-nhl-coaches-most-wins-history"
+      "league": "NFL",
+      "headline": "Texans place RB David Montgomery on injured reserve with foot injury",
+      "href": "/nfl/story/_/id/50733073/texans-place-rb-david-montgomery-ir-foot-injury"
     },
     {
       "league": "NBA",
@@ -19,13 +14,8 @@
     },
     {
       "league": "NBA",
-      "headline": "Celtics beat Hawks to reach NBA Cup final for first time",
-      "href": "/nba/story/_/id/50727809/boston-celtics-beat-atlanta-hawks-reach-nba-cup-final"
-    },
-    {
-      "league": "NFL",
-      "headline": "Source: Seahawks adding Joe Mixon to practice squad to bolster backfield depth",
-      "href": "/nfl/story/_/id/50727080/seahawks-signing-veteran-joe-mixon-practice-squad"
+      "headline": "What to make of the early-season NBA injury wave: Theories, potential solutions",
+      "href": "/nba/story/_/id/50658808/nba-early-season-injuries-causes"
     },
     {
       "league": "MLB",
@@ -33,14 +23,24 @@
       "href": "/mlb/story/_/id/50726030/mlb-players-union-set-resume-labor-talks-thursday"
     },
     {
-      "league": "NBA",
-      "headline": "Sources: Nancy Walton Laurie group favorite to win bid for NBA's Las Vegas team",
-      "href": "/nba/story/_/id/50721156/sources-walmart-heiress-favorite-win-bid-nba-vegas-team"
+      "league": "NFL",
+      "headline": "Source: Seahawks adding Joe Mixon to practice squad to bolster backfield depth",
+      "href": "/nfl/story/_/id/50727080/seahawks-signing-veteran-joe-mixon-practice-squad"
     },
     {
-      "league": "NFL",
-      "headline": "Roethlisberger, Peterson, Gronkowski, Brown, Sherman advance in HOF voting",
-      "href": "/nfl/story/_/id/50723014/pro-football-hall-fame-trims-2027-player-nominees-25"
+      "league": "NBA",
+      "headline": "Spurs' Dylan Harper, Keldon Johnson exit NBA Cup semifinal win with injuries",
+      "href": "/nba/story/_/id/50728431/spurs-dylan-harper-exits-nba-cup-semifinal-vs-grizzlies-ankle-injury"
+    },
+    {
+      "league": "NBA",
+      "headline": "Celtics beat Hawks behind Jayson Tatum to reach NBA Cup final",
+      "href": "/nba/story/_/id/50727809/boston-celtics-beat-atlanta-hawks-reach-nba-cup-final"
+    },
+    {
+      "league": "NHL",
+      "headline": "Which NHL coaches have the most wins in history?",
+      "href": "/nhl/story/_/id/48431082/which-nhl-coaches-most-wins-history"
     },
     {
       "league": "MLB",
@@ -48,29 +48,9 @@
       "href": "/mlb/story/_/id/50723479/late-writer-scott-miller-wins-bbwaa-career-excellence-award"
     },
     {
-      "league": "NHL",
-      "headline": "NHL trade tiers: Could we see another superstar on the move?",
-      "href": "/nhl/story/_/id/50716840/nhl-2026-27-trades-rankings-tiers-top-players-free-agents-contracts"
-    },
-    {
-      "league": "NBA",
-      "headline": "Draymond Green, reflecting on incident with Jordan Poole, says 'He was wronged'",
-      "href": "/nba/story/_/id/50720165/after-postgame-game-hug-jordan-poole-draymond-green-reflects-situation-says-was-immature-one"
-    },
-    {
-      "league": "NBA",
-      "headline": "Curry, 'national treasure,' returns from 9-game absence, nets 47 in Warriors' win",
-      "href": "/nba/story/_/id/50719655/stephen-curry-scores-47-return-warriors-top-pelicans"
-    },
-    {
-      "league": "NHL",
-      "headline": "Devils win eighth straight, tie franchise record with 9 goals in rout of Rangers",
-      "href": "/nhl/story/_/id/50719997/devils-tie-franchise-record-goals-9-2-rout-rangers"
-    },
-    {
-      "league": "NBA",
-      "headline": "Scottie Barnes ties Raptors' record with 54 points in win",
-      "href": "/nba/story/_/id/50719275/scottie-barnes-ties-raptors-record-54-points-win"
+      "league": "MLB",
+      "headline": "Report: MLB, union suspend drug testing following lapse of agreement",
+      "href": "/mlb/story/_/id/50714680/mlb-union-suspend-drug-testing-according-report"
     }
   ]
 }
