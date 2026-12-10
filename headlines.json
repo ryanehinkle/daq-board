@@ -1,21 +1,66 @@
 {
   "source": "ESPN league news feeds",
-  "refreshedAt": "2026-12-09T18:52:25Z",
+  "refreshedAt": "2026-12-10T07:58:41Z",
   "items": [
     {
+      "league": "NHL",
+      "headline": "Which NHL coaches have the most wins in history?",
+      "href": "/nhl/story/_/id/48431082/which-nhl-coaches-most-wins-history"
+    },
+    {
       "league": "NFL",
-      "headline": "Texans place RB David Montgomery on injured reserve with foot injury",
-      "href": "/nfl/story/_/id/50733073/texans-place-rb-david-montgomery-ir-foot-injury"
+      "headline": "Joe Mixon, signed to Seahawks' practice squad, wants to show 'I've still got it'",
+      "href": "/nfl/story/_/id/50737985/rb-joe-mixon-signed-seahawks-practice-squad-wants-put-league-notice"
     },
     {
       "league": "NBA",
-      "headline": "Raptors' Kawhi Leonard (knee) says not playing is 'frustrating'",
-      "href": "/nba/story/_/id/50727843/raptors-kawhi-leonard-knee-says-not-playing-frustrating"
+      "headline": "Lakers rule out Luka Doncic vs. Jazz due to calf contusion",
+      "href": "/nba/story/_/id/50736875/lakers-rule-luka-doncic-vs-jazz-due-calf-contusion"
+    },
+    {
+      "league": "NFL",
+      "headline": "Sources: Jalen Hurts visits Eagles' facility again, takes part in some meetings",
+      "href": "/nfl/story/_/id/50735392/sources-jalen-hurts-visits-eagles-practice-facility"
+    },
+    {
+      "league": "NFL",
+      "headline": "Raiders' Brock Bowers (ankle) expected to play vs. Chargers, Klint Kubiak says",
+      "href": "/nfl/story/_/id/50735695/raiders-brock-bowers-expected-play-vs-chargers-missing-games-ankle-injury"
+    },
+    {
+      "league": "NFL",
+      "headline": "Commanders LT Laremy Tunsil won't return in regular season, says Dan Quinn",
+      "href": "/nfl/story/_/id/50735333/commanders-lt-laremy-tunsil-remainder-regular-season"
+    },
+    {
+      "league": "NHL",
+      "headline": "Bruins' David Pastrnak back on IR two games after return",
+      "href": "/nhl/story/_/id/50735491/bruins-david-pastrnak-back-ir-two-games-return"
     },
     {
       "league": "NBA",
-      "headline": "What to make of the early-season NBA injury wave: Theories, potential solutions",
-      "href": "/nba/story/_/id/50658808/nba-early-season-injuries-causes"
+      "headline": "Kawhi Leonard assigned to G League for practice amid knee rehab",
+      "href": "/nba/story/_/id/50734990/kawhi-leonard-assigned-g-league-latest-recovery-step"
+    },
+    {
+      "league": "NFL",
+      "headline": "Free agent WR Tyreek Hill suspended by NFL for remainder of 2026 season",
+      "href": "/nfl/story/_/id/50734700/tyreek-hill-suspended-nfl-remainder-2026-season"
+    },
+    {
+      "league": "NFL",
+      "headline": "Bears coach Johnson says CB Stevenson's release in 'best interest of everybody'",
+      "href": "/nfl/story/_/id/50733764/bears-johnson-cb-stevenson-release-mutually-beneficial"
+    },
+    {
+      "league": "NFL",
+      "headline": "Browns' Shedeur Sanders, always confident, says Todd Monken's belief 'helpful'",
+      "href": "/nfl/story/_/id/50734003/browns-sanders-always-confident-says-monken-belief-helpful"
+    },
+    {
+      "league": "NFL",
+      "headline": "Ravens, facing blown lead record, need mentality change, Kyle Hamilton says",
+      "href": "/nfl/story/_/id/50733667/kyle-hamilton-suggests-animalistic-mindset-ravens"
     },
     {
       "league": "MLB",
@@ -23,34 +68,9 @@
       "href": "/mlb/story/_/id/50726030/mlb-players-union-set-resume-labor-talks-thursday"
     },
     {
-      "league": "NFL",
-      "headline": "Source: Seahawks adding Joe Mixon to practice squad to bolster backfield depth",
-      "href": "/nfl/story/_/id/50727080/seahawks-signing-veteran-joe-mixon-practice-squad"
-    },
-    {
-      "league": "NBA",
-      "headline": "Spurs' Dylan Harper, Keldon Johnson exit NBA Cup semifinal win with injuries",
-      "href": "/nba/story/_/id/50728431/spurs-dylan-harper-exits-nba-cup-semifinal-vs-grizzlies-ankle-injury"
-    },
-    {
-      "league": "NBA",
-      "headline": "Celtics beat Hawks behind Jayson Tatum to reach NBA Cup final",
-      "href": "/nba/story/_/id/50727809/boston-celtics-beat-atlanta-hawks-reach-nba-cup-final"
-    },
-    {
-      "league": "NHL",
-      "headline": "Which NHL coaches have the most wins in history?",
-      "href": "/nhl/story/_/id/48431082/which-nhl-coaches-most-wins-history"
-    },
-    {
       "league": "MLB",
       "headline": "Writer Scott Miller, who died in 2025, wins BBWAA Career Excellence Award",
       "href": "/mlb/story/_/id/50723479/late-writer-scott-miller-wins-bbwaa-career-excellence-award"
-    },
-    {
-      "league": "MLB",
-      "headline": "Report: MLB, union suspend drug testing following lapse of agreement",
-      "href": "/mlb/story/_/id/50714680/mlb-union-suspend-drug-testing-according-report"
     }
   ]
 }
