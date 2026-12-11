@@ -1,36 +1,66 @@
 {
   "source": "ESPN league news feeds",
-  "refreshedAt": "2026-12-10T07:58:41Z",
+  "refreshedAt": "2026-12-11T01:23:46Z",
   "items": [
     {
-      "league": "NHL",
-      "headline": "Which NHL coaches have the most wins in history?",
-      "href": "/nhl/story/_/id/48431082/which-nhl-coaches-most-wins-history"
+      "league": "NFL",
+      "headline": "Giants' Malik Nabers denies mocking or yelling at J.J. McCarthy on Sunday",
+      "href": "/nfl/story/_/id/50745368/giants-malik-nabers-denies-mocking-jj-mccarthy-sunday"
     },
     {
       "league": "NFL",
-      "headline": "Joe Mixon, signed to Seahawks' practice squad, wants to show 'I've still got it'",
-      "href": "/nfl/story/_/id/50737985/rb-joe-mixon-signed-seahawks-practice-squad-wants-put-league-notice"
+      "headline": "Truck driver's attorneys say lawsuit vs. Mark Sanchez 'successfully resolved'",
+      "href": "/nfl/story/_/id/50746310/truck-driver-attorneys-say-lawsuit-vs-mark-sanchez-resolved"
+    },
+    {
+      "league": "NFL",
+      "headline": "Sources: Tyrique Stevenson signing with Dolphins after being released by Bears",
+      "href": "/nfl/story/_/id/50745907/sources-cb-tyrique-stevenson-signing-dolphins"
+    },
+    {
+      "league": "NFL",
+      "headline": "With hamstring 'great,' Bengals' Tee Higgins expecting to return vs. Chiefs",
+      "href": "/nfl/story/_/id/50745437/bengals-tee-higgins-hamstring-expects-face-chiefs"
+    },
+    {
+      "league": "MLB",
+      "headline": "Mets' Ethan Wilson wins Fishel Award for MLB PR excellence",
+      "href": "/mlb/story/_/id/50746108/mets-ethan-wilson-wins-fishel-award-mlb-pr-excellence"
     },
     {
       "league": "NBA",
-      "headline": "Lakers rule out Luka Doncic vs. Jazz due to calf contusion",
-      "href": "/nba/story/_/id/50736875/lakers-rule-luka-doncic-vs-jazz-due-calf-contusion"
+      "headline": "Sources: Cade Cunningham expected to miss two more weeks before knee reevaluated",
+      "href": "/nba/story/_/id/50744538/sources-pistons-cade-cunningham-set-miss-another-2-weeks"
     },
     {
       "league": "NFL",
-      "headline": "Sources: Jalen Hurts visits Eagles' facility again, takes part in some meetings",
-      "href": "/nfl/story/_/id/50735392/sources-jalen-hurts-visits-eagles-practice-facility"
+      "headline": "Commanders QB Jayden Daniels says ankle 'feels good,' he'll have no limitations",
+      "href": "/nfl/story/_/id/50744979/commanders-qb-jayden-daniels-says-ankle-feels-good"
     },
     {
       "league": "NFL",
-      "headline": "Raiders' Brock Bowers (ankle) expected to play vs. Chargers, Klint Kubiak says",
-      "href": "/nfl/story/_/id/50735695/raiders-brock-bowers-expected-play-vs-chargers-missing-games-ankle-injury"
+      "headline": "Falcons QB Michael Penix says he has Grade 2 AC joint sprain",
+      "href": "/nfl/story/_/id/50744882/falcons-michael-penix-says-grade-2-ac-joint-sprain"
+    },
+    {
+      "league": "NBA",
+      "headline": "Celtics' Brad Stevens happy to return to Butler for NBA Cup Final",
+      "href": "/nba/story/_/id/50744588/celtics-brad-stevens-happy-return-butler-nba-cup"
+    },
+    {
+      "league": "NBA",
+      "headline": "Sources: Spurs' Keldon Johnson to be out a few weeks with hamstring strain",
+      "href": "/nba/story/_/id/50742624/sources-spurs-keldon-johnson-weeks"
     },
     {
       "league": "NFL",
-      "headline": "Commanders LT Laremy Tunsil won't return in regular season, says Dan Quinn",
-      "href": "/nfl/story/_/id/50735333/commanders-lt-laremy-tunsil-remainder-regular-season"
+      "headline": "Free agent DT Perrion Winfrey suspended by NFL for at least one year",
+      "href": "/nfl/story/_/id/50743259/dt-perrion-winfrey-suspended-nfl-least-one-year"
+    },
+    {
+      "league": "MLB",
+      "headline": "The biggest contender holes coming out of MLB's free agent frenzy",
+      "href": "/mlb/story/_/id/50732182/contender-holes-free-agency-lockout"
     },
     {
       "league": "NHL",
@@ -38,39 +68,9 @@
       "href": "/nhl/story/_/id/50735491/bruins-david-pastrnak-back-ir-two-games-return"
     },
     {
-      "league": "NBA",
-      "headline": "Kawhi Leonard assigned to G League for practice amid knee rehab",
-      "href": "/nba/story/_/id/50734990/kawhi-leonard-assigned-g-league-latest-recovery-step"
-    },
-    {
-      "league": "NFL",
-      "headline": "Free agent WR Tyreek Hill suspended by NFL for remainder of 2026 season",
-      "href": "/nfl/story/_/id/50734700/tyreek-hill-suspended-nfl-remainder-2026-season"
-    },
-    {
-      "league": "NFL",
-      "headline": "Bears coach Johnson says CB Stevenson's release in 'best interest of everybody'",
-      "href": "/nfl/story/_/id/50733764/bears-johnson-cb-stevenson-release-mutually-beneficial"
-    },
-    {
-      "league": "NFL",
-      "headline": "Browns' Shedeur Sanders, always confident, says Todd Monken's belief 'helpful'",
-      "href": "/nfl/story/_/id/50734003/browns-sanders-always-confident-says-monken-belief-helpful"
-    },
-    {
-      "league": "NFL",
-      "headline": "Ravens, facing blown lead record, need mentality change, Kyle Hamilton says",
-      "href": "/nfl/story/_/id/50733667/kyle-hamilton-suggests-animalistic-mindset-ravens"
-    },
-    {
-      "league": "MLB",
-      "headline": "Major League Baseball, MLBPA set to resume bargaining meetings Thursday",
-      "href": "/mlb/story/_/id/50726030/mlb-players-union-set-resume-labor-talks-thursday"
-    },
-    {
-      "league": "MLB",
-      "headline": "Writer Scott Miller, who died in 2025, wins BBWAA Career Excellence Award",
-      "href": "/mlb/story/_/id/50723479/late-writer-scott-miller-wins-bbwaa-career-excellence-award"
+      "league": "NHL",
+      "headline": "Which NHL coaches have the most wins in history?",
+      "href": "/nhl/story/_/id/48431082/which-nhl-coaches-most-wins-history"
     }
   ]
 }
