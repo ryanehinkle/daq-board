@@ -1,26 +1,46 @@
 {
   "source": "ESPN league news feeds",
-  "refreshedAt": "2026-12-11T01:23:46Z",
+  "refreshedAt": "2026-12-11T16:48:23Z",
   "items": [
     {
-      "league": "NFL",
-      "headline": "Giants' Malik Nabers denies mocking or yelling at J.J. McCarthy on Sunday",
-      "href": "/nfl/story/_/id/50745368/giants-malik-nabers-denies-mocking-jj-mccarthy-sunday"
+      "league": "NBA",
+      "headline": "NBA trade intel: What we're hearing on AD, Zion, Herro, more top targets",
+      "href": "/nba/story/_/id/50743336/trade-intel-davis-zion-sabonis-porzingis"
     },
     {
       "league": "NFL",
-      "headline": "Truck driver's attorneys say lawsuit vs. Mark Sanchez 'successfully resolved'",
-      "href": "/nfl/story/_/id/50746310/truck-driver-attorneys-say-lawsuit-vs-mark-sanchez-resolved"
+      "headline": "Source: LB Bobby Wagner signs to Lions' active roster, will play vs. Titans",
+      "href": "/nfl/story/_/id/50752239/source-lions-sign-lb-bobby-wagner-active-roster"
     },
     {
-      "league": "NFL",
-      "headline": "Sources: Tyrique Stevenson signing with Dolphins after being released by Bears",
-      "href": "/nfl/story/_/id/50745907/sources-cb-tyrique-stevenson-signing-dolphins"
+      "league": "NHL",
+      "headline": "Connor McDavid scores twice, joins rare club with 20-50 in first 35 games",
+      "href": "/nhl/story/_/id/50751445/connor-mcdavid-joins-lemieux-gretzky-rare-scoring-record"
     },
     {
-      "league": "NFL",
-      "headline": "With hamstring 'great,' Bengals' Tee Higgins expecting to return vs. Chiefs",
-      "href": "/nfl/story/_/id/50745437/bengals-tee-higgins-hamstring-expects-face-chiefs"
+      "league": "NBA",
+      "headline": "NBA trade grades: Trey Murphy to Nets, Michael Porter Jr. and picks to Pelicans",
+      "href": "/nba/story/_/id/50747479/trade-grades-nets-pelicans-porter-murphy"
+    },
+    {
+      "league": "NBA",
+      "headline": "NBA trade tracker: Every deal of the 2026-27 season",
+      "href": "/nba/story/_/id/50433531/nba-trade-tracker-deal-details-2026-27-season"
+    },
+    {
+      "league": "NBA",
+      "headline": "Nets acquiring Trey Murphy, Jordan Poole from Pelicans for Michael Porter, Terance Mann, two 1st-rounders, sources say",
+      "href": "/nba/story/_/id/50748959/sources-nets-acquiring-poole-murphy-pelicans-porter-two-1st-round-picks"
+    },
+    {
+      "league": "NBA",
+      "headline": "2026-27 NBA trade grades: Michael Porter Jr., Jalen Green and more deals",
+      "href": "/nba/story/_/id/50423627/2026-27-nba-trade-grades-contracts-new-deals-rosters-teams"
+    },
+    {
+      "league": "NHL",
+      "headline": "Sabres trade Ryan McLeod to Rangers, get back Braden Schneider",
+      "href": "/nhl/story/_/id/50748500/sabres-rangers-trade-braden-schneider-ryan-mcleod"
     },
     {
       "league": "MLB",
@@ -28,49 +48,19 @@
       "href": "/mlb/story/_/id/50746108/mets-ethan-wilson-wins-fishel-award-mlb-pr-excellence"
     },
     {
-      "league": "NBA",
-      "headline": "Sources: Cade Cunningham expected to miss two more weeks before knee reevaluated",
-      "href": "/nba/story/_/id/50744538/sources-pistons-cade-cunningham-set-miss-another-2-weeks"
-    },
-    {
-      "league": "NFL",
-      "headline": "Commanders QB Jayden Daniels says ankle 'feels good,' he'll have no limitations",
-      "href": "/nfl/story/_/id/50744979/commanders-qb-jayden-daniels-says-ankle-feels-good"
-    },
-    {
-      "league": "NFL",
-      "headline": "Falcons QB Michael Penix says he has Grade 2 AC joint sprain",
-      "href": "/nfl/story/_/id/50744882/falcons-michael-penix-says-grade-2-ac-joint-sprain"
-    },
-    {
-      "league": "NBA",
-      "headline": "Celtics' Brad Stevens happy to return to Butler for NBA Cup Final",
-      "href": "/nba/story/_/id/50744588/celtics-brad-stevens-happy-return-butler-nba-cup"
-    },
-    {
-      "league": "NBA",
-      "headline": "Sources: Spurs' Keldon Johnson to be out a few weeks with hamstring strain",
-      "href": "/nba/story/_/id/50742624/sources-spurs-keldon-johnson-weeks"
-    },
-    {
-      "league": "NFL",
-      "headline": "Free agent DT Perrion Winfrey suspended by NFL for at least one year",
-      "href": "/nfl/story/_/id/50743259/dt-perrion-winfrey-suspended-nfl-least-one-year"
-    },
-    {
       "league": "MLB",
       "headline": "The biggest contender holes coming out of MLB's free agent frenzy",
       "href": "/mlb/story/_/id/50732182/contender-holes-free-agency-lockout"
     },
     {
-      "league": "NHL",
-      "headline": "Bruins' David Pastrnak back on IR two games after return",
-      "href": "/nhl/story/_/id/50735491/bruins-david-pastrnak-back-ir-two-games-return"
+      "league": "MLB",
+      "headline": "Major League Baseball, MLBPA set to resume bargaining meetings Thursday",
+      "href": "/mlb/story/_/id/50726030/mlb-players-union-set-resume-labor-talks-thursday"
     },
     {
-      "league": "NHL",
-      "headline": "Which NHL coaches have the most wins in history?",
-      "href": "/nhl/story/_/id/48431082/which-nhl-coaches-most-wins-history"
+      "league": "MLB",
+      "headline": "Writer Scott Miller, who died in 2025, wins BBWAA Career Excellence Award",
+      "href": "/mlb/story/_/id/50723479/late-writer-scott-miller-wins-bbwaa-career-excellence-award"
     }
   ]
 }
