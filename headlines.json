@@ -1,7 +1,22 @@
 {
   "source": "ESPN league news feeds",
-  "refreshedAt": "2026-12-11T16:48:23Z",
+  "refreshedAt": "2026-12-12T08:28:36Z",
   "items": [
+    {
+      "league": "NBA",
+      "headline": "De'Aaron Fox exits Spurs' NBA Cup loss to Celtics with hamstring injury",
+      "href": "/nba/story/_/id/50757102/spurs-deaaron-fox-ruled-nba-cup-final-hamstring-injury"
+    },
+    {
+      "league": "NBA",
+      "headline": "Celtics' Jayson Tatum says no to raising NBA Cup banner to TD Garden rafters",
+      "href": "/nba/story/_/id/50758195/celtics-jayson-tatum-says-no-nba-cup-banner-td-garden"
+    },
+    {
+      "league": "NFL",
+      "headline": "Lions keeping TE Sam LaPorta with 4-year, $76M extension",
+      "href": "/nfl/story/_/id/50754728/lions-te-sam-laporta-reach-4-year-76m-extension"
+    },
     {
       "league": "NBA",
       "headline": "NBA trade intel: What we're hearing on AD, Zion, Herro, more top targets",
@@ -9,38 +24,43 @@
     },
     {
       "league": "NFL",
-      "headline": "Source: LB Bobby Wagner signs to Lions' active roster, will play vs. Titans",
-      "href": "/nfl/story/_/id/50752239/source-lions-sign-lb-bobby-wagner-active-roster"
+      "headline": "Lions RB Jahmyr Gibbs (ankle) returns to practice, feels 'really good'",
+      "href": "/nfl/story/_/id/50754623/lions-rb-jahmyr-gibbs-returns-practice-feels-really-good"
+    },
+    {
+      "league": "NFL",
+      "headline": "Bears RB D'Andre Swift questionable, CB Kyler Gordon set to play vs. Dolphins",
+      "href": "/nfl/story/_/id/50754421/bears-list-dandre-swift-questionable-vs-dolphins"
+    },
+    {
+      "league": "NBA",
+      "headline": "Sources: NBA slam dunk contest winner to be awarded $1M Topps trading card",
+      "href": "/nba/story/_/id/50752484/sources-nba-dunk-contest-champ-win-1m-topps-trading-card"
+    },
+    {
+      "league": "NBA",
+      "headline": "Notable pro sports trades between opponents on game day",
+      "href": "/nba/story/_/id/50752523/trades-opponents-game-day"
+    },
+    {
+      "league": "NFL",
+      "headline": "Ravens DE Trey Hendrickson (elbow) out vs. Buccaneers",
+      "href": "/nfl/story/_/id/50753785/ravens-de-trey-hendrickson-elbow-vs-buccaneers"
+    },
+    {
+      "league": "NHL",
+      "headline": "Capitals owner Ted Leonsis says Alex Ovechkin won't retire before end of season",
+      "href": "/nhl/story/_/id/50754051/capitals-owner-says-ovechkin-retire-end-season"
+    },
+    {
+      "league": "NFL",
+      "headline": "Bills sack leader Greg Rousseau (knee) out for SNF vs. Packers",
+      "href": "/nfl/story/_/id/50753779/bills-olb-greg-rousseau-knee-ruled-snf-vs-packers"
     },
     {
       "league": "NHL",
       "headline": "Connor McDavid scores twice, joins rare club with 20-50 in first 35 games",
       "href": "/nhl/story/_/id/50751445/connor-mcdavid-joins-lemieux-gretzky-rare-scoring-record"
-    },
-    {
-      "league": "NBA",
-      "headline": "NBA trade grades: Trey Murphy to Nets, Michael Porter Jr. and picks to Pelicans",
-      "href": "/nba/story/_/id/50747479/trade-grades-nets-pelicans-porter-murphy"
-    },
-    {
-      "league": "NBA",
-      "headline": "NBA trade tracker: Every deal of the 2026-27 season",
-      "href": "/nba/story/_/id/50433531/nba-trade-tracker-deal-details-2026-27-season"
-    },
-    {
-      "league": "NBA",
-      "headline": "Nets acquiring Trey Murphy, Jordan Poole from Pelicans for Michael Porter, Terance Mann, two 1st-rounders, sources say",
-      "href": "/nba/story/_/id/50748959/sources-nets-acquiring-poole-murphy-pelicans-porter-two-1st-round-picks"
-    },
-    {
-      "league": "NBA",
-      "headline": "2026-27 NBA trade grades: Michael Porter Jr., Jalen Green and more deals",
-      "href": "/nba/story/_/id/50423627/2026-27-nba-trade-grades-contracts-new-deals-rosters-teams"
-    },
-    {
-      "league": "NHL",
-      "headline": "Sabres trade Ryan McLeod to Rangers, get back Braden Schneider",
-      "href": "/nhl/story/_/id/50748500/sabres-rangers-trade-braden-schneider-ryan-mcleod"
     },
     {
       "league": "MLB",
@@ -51,16 +71,6 @@
       "league": "MLB",
       "headline": "The biggest contender holes coming out of MLB's free agent frenzy",
       "href": "/mlb/story/_/id/50732182/contender-holes-free-agency-lockout"
-    },
-    {
-      "league": "MLB",
-      "headline": "Major League Baseball, MLBPA set to resume bargaining meetings Thursday",
-      "href": "/mlb/story/_/id/50726030/mlb-players-union-set-resume-labor-talks-thursday"
-    },
-    {
-      "league": "MLB",
-      "headline": "Writer Scott Miller, who died in 2025, wins BBWAA Career Excellence Award",
-      "href": "/mlb/story/_/id/50723479/late-writer-scott-miller-wins-bbwaa-career-excellence-award"
     }
   ]
 }
