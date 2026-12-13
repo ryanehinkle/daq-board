@@ -1,61 +1,56 @@
 {
   "source": "ESPN league news feeds",
-  "refreshedAt": "2026-12-12T08:28:36Z",
+  "refreshedAt": "2026-12-13T00:27:26Z",
   "items": [
+    {
+      "league": "NBA",
+      "headline": "Sources: Veteran F Tobias Harris set to make season debut for depleted Spurs",
+      "href": "/nba/story/_/id/50765129/tobias-harris-set-make-season-debut-depleted-spurs"
+    },
+    {
+      "league": "NFL",
+      "headline": "Isiah Pacheco set to make Lions debut; OT Penei Sewell on IR",
+      "href": "/nfl/story/_/id/50764510/isiah-pacheco-set-make-lions-debut-ot-penei-sewell-ir"
+    },
+    {
+      "league": "MLB",
+      "headline": "Report: Reliever Carlos Hernandez signs with Yokohama of NPB",
+      "href": "/mlb/story/_/id/50763849/report-reliever-carlos-hernandez-signs-yokohama-npb"
+    },
+    {
+      "league": "NFL",
+      "headline": "Jaguars rule out Parker Washington; J.K. Dobbins to play",
+      "href": "/nfl/story/_/id/50763453/jaguars-rule-parker-washington-jk-dobbins-play"
+    },
+    {
+      "league": "NHL",
+      "headline": "Devils extend win streak to 10 games with win over Bruins",
+      "href": "/nhl/story/_/id/50763339/devils-extend-win-streak-10-games-win-bruins"
+    },
+    {
+      "league": "NFL",
+      "headline": "Commanders WR Brandon Aiyuk not activated ahead of Texans game",
+      "href": "/nfl/story/_/id/50760711/brandon-aiyuk-activated-vs-texans-sources-say"
+    },
+    {
+      "league": "NBA",
+      "headline": "Warriors' Draymond Green to miss 2nd straight game; no setbacks for Moses Moody",
+      "href": "/nba/story/_/id/50762210/warriors-draymond-green-ruled-second-straight-game"
+    },
+    {
+      "league": "NBA",
+      "headline": "Mavs' Kyrie Irving has thumb fracture but won't need surgery",
+      "href": "/nba/story/_/id/50761975/mavs-kyrie-irving-thumb-fracture-need-surgery"
+    },
     {
       "league": "NBA",
       "headline": "De'Aaron Fox exits Spurs' NBA Cup loss to Celtics with hamstring injury",
       "href": "/nba/story/_/id/50757102/spurs-deaaron-fox-ruled-nba-cup-final-hamstring-injury"
     },
     {
-      "league": "NBA",
-      "headline": "Celtics' Jayson Tatum says no to raising NBA Cup banner to TD Garden rafters",
-      "href": "/nba/story/_/id/50758195/celtics-jayson-tatum-says-no-nba-cup-banner-td-garden"
-    },
-    {
-      "league": "NFL",
-      "headline": "Lions keeping TE Sam LaPorta with 4-year, $76M extension",
-      "href": "/nfl/story/_/id/50754728/lions-te-sam-laporta-reach-4-year-76m-extension"
-    },
-    {
-      "league": "NBA",
-      "headline": "NBA trade intel: What we're hearing on AD, Zion, Herro, more top targets",
-      "href": "/nba/story/_/id/50743336/trade-intel-davis-zion-sabonis-porzingis"
-    },
-    {
-      "league": "NFL",
-      "headline": "Lions RB Jahmyr Gibbs (ankle) returns to practice, feels 'really good'",
-      "href": "/nfl/story/_/id/50754623/lions-rb-jahmyr-gibbs-returns-practice-feels-really-good"
-    },
-    {
-      "league": "NFL",
-      "headline": "Bears RB D'Andre Swift questionable, CB Kyler Gordon set to play vs. Dolphins",
-      "href": "/nfl/story/_/id/50754421/bears-list-dandre-swift-questionable-vs-dolphins"
-    },
-    {
-      "league": "NBA",
-      "headline": "Sources: NBA slam dunk contest winner to be awarded $1M Topps trading card",
-      "href": "/nba/story/_/id/50752484/sources-nba-dunk-contest-champ-win-1m-topps-trading-card"
-    },
-    {
-      "league": "NBA",
-      "headline": "Notable pro sports trades between opponents on game day",
-      "href": "/nba/story/_/id/50752523/trades-opponents-game-day"
-    },
-    {
-      "league": "NFL",
-      "headline": "Ravens DE Trey Hendrickson (elbow) out vs. Buccaneers",
-      "href": "/nfl/story/_/id/50753785/ravens-de-trey-hendrickson-elbow-vs-buccaneers"
-    },
-    {
       "league": "NHL",
-      "headline": "Capitals owner Ted Leonsis says Alex Ovechkin won't retire before end of season",
-      "href": "/nhl/story/_/id/50754051/capitals-owner-says-ovechkin-retire-end-season"
-    },
-    {
-      "league": "NFL",
-      "headline": "Bills sack leader Greg Rousseau (knee) out for SNF vs. Packers",
-      "href": "/nfl/story/_/id/50753779/bills-olb-greg-rousseau-knee-ruled-snf-vs-packers"
+      "headline": "Bruins' Nikita Zadorov out at least two months with forearm fracture",
+      "href": "/nhl/story/_/id/50760753/bruins-nikita-zadorov-least-two-months-fracture"
     },
     {
       "league": "NHL",
@@ -63,14 +58,19 @@
       "href": "/nhl/story/_/id/50751445/connor-mcdavid-joins-lemieux-gretzky-rare-scoring-record"
     },
     {
-      "league": "MLB",
-      "headline": "Mets' Ethan Wilson wins Fishel Award for MLB PR excellence",
-      "href": "/mlb/story/_/id/50746108/mets-ethan-wilson-wins-fishel-award-mlb-pr-excellence"
+      "league": "NHL",
+      "headline": "Capitals owner Ted Leonsis says Alex Ovechkin won't retire before end of season",
+      "href": "/nhl/story/_/id/50754051/capitals-owner-says-ovechkin-retire-end-season"
+    },
+    {
+      "league": "NBA",
+      "headline": "Celtics' Jayson Tatum says no to raising NBA Cup banner to TD Garden rafters",
+      "href": "/nba/story/_/id/50758195/celtics-jayson-tatum-says-no-nba-cup-banner-td-garden"
     },
     {
       "league": "MLB",
-      "headline": "The biggest contender holes coming out of MLB's free agent frenzy",
-      "href": "/mlb/story/_/id/50732182/contender-holes-free-agency-lockout"
+      "headline": "Mets' Ethan Wilson wins Fishel Award for MLB PR excellence",
+      "href": "/mlb/story/_/id/50746108/mets-ethan-wilson-wins-fishel-award-mlb-pr-excellence"
     }
   ]
 }
