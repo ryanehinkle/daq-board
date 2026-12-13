@@ -1,11 +1,41 @@
 {
   "source": "ESPN league news feeds",
-  "refreshedAt": "2026-12-13T00:27:26Z",
+  "refreshedAt": "2026-12-13T13:44:55Z",
   "items": [
+    {
+      "league": "NFL",
+      "headline": "Sources: Mike Tomlin's contract a deterrent as he, Belichick could draw interest",
+      "href": "/nfl/story/_/id/50768834/sources-mike-tomlin-contract-sought-nfl-teams"
+    },
+    {
+      "league": "NFL",
+      "headline": "Sources: Rams QB Matthew Stafford dealing with UCL sprain",
+      "href": "/nfl/story/_/id/50768782/rams-matthew-stafford-dealing-ucl-sprain-sources-say"
+    },
+    {
+      "league": "NFL",
+      "headline": "Sources: Lions RB Jahmyr Gibbs (ankle) unlikely to play vs. Titans",
+      "href": "/nfl/story/_/id/50768632/lions-rb-jahmyr-gibbs-ankle-unlikely-play-sources-say"
+    },
+    {
+      "league": "NFL",
+      "headline": "Sources: Bears RB D'Andre Swift likely out vs. Dolphins",
+      "href": "/nfl/story/_/id/50768633/bears-rb-dandre-swift-likely-vs-dolphins-sources-say"
+    },
+    {
+      "league": "NHL",
+      "headline": "Which NHL coaches have the most wins in history?",
+      "href": "/nhl/story/_/id/48431082/which-nhl-coaches-most-wins-history"
+    },
     {
       "league": "NBA",
       "headline": "Sources: Veteran F Tobias Harris set to make season debut for depleted Spurs",
       "href": "/nba/story/_/id/50765129/tobias-harris-set-make-season-debut-depleted-spurs"
+    },
+    {
+      "league": "NBA",
+      "headline": "Magic forward Franz Wagner exits vs. 76ers with ankle injury",
+      "href": "/nba/story/_/id/50766283/magic-forward-franz-wagner-exits-vs-76ers-ankle-injury"
     },
     {
       "league": "NFL",
@@ -23,11 +53,6 @@
       "href": "/nfl/story/_/id/50763453/jaguars-rule-parker-washington-jk-dobbins-play"
     },
     {
-      "league": "NHL",
-      "headline": "Devils extend win streak to 10 games with win over Bruins",
-      "href": "/nhl/story/_/id/50763339/devils-extend-win-streak-10-games-win-bruins"
-    },
-    {
       "league": "NFL",
       "headline": "Commanders WR Brandon Aiyuk not activated ahead of Texans game",
       "href": "/nfl/story/_/id/50760711/brandon-aiyuk-activated-vs-texans-sources-say"
@@ -41,31 +66,6 @@
       "league": "NBA",
       "headline": "Mavs' Kyrie Irving has thumb fracture but won't need surgery",
       "href": "/nba/story/_/id/50761975/mavs-kyrie-irving-thumb-fracture-need-surgery"
-    },
-    {
-      "league": "NBA",
-      "headline": "De'Aaron Fox exits Spurs' NBA Cup loss to Celtics with hamstring injury",
-      "href": "/nba/story/_/id/50757102/spurs-deaaron-fox-ruled-nba-cup-final-hamstring-injury"
-    },
-    {
-      "league": "NHL",
-      "headline": "Bruins' Nikita Zadorov out at least two months with forearm fracture",
-      "href": "/nhl/story/_/id/50760753/bruins-nikita-zadorov-least-two-months-fracture"
-    },
-    {
-      "league": "NHL",
-      "headline": "Connor McDavid scores twice, joins rare club with 20-50 in first 35 games",
-      "href": "/nhl/story/_/id/50751445/connor-mcdavid-joins-lemieux-gretzky-rare-scoring-record"
-    },
-    {
-      "league": "NHL",
-      "headline": "Capitals owner Ted Leonsis says Alex Ovechkin won't retire before end of season",
-      "href": "/nhl/story/_/id/50754051/capitals-owner-says-ovechkin-retire-end-season"
-    },
-    {
-      "league": "NBA",
-      "headline": "Celtics' Jayson Tatum says no to raising NBA Cup banner to TD Garden rafters",
-      "href": "/nba/story/_/id/50758195/celtics-jayson-tatum-says-no-nba-cup-banner-td-garden"
     },
     {
       "league": "MLB",
