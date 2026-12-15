@@ -1,61 +1,21 @@
 {
   "source": "ESPN league news feeds",
-  "refreshedAt": "2026-12-14T21:38:30Z",
+  "refreshedAt": "2026-12-15T15:42:55Z",
   "items": [
     {
-      "league": "NFL",
-      "headline": "Source: Eagles' chief medical officer takes leave amid Hurts investigation",
-      "href": "/nfl/story/_/id/50783029/source-eagles-chief-medical-officer-takes-personal-leave"
-    },
-    {
-      "league": "NFL",
-      "headline": "NFL suspends Lions safety Chuck Clark one game without pay",
-      "href": "/nfl/story/_/id/50782913/nfl-suspends-lions-safety-clark-one-game"
-    },
-    {
-      "league": "NFL",
-      "headline": "Patriots release 6th-year defensive tackle Christian Barmore",
-      "href": "/nfl/story/_/id/50782139/sources-patriots-release-starting-dt-christian-barmore"
-    },
-    {
       "league": "NBA",
-      "headline": "Sources: 76ers' Jaylen Brown targeting Thursday vs. Mavs for return",
-      "href": "/nba/story/_/id/50783027/sources76ers-brown-targeting-thursday-vs-mavs-return"
+      "headline": "Brunson wins AP Male Athlete of Year after leading Knicks to 1st title since '73",
+      "href": "/nba/story/_/id/50789260/knicks-star-jalen-brunson-wins-ap-male-athlete-year"
     },
     {
       "league": "NFL",
-      "headline": "Lions right tackle Miller to miss six weeks with knee injury",
-      "href": "/nfl/story/_/id/50782448/lions-right-tackle-miller-miss-six-weeks-knee-injury"
+      "headline": "Jaguars place Trevor Lawrence in concussion protocol after win",
+      "href": "/nfl/story/_/id/50786598/jaguars-place-qb-lawrence-concussion-protocol-win"
     },
     {
       "league": "NFL",
-      "headline": "Seahawks' Ty Okada gets 'really great news' on knee, could return this season",
-      "href": "/nfl/story/_/id/50782339/seahawks-ty-okada-bone-not-ligament-injury-knee"
-    },
-    {
-      "league": "NFL",
-      "headline": "Source: Chargers releasing pass rusher Bud Dupree, finally granting his request",
-      "href": "/nfl/story/_/id/50782497/source-chargers-releasing-pass-rusher-bud-dupree"
-    },
-    {
-      "league": "NFL",
-      "headline": "Panthers rule out top LB Devin Lloyd (groin) for Sunday's game vs. Bengals",
-      "href": "/nfl/story/_/id/50782310/panthers-rule-top-lb-devin-lloyd-groin-sunday"
-    },
-    {
-      "league": "NFL",
-      "headline": "Source: Eagles' Jalyx Hunt has broken hand, putting status in question",
-      "href": "/nfl/story/_/id/50782230/source-eagles-pass-rusher-jalyx-hunt-broken-hand"
-    },
-    {
-      "league": "NFL",
-      "headline": "Source: Packers TE Tucker Kraft has torn MCL, likely out rest of season",
-      "href": "/nfl/story/_/id/50781948/packers-te-tucker-kraft-significant-mcl-tear"
-    },
-    {
-      "league": "NFL",
-      "headline": "Source: LB Devin Bush, Bears' second-leading tackler, has torn ACL",
-      "href": "/nfl/story/_/id/50781175/source-bears-lb-devin-bush-torn-acl"
+      "headline": "Dobbins says Jaguars debut shows he was 'done dirty' by Broncos",
+      "href": "/nfl/story/_/id/50787037/dobbins-says-jaguars-debut-shows-done-dirty-broncos"
     },
     {
       "league": "NHL",
@@ -64,8 +24,18 @@
     },
     {
       "league": "NBA",
-      "headline": "Lakers star Luka Doncic (calf) to miss game vs. Pelicans",
-      "href": "/nba/story/_/id/50776271/lakers-star-luka-doncic-calf-miss-game-vs-pelicans"
+      "headline": "Boston native AJ Dybantsa makes return to TD Garden as pro",
+      "href": "/nba/story/_/id/50786276/boston-native-aj-dybantsa-makes-return-td-garden"
+    },
+    {
+      "league": "NBA",
+      "headline": "LaMelo Ball sparks Wolves with 29 in return from ankle sprain",
+      "href": "/nba/story/_/id/50786341/lamelo-ball-paces-wolves-29-return-ankle-sprain"
+    },
+    {
+      "league": "NHL",
+      "headline": "Blackhawks D Bowen Byram feeling better, nearing return from 'scary' head injury",
+      "href": "/nhl/story/_/id/50783521/chicago-blackhawks-d-bowen-byram-head-injury"
     },
     {
       "league": "MLB",
