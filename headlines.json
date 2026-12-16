@@ -1,21 +1,16 @@
 {
   "source": "ESPN league news feeds",
-  "refreshedAt": "2026-12-15T15:42:55Z",
+  "refreshedAt": "2026-12-16T07:29:35Z",
   "items": [
     {
       "league": "NBA",
-      "headline": "Brunson wins AP Male Athlete of Year after leading Knicks to 1st title since '73",
-      "href": "/nba/story/_/id/50789260/knicks-star-jalen-brunson-wins-ap-male-athlete-year"
+      "headline": "Trail Blazers' Damian Lillard says he doesn't have blood clot",
+      "href": "/nba/story/_/id/50795368/blazers-damian-lillard-says-blood-clot"
     },
     {
-      "league": "NFL",
-      "headline": "Jaguars place Trevor Lawrence in concussion protocol after win",
-      "href": "/nfl/story/_/id/50786598/jaguars-place-qb-lawrence-concussion-protocol-win"
-    },
-    {
-      "league": "NFL",
-      "headline": "Dobbins says Jaguars debut shows he was 'done dirty' by Broncos",
-      "href": "/nfl/story/_/id/50787037/dobbins-says-jaguars-debut-shows-done-dirty-broncos"
+      "league": "NBA",
+      "headline": "Victor Wembanyama scores 15 of Spurs' last 16 points to close out Cavs",
+      "href": "/nba/story/_/id/50795586/victor-wembanyama-closes-cavaliers-19-fourth"
     },
     {
       "league": "NHL",
@@ -24,23 +19,58 @@
     },
     {
       "league": "NBA",
-      "headline": "Boston native AJ Dybantsa makes return to TD Garden as pro",
-      "href": "/nba/story/_/id/50786276/boston-native-aj-dybantsa-makes-return-td-garden"
+      "headline": "DOJ: Damon Jones sold injury info from Ty Lue without Clippers coach's knowledge",
+      "href": "/nba/story/_/id/50794684/dojjones-sold-injury-info-lue-knowledge"
     },
     {
       "league": "NBA",
-      "headline": "LaMelo Ball sparks Wolves with 29 in return from ankle sprain",
-      "href": "/nba/story/_/id/50786341/lamelo-ball-paces-wolves-29-return-ankle-sprain"
+      "headline": "Sources: NBA fitness panel reviewing Damian Lillard over possible new blood clot",
+      "href": "/nba/story/_/id/50791460/sources-nba-reviewing-damian-lillard-possible-new-blood-clot"
     },
     {
       "league": "NHL",
-      "headline": "Blackhawks D Bowen Byram feeling better, nearing return from 'scary' head injury",
-      "href": "/nhl/story/_/id/50783521/chicago-blackhawks-d-bowen-byram-head-injury"
+      "headline": "Rangers stun Devils, snap 10-game win streak in final seconds",
+      "href": "/nhl/story/_/id/50795053/rangers-stun-devils-snap-10-game-win-streak-final-minute"
     },
     {
-      "league": "MLB",
-      "headline": "Report: Reliever Carlos Hernandez signs with Yokohama of NPB",
-      "href": "/mlb/story/_/id/50763849/report-reliever-carlos-hernandez-signs-yokohama-npb"
+      "league": "NFL",
+      "headline": "Saints QB Tyler Shough says shoulder responding well, mum on return",
+      "href": "/nfl/story/_/id/50793791/saints-shough-says-shoulder-responding-well-mum-return"
+    },
+    {
+      "league": "NBA",
+      "headline": "NBA trade deadline: Every player who can and cannot be dealt",
+      "href": "/nba/story/_/id/50790895/trade-deadline-players-eligible-30-teams"
+    },
+    {
+      "league": "NFL",
+      "headline": "Brown's regular season over as Patriots use last IR-return move on Henderson",
+      "href": "/nfl/story/_/id/50791927/patriots-designate-henderson-return-brown-playoffs"
+    },
+    {
+      "league": "NFL",
+      "headline": "Bad luck or sign of things to come? A.J. Brown's first six months with Patriots",
+      "href": "/nfl/story/_/id/50726456/new-england-patriots-aj-brown-injury-return"
+    },
+    {
+      "league": "NBA",
+      "headline": "Sources: Nikola Jokic is Nuggets' only untouchable in trade talks",
+      "href": "/nba/story/_/id/50792077/sourcesjokic-nuggets-only-untouchable-trade-talks"
+    },
+    {
+      "league": "NFL",
+      "headline": "Jets release DB Jarvis Brownlee, a healthy scratch last 4 games",
+      "href": "/nfl/story/_/id/50791389/source-jets-release-ex-starting-db-jarvis-brownlee"
+    },
+    {
+      "league": "NBA",
+      "headline": "Lakers say they intend to hold Charter Communications to contract",
+      "href": "/nba/story/_/id/50790760/lakers-intend-hold-charter-communications-contract"
+    },
+    {
+      "league": "NFL",
+      "headline": "Deion shreds Shedeur critics' predraft racial stereotypes after seeing son win",
+      "href": "/nfl/story/_/id/50790930/deion-sanders-brought-tears-watching-shedeur-sanders-win"
     }
   ]
 }
