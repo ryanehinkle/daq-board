@@ -1,11 +1,31 @@
 {
   "source": "ESPN league news feeds",
-  "refreshedAt": "2026-12-16T07:29:35Z",
+  "refreshedAt": "2026-12-16T18:17:01Z",
   "items": [
     {
+      "league": "NFL",
+      "headline": "Cardinals exec suspended for violating gambling policy to be charged",
+      "href": "/nfl/story/_/id/50800048/cardinals-executive-ryan-gold-nfl-gambling-charged"
+    },
+    {
+      "league": "NFL",
+      "headline": "Buccaneers say Irving excused for 'personal reasons' amid RB's cryptic IG posts",
+      "href": "/nfl/story/_/id/50800472/buccaneers-say-bucky-irving-excused-personal-reasons"
+    },
+    {
+      "league": "NFL",
+      "headline": "Cowboys' Jones on if coach's deal a factor when mulling change: 'Not at all'",
+      "href": "/nfl/story/_/id/50799818/cowboys-jerry-jones-eying-final-four-games-progress"
+    },
+    {
+      "league": "NFL",
+      "headline": "Bucky Irving 'closing a chapter' in post; sources say RB not expected at facility",
+      "href": "/nfl/story/_/id/50798430/bucky-irving-closing-chapter-post-sources-say-rb-not-expected-facility"
+    },
+    {
       "league": "NBA",
-      "headline": "Trail Blazers' Damian Lillard says he doesn't have blood clot",
-      "href": "/nba/story/_/id/50795368/blazers-damian-lillard-says-blood-clot"
+      "headline": "DOJ: Damon Jones sold injury info from Ty Lue without Clippers coach's knowledge",
+      "href": "/nba/story/_/id/50794684/dojjones-sold-injury-info-lue-knowledge"
     },
     {
       "league": "NBA",
@@ -13,14 +33,14 @@
       "href": "/nba/story/_/id/50795586/victor-wembanyama-closes-cavaliers-19-fourth"
     },
     {
+      "league": "NBA",
+      "headline": "Trail Blazers' Damian Lillard says he doesn't have blood clot",
+      "href": "/nba/story/_/id/50795368/blazers-damian-lillard-says-blood-clot"
+    },
+    {
       "league": "NHL",
       "headline": "Which NHL coaches have the most wins in history?",
       "href": "/nhl/story/_/id/48431082/which-nhl-coaches-most-wins-history"
-    },
-    {
-      "league": "NBA",
-      "headline": "DOJ: Damon Jones sold injury info from Ty Lue without Clippers coach's knowledge",
-      "href": "/nba/story/_/id/50794684/dojjones-sold-injury-info-lue-knowledge"
     },
     {
       "league": "NBA",
@@ -33,24 +53,9 @@
       "href": "/nhl/story/_/id/50795053/rangers-stun-devils-snap-10-game-win-streak-final-minute"
     },
     {
-      "league": "NFL",
-      "headline": "Saints QB Tyler Shough says shoulder responding well, mum on return",
-      "href": "/nfl/story/_/id/50793791/saints-shough-says-shoulder-responding-well-mum-return"
-    },
-    {
       "league": "NBA",
       "headline": "NBA trade deadline: Every player who can and cannot be dealt",
       "href": "/nba/story/_/id/50790895/trade-deadline-players-eligible-30-teams"
-    },
-    {
-      "league": "NFL",
-      "headline": "Brown's regular season over as Patriots use last IR-return move on Henderson",
-      "href": "/nfl/story/_/id/50791927/patriots-designate-henderson-return-brown-playoffs"
-    },
-    {
-      "league": "NFL",
-      "headline": "Bad luck or sign of things to come? A.J. Brown's first six months with Patriots",
-      "href": "/nfl/story/_/id/50726456/new-england-patriots-aj-brown-injury-return"
     },
     {
       "league": "NBA",
@@ -58,19 +63,14 @@
       "href": "/nba/story/_/id/50792077/sourcesjokic-nuggets-only-untouchable-trade-talks"
     },
     {
-      "league": "NFL",
-      "headline": "Jets release DB Jarvis Brownlee, a healthy scratch last 4 games",
-      "href": "/nfl/story/_/id/50791389/source-jets-release-ex-starting-db-jarvis-brownlee"
-    },
-    {
       "league": "NBA",
       "headline": "Lakers say they intend to hold Charter Communications to contract",
       "href": "/nba/story/_/id/50790760/lakers-intend-hold-charter-communications-contract"
     },
     {
-      "league": "NFL",
-      "headline": "Deion shreds Shedeur critics' predraft racial stereotypes after seeing son win",
-      "href": "/nfl/story/_/id/50790930/deion-sanders-brought-tears-watching-shedeur-sanders-win"
+      "league": "NBA",
+      "headline": "Sources: Jazz rookie Peterson out 1-2 weeks with groin injury",
+      "href": "/nba/story/_/id/50790557/sources-jazz-rookie-peterson-1-2-weeks-groin-injury"
     }
   ]
 }
