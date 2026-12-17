@@ -1,7 +1,17 @@
 {
   "source": "ESPN league news feeds",
-  "refreshedAt": "2026-12-17T06:12:08Z",
+  "refreshedAt": "2026-12-17T13:09:20Z",
   "items": [
+    {
+      "league": "NBA",
+      "headline": "How Kawhi Leonard and the NBA iced out Steve Ballmer and the Clippers",
+      "href": "/nba/story/_/id/50789886/kawhi-leonard-investigation-nba-la-clippers-steve-ballmer"
+    },
+    {
+      "league": "NFL",
+      "headline": "Titans rookie Carnell Tate says he heard preseason doubters: 'I kept receipts'",
+      "href": "/nfl/story/_/id/50801489/titans-carnell-tate-early-doubters-kept-receipts"
+    },
     {
       "league": "NHL",
       "headline": "Which NHL coaches have the most wins in history?",
@@ -9,23 +19,8 @@
     },
     {
       "league": "NBA",
-      "headline": "Luka Doncic returns to Lakers with 31-point first quarter vs. Timberwolves",
-      "href": "/nba/story/_/id/50805800/lakers-luka-doncic-scores-31-points-first-quarter-vs-timberwolves"
-    },
-    {
-      "league": "NBA",
       "headline": "2026-27 NBA trade grades: Aaron Gordon, Michael Porter Jr. and more deals",
       "href": "/nba/story/_/id/50423627/2026-27-nba-trade-grades-contracts-new-deals-rosters-teams"
-    },
-    {
-      "league": "NBA",
-      "headline": "NBA trade tracker: Every deal of the 2026-27 season",
-      "href": "/nba/story/_/id/50433531/nba-trade-tracker-deal-details-2026-27-season"
-    },
-    {
-      "league": "NBA",
-      "headline": "Pistons' Jalen Duren returns from 23-game absence on minutes limit",
-      "href": "/nba/story/_/id/50805185/pistons-duren-returns-23-game-absence-minutes-limit"
     },
     {
       "league": "NHL",
@@ -44,16 +39,6 @@
     },
     {
       "league": "NFL",
-      "headline": "Titans rookie Carnell Tate says he heard preseason doubters: 'I kept receipts'",
-      "href": "/nfl/story/_/id/50801489/titans-carnell-tate-early-doubters-kept-receipts"
-    },
-    {
-      "league": "NFL",
-      "headline": "Buccaneers say Irving excused for 'personal reasons' amid RB's cryptic IG posts",
-      "href": "/nfl/story/_/id/50800472/buccaneers-say-bucky-irving-excused-personal-reasons"
-    },
-    {
-      "league": "NFL",
       "headline": "Matt LaFleur disagrees with Bills player's take that Packers defense quit Sunday",
       "href": "/nfl/story/_/id/50801421/lafleur-packers-defense-quit-vs-bills"
     },
@@ -66,11 +51,6 @@
       "league": "MLB",
       "headline": "Paul Skenes says extension with Pirates not 'off the board'",
       "href": "/mlb/story/_/id/50801161/paul-skenes-says-extension-pirates-not-board"
-    },
-    {
-      "league": "NFL",
-      "headline": "Chuck Clark to miss Lions' game vs. Vikings after suspension upheld on appeal",
-      "href": "/nfl/story/_/id/50800830/clark-miss-lions-game-vs-vikings-suspension-upheld"
     }
   ]
 }
