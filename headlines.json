@@ -1,6 +1,6 @@
 {
   "source": "ESPN league news feeds",
-  "refreshedAt": "2026-12-17T13:09:20Z",
+  "refreshedAt": "2026-12-17T18:24:58Z",
   "items": [
     {
       "league": "NBA",
@@ -8,19 +8,24 @@
       "href": "/nba/story/_/id/50789886/kawhi-leonard-investigation-nba-la-clippers-steve-ballmer"
     },
     {
-      "league": "NFL",
-      "headline": "Titans rookie Carnell Tate says he heard preseason doubters: 'I kept receipts'",
-      "href": "/nfl/story/_/id/50801489/titans-carnell-tate-early-doubters-kept-receipts"
+      "league": "NBA",
+      "headline": "2026-27 NBA trade grades: Aaron Gordon, Michael Porter Jr. and more deals",
+      "href": "/nba/story/_/id/50423627/2026-27-nba-trade-grades-contracts-new-deals-rosters-teams"
+    },
+    {
+      "league": "NHL",
+      "headline": "Sources: Capitals star Alex Ovechkin asked NHL to leave him off All-Star ballot",
+      "href": "/nhl/story/_/id/50809771/sources-alex-ovechkin-asked-left-nhl-all-star-ballot"
+    },
+    {
+      "league": "NBA",
+      "headline": "'Foundational part of the team's success': Celtics re-sign Brad Stevens",
+      "href": "/nba/story/_/id/50809331/celtics-re-sign-brad-stevens-multiyear-extension"
     },
     {
       "league": "NHL",
       "headline": "Which NHL coaches have the most wins in history?",
       "href": "/nhl/story/_/id/48431082/which-nhl-coaches-most-wins-history"
-    },
-    {
-      "league": "NBA",
-      "headline": "2026-27 NBA trade grades: Aaron Gordon, Michael Porter Jr. and more deals",
-      "href": "/nba/story/_/id/50423627/2026-27-nba-trade-grades-contracts-new-deals-rosters-teams"
     },
     {
       "league": "NHL",
@@ -36,16 +41,6 @@
       "league": "NFL",
       "headline": "Jaguars' Parker Washington to return after 3-game absence",
       "href": "/nfl/story/_/id/50803053/jaguars-parker-washington-return-3-game-absence"
-    },
-    {
-      "league": "NFL",
-      "headline": "Matt LaFleur disagrees with Bills player's take that Packers defense quit Sunday",
-      "href": "/nfl/story/_/id/50801421/lafleur-packers-defense-quit-vs-bills"
-    },
-    {
-      "league": "NFL",
-      "headline": "Colts' Gardner placed on IR with fractured vertebra in neck, won't need surgery",
-      "href": "/nfl/story/_/id/50801277/colts-sauce-gardner-neck-placed-ir-need-surgery"
     },
     {
       "league": "MLB",
