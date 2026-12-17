@@ -1,11 +1,31 @@
 {
   "source": "ESPN league news feeds",
-  "refreshedAt": "2026-12-16T18:17:01Z",
+  "refreshedAt": "2026-12-17T00:19:53Z",
   "items": [
     {
+      "league": "NBA",
+      "headline": "Warriors rule out Steph Curry vs. Pacers due to right elbow inflammation",
+      "href": "/nba/story/_/id/50802515/warriors-rule-steph-curry-elbow-vs-pacers"
+    },
+    {
+      "league": "NHL",
+      "headline": "Rangers acquire Victor Mancini, trade Vincent Iorio, pick to Canucks",
+      "href": "/nhl/story/_/id/50803060/rangers-add-victor-mancini-trade-vincent-iorio-canucks"
+    },
+    {
       "league": "NFL",
-      "headline": "Cardinals exec suspended for violating gambling policy to be charged",
-      "href": "/nfl/story/_/id/50800048/cardinals-executive-ryan-gold-nfl-gambling-charged"
+      "headline": "Jaguars' Parker Washington to return after 3-game absence",
+      "href": "/nfl/story/_/id/50803053/jaguars-parker-washington-return-3-game-absence"
+    },
+    {
+      "league": "NBA",
+      "headline": "Sources: NBA to award Vegas, Seattle franchises to Walmart heiress, Kraken owner",
+      "href": "/nba/story/_/id/50801981/nba-award-vegas-seattle-franchises-walmart-heiress-kraken-owner"
+    },
+    {
+      "league": "NFL",
+      "headline": "Titans rookie Carnell Tate says he heard preseason doubters: 'I kept receipts'",
+      "href": "/nfl/story/_/id/50801489/titans-carnell-tate-early-doubters-kept-receipts"
     },
     {
       "league": "NFL",
@@ -13,14 +33,14 @@
       "href": "/nfl/story/_/id/50800472/buccaneers-say-bucky-irving-excused-personal-reasons"
     },
     {
-      "league": "NFL",
-      "headline": "Cowboys' Jones on if coach's deal a factor when mulling change: 'Not at all'",
-      "href": "/nfl/story/_/id/50799818/cowboys-jerry-jones-eying-final-four-games-progress"
+      "league": "NBA",
+      "headline": "76ers' Nick Nurse dismisses Joel Embiid trade narrative amid Anthony Davis rumor",
+      "href": "/nba/story/_/id/50801114/nick-nurse-says-76ers-looking-trade-joel-embiid"
     },
     {
       "league": "NFL",
-      "headline": "Bucky Irving 'closing a chapter' in post; sources say RB not expected at facility",
-      "href": "/nfl/story/_/id/50798430/bucky-irving-closing-chapter-post-sources-say-rb-not-expected-facility"
+      "headline": "Matt LaFleur disagrees with Bills player's take that Packers defense quit Sunday",
+      "href": "/nfl/story/_/id/50801421/lafleur-packers-defense-quit-vs-bills"
     },
     {
       "league": "NBA",
@@ -28,49 +48,29 @@
       "href": "/nba/story/_/id/50794684/dojjones-sold-injury-info-lue-knowledge"
     },
     {
-      "league": "NBA",
-      "headline": "Victor Wembanyama scores 15 of Spurs' last 16 points to close out Cavs",
-      "href": "/nba/story/_/id/50795586/victor-wembanyama-closes-cavaliers-19-fourth"
+      "league": "NFL",
+      "headline": "Colts' Gardner placed on IR with fractured vertebra in neck, won't need surgery",
+      "href": "/nfl/story/_/id/50801277/colts-sauce-gardner-neck-placed-ir-need-surgery"
     },
     {
-      "league": "NBA",
-      "headline": "Trail Blazers' Damian Lillard says he doesn't have blood clot",
-      "href": "/nba/story/_/id/50795368/blazers-damian-lillard-says-blood-clot"
+      "league": "MLB",
+      "headline": "Paul Skenes says extension with Pirates not 'off the board'",
+      "href": "/mlb/story/_/id/50801161/paul-skenes-says-extension-pirates-not-board"
+    },
+    {
+      "league": "NFL",
+      "headline": "Chuck Clark to miss Lions' game vs. Vikings after suspension upheld on appeal",
+      "href": "/nfl/story/_/id/50800830/clark-miss-lions-game-vs-vikings-suspension-upheld"
+    },
+    {
+      "league": "NFL",
+      "headline": "Cardinals exec suspended for violating gambling policy to be charged",
+      "href": "/nfl/story/_/id/50800048/cardinals-executive-ryan-gold-nfl-gambling-charged"
     },
     {
       "league": "NHL",
       "headline": "Which NHL coaches have the most wins in history?",
       "href": "/nhl/story/_/id/48431082/which-nhl-coaches-most-wins-history"
-    },
-    {
-      "league": "NBA",
-      "headline": "Sources: NBA fitness panel reviewing Damian Lillard over possible new blood clot",
-      "href": "/nba/story/_/id/50791460/sources-nba-reviewing-damian-lillard-possible-new-blood-clot"
-    },
-    {
-      "league": "NHL",
-      "headline": "Rangers stun Devils, snap 10-game win streak in final seconds",
-      "href": "/nhl/story/_/id/50795053/rangers-stun-devils-snap-10-game-win-streak-final-minute"
-    },
-    {
-      "league": "NBA",
-      "headline": "NBA trade deadline: Every player who can and cannot be dealt",
-      "href": "/nba/story/_/id/50790895/trade-deadline-players-eligible-30-teams"
-    },
-    {
-      "league": "NBA",
-      "headline": "Sources: Nikola Jokic is Nuggets' only untouchable in trade talks",
-      "href": "/nba/story/_/id/50792077/sourcesjokic-nuggets-only-untouchable-trade-talks"
-    },
-    {
-      "league": "NBA",
-      "headline": "Lakers say they intend to hold Charter Communications to contract",
-      "href": "/nba/story/_/id/50790760/lakers-intend-hold-charter-communications-contract"
-    },
-    {
-      "league": "NBA",
-      "headline": "Sources: Jazz rookie Peterson out 1-2 weeks with groin injury",
-      "href": "/nba/story/_/id/50790557/sources-jazz-rookie-peterson-1-2-weeks-groin-injury"
     }
   ]
 }
