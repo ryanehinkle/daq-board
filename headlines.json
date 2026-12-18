@@ -1,21 +1,26 @@
 {
   "source": "ESPN league news feeds",
-  "refreshedAt": "2026-12-18T13:51:12Z",
+  "refreshedAt": "2026-12-18T18:28:56Z",
   "items": [
+    {
+      "league": "NHL",
+      "headline": "Capitals' Boone Jenner out week-to-week with finger fracture",
+      "href": "/nhl/story/_/id/50819258/capitals-boone-jenner-week-week-finger-fracture"
+    },
+    {
+      "league": "NFL",
+      "headline": "Bucs rule RB Bucky Irving out with his 'safety and well-being' a priority",
+      "href": "/nfl/story/_/id/50819146/bucs-bucky-irving-focus-safety-well-being"
+    },
+    {
+      "league": "NFL",
+      "headline": "Jaguars rule out Trevor Lawrence, task Quinn Ewers with division-clinching shot",
+      "href": "/nfl/story/_/id/50818733/jaguars-rule-qb-trevor-lawrence-vs-texans"
+    },
     {
       "league": "NBA",
       "headline": "NBA trade intel: Execs dissect Nuggets-Clippers deal, struggling Cavs' options",
       "href": "/nba/story/_/id/50810719/trade-deadline-nuggets-clippers-gordon-cavaliers"
-    },
-    {
-      "league": "NFL",
-      "headline": "Seahawks' Zach Charbonnet set to face Eagles as knee issue not deemed serious",
-      "href": "/nfl/story/_/id/50812976/seahawks-zach-charbonnet-knee-set-face-eagles"
-    },
-    {
-      "league": "NFL",
-      "headline": "2027 NFL offseason: 10 players who could be surprise cuts, trade candidates",
-      "href": "/nfl/story/_/id/50809766/2027-offseason-surprise-cuts-trades-cap-move-graziano"
     },
     {
       "league": "NBA",
@@ -26,11 +31,6 @@
       "league": "NHL",
       "headline": "Five logical NHL trades that we'd love to see: Karlsson, Michkov, O'Reilly on the move",
       "href": "/nhl/story/_/id/50813295/nhl-2026-27-trades-top-players-prospects-karlsson-michkov-oreilly-binnington"
-    },
-    {
-      "league": "NFL",
-      "headline": "Niners lose Mike Evans to new Achilles injury, Deebo Samuel to shoulder issue",
-      "href": "/nfl/story/_/id/50816194/niners-lose-mike-evans-deebo-samuel-injuries-vs-chargers"
     },
     {
       "league": "NHL",
@@ -46,11 +46,6 @@
       "league": "NHL",
       "headline": "Which NHL coaches have the most wins in history?",
       "href": "/nhl/story/_/id/48431082/which-nhl-coaches-most-wins-history"
-    },
-    {
-      "league": "NBA",
-      "headline": "How Kawhi Leonard and the NBA iced out Steve Ballmer and the Clippers",
-      "href": "/nba/story/_/id/50789886/kawhi-leonard-investigation-nba-la-clippers-steve-ballmer"
     },
     {
       "league": "NBA",
