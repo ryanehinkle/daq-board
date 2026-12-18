@@ -1,21 +1,26 @@
 {
   "source": "ESPN league news feeds",
-  "refreshedAt": "2026-12-17T22:21:52Z",
+  "refreshedAt": "2026-12-18T01:35:50Z",
   "items": [
     {
       "league": "NFL",
-      "headline": "Sources: Giants center Bryan Hudson to miss rest of season",
-      "href": "/nfl/story/_/id/50811093/sources-giants-lose-center-bryan-hudson-rest-season"
+      "headline": "Seahawks' Zach Charbonnet set to face Eagles as knee issue not deemed serious",
+      "href": "/nfl/story/_/id/50812976/seahawks-zach-charbonnet-knee-set-face-eagles"
     },
     {
       "league": "NFL",
-      "headline": "Robinson supporting Irving as RB says on IG, 'I'm not a football player anymore'",
-      "href": "/nfl/story/_/id/50811373/buccaneers-oc-zac-robinson-says-supporting-bucky-irving"
+      "headline": "Lions' Jahmyr Gibbs says ankle feels '90-95%,' trending toward return",
+      "href": "/nfl/story/_/id/50812796/lions-rb-jahmyr-gibbs-trending-return-vs-vikings"
     },
     {
-      "league": "NFL",
-      "headline": "Chargers star safety Derwin James activated from IR",
-      "href": "/nfl/story/_/id/50812237/chargers-safety-derwin-james-activated-ir"
+      "league": "NBA",
+      "headline": "How Kawhi Leonard and the NBA iced out Steve Ballmer and the Clippers",
+      "href": "/nba/story/_/id/50789886/kawhi-leonard-investigation-nba-la-clippers-steve-ballmer"
+    },
+    {
+      "league": "NBA",
+      "headline": "Raptors' Leonard out two months after undergoing knee procedure",
+      "href": "/nba/story/_/id/50811668/raptors-leonard-two-months-undergoing-knee-procedure"
     },
     {
       "league": "NBA",
@@ -24,13 +29,13 @@
     },
     {
       "league": "NFL",
-      "headline": "Bears RB D'Andre Swift to return to lineup vs. Bills",
-      "href": "/nfl/story/_/id/50811854/bears-rb-dandre-swift-return-lineup-vs-bills"
+      "headline": "Chargers star safety Derwin James activated from IR",
+      "href": "/nfl/story/_/id/50812237/chargers-safety-derwin-james-activated-ir"
     },
     {
-      "league": "NBA",
-      "headline": "Raptors' Leonard out two months after undergoing knee procedure",
-      "href": "/nba/story/_/id/50811668/raptors-leonard-two-months-undergoing-knee-procedure"
+      "league": "NFL",
+      "headline": "Bears RB D'Andre Swift to return to lineup vs. Bills",
+      "href": "/nfl/story/_/id/50811854/bears-rb-dandre-swift-return-lineup-vs-bills"
     },
     {
       "league": "NFL",
@@ -41,11 +46,6 @@
       "league": "NHL",
       "headline": "Capitals star Alex Ovechkin says he asked NHL to leave him off All-Star ballot",
       "href": "/nhl/story/_/id/50809771/sources-alex-ovechkin-asked-left-nhl-all-star-ballot"
-    },
-    {
-      "league": "NBA",
-      "headline": "How Kawhi Leonard and the NBA iced out Steve Ballmer and the Clippers",
-      "href": "/nba/story/_/id/50789886/kawhi-leonard-investigation-nba-la-clippers-steve-ballmer"
     },
     {
       "league": "NBA",
