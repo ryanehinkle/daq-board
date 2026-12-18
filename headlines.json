@@ -1,11 +1,21 @@
 {
   "source": "ESPN league news feeds",
-  "refreshedAt": "2026-12-18T18:28:56Z",
+  "refreshedAt": "2026-12-18T22:21:18Z",
   "items": [
     {
-      "league": "NHL",
-      "headline": "Capitals' Boone Jenner out week-to-week with finger fracture",
-      "href": "/nhl/story/_/id/50819258/capitals-boone-jenner-week-week-finger-fracture"
+      "league": "NFL",
+      "headline": "49ers' Mike Evans, Deebo Samuel likely not out long term",
+      "href": "/nfl/story/_/id/50820622/49ers-mike-evans-deebo-samuel-likely-not-long-term"
+    },
+    {
+      "league": "NFL",
+      "headline": "Jaguars rule out Trevor Lawrence, task Quinn Ewers with division-clinching shot",
+      "href": "/nfl/story/_/id/50818733/jaguars-rule-qb-trevor-lawrence-vs-texans"
+    },
+    {
+      "league": "NFL",
+      "headline": "Bengals RB Samaje Perine questionable with hip injury",
+      "href": "/nfl/story/_/id/50820580/bengals-rb-samaje-perine-questionable-hip-injury"
     },
     {
       "league": "NFL",
@@ -13,9 +23,19 @@
       "href": "/nfl/story/_/id/50819146/bucs-bucky-irving-focus-safety-well-being"
     },
     {
+      "league": "NBA",
+      "headline": "Sources: Pacers' Tyrese Haliburton to miss extended time with hamstring strain",
+      "href": "/nba/story/_/id/50820283/sources-pacers-haliburton-hamstring-miss-extended"
+    },
+    {
       "league": "NFL",
-      "headline": "Jaguars rule out Trevor Lawrence, task Quinn Ewers with division-clinching shot",
-      "href": "/nfl/story/_/id/50818733/jaguars-rule-qb-trevor-lawrence-vs-texans"
+      "headline": "Browns RB Quinshon Judkins again ruled out after concussion",
+      "href": "/nfl/story/_/id/50819938/browns-rb-quinshon-judkins-again-ruled-concussion"
+    },
+    {
+      "league": "NHL",
+      "headline": "Capitals' Boone Jenner out week-to-week with finger fracture",
+      "href": "/nhl/story/_/id/50819258/capitals-boone-jenner-week-week-finger-fracture"
     },
     {
       "league": "NBA",
@@ -46,21 +66,6 @@
       "league": "NHL",
       "headline": "Which NHL coaches have the most wins in history?",
       "href": "/nhl/story/_/id/48431082/which-nhl-coaches-most-wins-history"
-    },
-    {
-      "league": "NBA",
-      "headline": "Raptors' Leonard out two months after undergoing knee procedure",
-      "href": "/nba/story/_/id/50811668/raptors-leonard-two-months-undergoing-knee-procedure"
-    },
-    {
-      "league": "NBA",
-      "headline": "2026-27 NBA trade grades: Aaron Gordon, Michael Porter Jr. and more deals",
-      "href": "/nba/story/_/id/50423627/2026-27-nba-trade-grades-contracts-new-deals-rosters-teams"
-    },
-    {
-      "league": "NBA",
-      "headline": "'Foundational part of the team's success': Celtics re-sign Brad Stevens",
-      "href": "/nba/story/_/id/50809331/celtics-re-sign-brad-stevens-multiyear-extension"
     },
     {
       "league": "MLB",
