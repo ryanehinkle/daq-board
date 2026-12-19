@@ -1,7 +1,22 @@
 {
   "source": "ESPN league news feeds",
-  "refreshedAt": "2026-12-19T06:47:05Z",
+  "refreshedAt": "2026-12-19T12:49:49Z",
   "items": [
+    {
+      "league": "NFL",
+      "headline": "Healthy and primed, watch out for Saints WR Jordyn Tyson",
+      "href": "/nfl/story/_/id/50808871/new-orleans-saints-jordyn-tyson-rookie-receiver-healthy"
+    },
+    {
+      "league": "NFL",
+      "headline": "Ravens' Derrick Henry says slump is on him, but others call it 'collective effort'",
+      "href": "/nfl/story/_/id/50799364/baltimore-ravens-derrick-henry-slump-blame-collective"
+    },
+    {
+      "league": "NBA",
+      "headline": "Mike Brown calls out starting five after 'inconsistent' Knicks lose to Wizards",
+      "href": "/nba/story/_/id/50825105/knicks-wade-too-many-dry-spells-loss-wizards"
+    },
     {
       "league": "NHL",
       "headline": "Which NHL coaches have the most wins in history?",
@@ -16,11 +31,6 @@
       "league": "NFL",
       "headline": "49ers' Mike Evans, Deebo Samuel likely not out long term",
       "href": "/nfl/story/_/id/50820622/49ers-mike-evans-deebo-samuel-likely-not-long-term"
-    },
-    {
-      "league": "NFL",
-      "headline": "Jaguars rule out Trevor Lawrence, task Quinn Ewers with division-clinching shot",
-      "href": "/nfl/story/_/id/50818733/jaguars-rule-qb-trevor-lawrence-vs-texans"
     },
     {
       "league": "NFL",
