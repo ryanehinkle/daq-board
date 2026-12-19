@@ -1,7 +1,22 @@
 {
   "source": "ESPN league news feeds",
-  "refreshedAt": "2026-12-19T12:49:49Z",
+  "refreshedAt": "2026-12-19T17:22:02Z",
   "items": [
+    {
+      "league": "MLB",
+      "headline": "MLBPA's Meyer defends union solidarity after liaison to Latino players resigns",
+      "href": "/mlb/story/_/id/50822637/mlbpa-meyer-rips-owners-view-latino-players-break-ranks"
+    },
+    {
+      "league": "NFL",
+      "headline": "Patrick Mahomes, Josh Allen among NFL stars to never win a high school state title",
+      "href": "/nfl/story/_/id/50821092/nfl-stars-high-school-state-title"
+    },
+    {
+      "league": "NBA",
+      "headline": "Mike Brown calls out starting five after 'inconsistent' Knicks lose to Wizards",
+      "href": "/nba/story/_/id/50825105/knicks-wade-too-many-dry-spells-loss-wizards"
+    },
     {
       "league": "NFL",
       "headline": "Healthy and primed, watch out for Saints WR Jordyn Tyson",
@@ -13,19 +28,9 @@
       "href": "/nfl/story/_/id/50799364/baltimore-ravens-derrick-henry-slump-blame-collective"
     },
     {
-      "league": "NBA",
-      "headline": "Mike Brown calls out starting five after 'inconsistent' Knicks lose to Wizards",
-      "href": "/nba/story/_/id/50825105/knicks-wade-too-many-dry-spells-loss-wizards"
-    },
-    {
       "league": "NHL",
       "headline": "Which NHL coaches have the most wins in history?",
       "href": "/nhl/story/_/id/48431082/which-nhl-coaches-most-wins-history"
-    },
-    {
-      "league": "MLB",
-      "headline": "MLBPA's Meyer defends union solidarity after liaison to Latino players resigns",
-      "href": "/mlb/story/_/id/50822637/mlbpa-meyer-rips-owners-view-latino-players-break-ranks"
     },
     {
       "league": "NFL",
@@ -36,11 +41,6 @@
       "league": "NFL",
       "headline": "Bengals RB Samaje Perine questionable with hip injury",
       "href": "/nfl/story/_/id/50820580/bengals-rb-samaje-perine-questionable-hip-injury"
-    },
-    {
-      "league": "NFL",
-      "headline": "Bucs rule RB Bucky Irving out with his 'safety and well-being' a priority",
-      "href": "/nfl/story/_/id/50819146/bucs-bucky-irving-focus-safety-well-being"
     },
     {
       "league": "NFL",
