@@ -1,7 +1,17 @@
 {
   "source": "ESPN league news feeds",
-  "refreshedAt": "2026-12-19T01:27:00Z",
+  "refreshedAt": "2026-12-19T06:47:05Z",
   "items": [
+    {
+      "league": "NHL",
+      "headline": "Which NHL coaches have the most wins in history?",
+      "href": "/nhl/story/_/id/48431082/which-nhl-coaches-most-wins-history"
+    },
+    {
+      "league": "MLB",
+      "headline": "MLBPA's Meyer defends union solidarity after liaison to Latino players resigns",
+      "href": "/mlb/story/_/id/50822637/mlbpa-meyer-rips-owners-view-latino-players-break-ranks"
+    },
     {
       "league": "NFL",
       "headline": "49ers' Mike Evans, Deebo Samuel likely not out long term",
@@ -23,11 +33,6 @@
       "href": "/nfl/story/_/id/50819146/bucs-bucky-irving-focus-safety-well-being"
     },
     {
-      "league": "NBA",
-      "headline": "Sources: Pacers' Tyrese Haliburton to miss extended time with hamstring strain",
-      "href": "/nba/story/_/id/50820283/sources-pacers-haliburton-hamstring-miss-extended"
-    },
-    {
       "league": "NFL",
       "headline": "Browns RB Quinshon Judkins again ruled out after concussion",
       "href": "/nfl/story/_/id/50819938/browns-rb-quinshon-judkins-again-ruled-concussion"
@@ -38,34 +43,9 @@
       "href": "/nhl/story/_/id/50819258/capitals-boone-jenner-week-week-finger-fracture"
     },
     {
-      "league": "NBA",
-      "headline": "NBA trade intel: Execs dissect Nuggets-Clippers deal, struggling Cavs' options",
-      "href": "/nba/story/_/id/50810719/trade-deadline-nuggets-clippers-gordon-cavaliers"
-    },
-    {
-      "league": "NBA",
-      "headline": "Joel Embiid shines with 30, declares 'I'm not getting traded' after Sixers win",
-      "href": "/nba/story/_/id/50816045/joel-embiid-declares-not-getting-traded-sixers-win"
-    },
-    {
       "league": "NHL",
       "headline": "Five logical NHL trades that we'd love to see: Karlsson, Michkov, O'Reilly on the move",
       "href": "/nhl/story/_/id/50813295/nhl-2026-27-trades-top-players-prospects-karlsson-michkov-oreilly-binnington"
-    },
-    {
-      "league": "NHL",
-      "headline": "Rick Bowness watches Jackets' OT win from press box due to ongoing health issue",
-      "href": "/nhl/story/_/id/50815800/ongoing-health-issue-keeps-blue-jackets-rick-bowness-away"
-    },
-    {
-      "league": "NBA",
-      "headline": "Sources: NBA proposes part of expansion draft structure",
-      "href": "/nba/story/_/id/50812002/sources-nba-proposes-part-expansion-draft-structure"
-    },
-    {
-      "league": "NHL",
-      "headline": "Which NHL coaches have the most wins in history?",
-      "href": "/nhl/story/_/id/48431082/which-nhl-coaches-most-wins-history"
     },
     {
       "league": "MLB",
