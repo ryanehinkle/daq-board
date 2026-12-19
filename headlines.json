@@ -1,7 +1,17 @@
 {
   "source": "ESPN league news feeds",
-  "refreshedAt": "2026-12-19T20:23:52Z",
+  "refreshedAt": "2026-12-19T23:15:18Z",
   "items": [
+    {
+      "league": "NBA",
+      "headline": "Sources: Knicks coaches, staffers have now all received rings",
+      "href": "/nba/story/_/id/50830798/sources-knicks-coaches-staffers-now-all-received-rings"
+    },
+    {
+      "league": "NHL",
+      "headline": "Which NHL coaches have the most wins in history?",
+      "href": "/nhl/story/_/id/48431082/which-nhl-coaches-most-wins-history"
+    },
     {
       "league": "NFL",
       "headline": "Sources: Falcons RB Brian Robinson Jr. to go off IR, play Sunday",
@@ -41,11 +51,6 @@
       "league": "NFL",
       "headline": "Ravens' Derrick Henry says slump is on him, but others call it 'collective effort'",
       "href": "/nfl/story/_/id/50799364/baltimore-ravens-derrick-henry-slump-blame-collective"
-    },
-    {
-      "league": "NHL",
-      "headline": "Which NHL coaches have the most wins in history?",
-      "href": "/nhl/story/_/id/48431082/which-nhl-coaches-most-wins-history"
     },
     {
       "league": "NFL",
