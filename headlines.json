@@ -1,7 +1,17 @@
 {
   "source": "ESPN league news feeds",
-  "refreshedAt": "2026-12-19T23:15:18Z",
+  "refreshedAt": "2026-12-20T01:58:39Z",
   "items": [
+    {
+      "league": "NBA",
+      "headline": "NBA finds Bucks guilty of circumventing cap with Gary Trent Jr.'s deal",
+      "href": "/nba/story/_/id/50832043/sources-nba-finds-bucks-guilty-salary-cap-circumvention"
+    },
+    {
+      "league": "NBA",
+      "headline": "Nuggets' newcomers to make team debut vs. Lakers; Doncic ruled out",
+      "href": "/nba/story/_/id/50829165/hachimura-jones-dunn-make-nuggets-debut-vs-lakers"
+    },
     {
       "league": "NBA",
       "headline": "Sources: Knicks coaches, staffers have now all received rings",
@@ -16,11 +26,6 @@
       "league": "NFL",
       "headline": "Sources: Falcons RB Brian Robinson Jr. to go off IR, play Sunday",
       "href": "/nfl/story/_/id/50829576/sources-falcons-rb-brian-robinson-go-ir-play-sunday"
-    },
-    {
-      "league": "NBA",
-      "headline": "Nuggets' newcomers to make team debut vs. Lakers; Doncic ruled out",
-      "href": "/nba/story/_/id/50829165/hachimura-jones-dunn-make-nuggets-debut-vs-lakers"
     },
     {
       "league": "NFL",
@@ -51,26 +56,6 @@
       "league": "NFL",
       "headline": "Ravens' Derrick Henry says slump is on him, but others call it 'collective effort'",
       "href": "/nfl/story/_/id/50799364/baltimore-ravens-derrick-henry-slump-blame-collective"
-    },
-    {
-      "league": "NFL",
-      "headline": "49ers' Mike Evans, Deebo Samuel likely not out long term",
-      "href": "/nfl/story/_/id/50820622/49ers-mike-evans-deebo-samuel-likely-not-long-term"
-    },
-    {
-      "league": "NFL",
-      "headline": "Bengals RB Samaje Perine questionable with hip injury",
-      "href": "/nfl/story/_/id/50820580/bengals-rb-samaje-perine-questionable-hip-injury"
-    },
-    {
-      "league": "NHL",
-      "headline": "Capitals' Boone Jenner out week-to-week with finger fracture",
-      "href": "/nhl/story/_/id/50819258/capitals-boone-jenner-week-week-finger-fracture"
-    },
-    {
-      "league": "NHL",
-      "headline": "Five logical NHL trades that we'd love to see: Karlsson, Michkov, O'Reilly on the move",
-      "href": "/nhl/story/_/id/50813295/nhl-2026-27-trades-top-players-prospects-karlsson-michkov-oreilly-binnington"
     }
   ]
 }
