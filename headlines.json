@@ -1,26 +1,41 @@
 {
   "source": "ESPN league news feeds",
-  "refreshedAt": "2026-12-20T07:52:08Z",
+  "refreshedAt": "2026-12-20T13:55:36Z",
   "items": [
+    {
+      "league": "NFL",
+      "headline": "Sources: Buccaneers focused on supporting Bucky Irving, not RB's football future",
+      "href": "/nfl/story/_/id/50834001/sources-buccaneers-focused-supporting-bucky-irving"
+    },
+    {
+      "league": "NFL",
+      "headline": "Sources: Lions expected to start Chris Hubbard at LT in SNF showdown vs. Vikings",
+      "href": "/nfl/story/_/id/50834837/sources-lions-expected-start-chris-hubbard-lt"
+    },
+    {
+      "league": "NFL",
+      "headline": "Sources: Packers brass not focused on Matt LaFleur, still eying playoff spot",
+      "href": "/nfl/story/_/id/50834602/sources-packers-not-focused-matt-lafleur-job-status"
+    },
+    {
+      "league": "NBA",
+      "headline": "NBA: Bucks guilty of circumventing cap with Gary Trent Jr.'s deal",
+      "href": "/nba/story/_/id/50832043/sources-nba-finds-bucks-guilty-salary-cap-circumvention"
+    },
+    {
+      "league": "NBA",
+      "headline": "In final outing as teenager, Cooper Flagg pours in 48 points in Mavericks win",
+      "href": "/nba/story/_/id/50835272/cooper-flagg-authors-48-point-night-mavericks-victory"
+    },
     {
       "league": "NFL",
       "headline": "Bears' injury woes mount in secondary as Bills snap eight-game winning streak",
       "href": "/nfl/story/_/id/50835805/bears-secondary-takes-more-injury-hits-loss-bills"
     },
     {
-      "league": "NBA",
-      "headline": "In final outing as teenager, Cooper Flagg pours in 48 points in Mavericks' win",
-      "href": "/nba/story/_/id/50835272/cooper-flagg-authors-48-point-night-mavericks-victory"
-    },
-    {
       "league": "NFL",
       "headline": "Josh Allen fires 4 TD passes as Bills edge Bears, win AFC East",
       "href": "/nfl/story/_/id/50832416/bears-bills-josh-allen-caleb-williams"
-    },
-    {
-      "league": "NBA",
-      "headline": "NBA: Bucks guilty of circumventing cap with Gary Trent Jr.'s deal",
-      "href": "/nba/story/_/id/50832043/sources-nba-finds-bucks-guilty-salary-cap-circumvention"
     },
     {
       "league": "NBA",
@@ -38,29 +53,9 @@
       "href": "/nhl/story/_/id/48431082/which-nhl-coaches-most-wins-history"
     },
     {
-      "league": "NFL",
-      "headline": "Sources: Falcons RB Brian Robinson Jr. to go off IR, play Sunday",
-      "href": "/nfl/story/_/id/50829576/sources-falcons-rb-brian-robinson-go-ir-play-sunday"
-    },
-    {
-      "league": "NFL",
-      "headline": "Colts commit to kicker Spencer Shrader with multiyear extension",
-      "href": "/nfl/story/_/id/50828937/colts-sign-kicker-spencer-shrader-multiyear-extension"
-    },
-    {
       "league": "MLB",
       "headline": "MLBPA's Meyer defends union solidarity after liaison to Latino players resigns",
       "href": "/mlb/story/_/id/50822637/mlbpa-meyer-rips-owners-view-latino-players-break-ranks"
-    },
-    {
-      "league": "NFL",
-      "headline": "Patrick Mahomes, Josh Allen among NFL stars to never win a high school state title",
-      "href": "/nfl/story/_/id/50821092/nfl-stars-high-school-state-title"
-    },
-    {
-      "league": "NFL",
-      "headline": "Ravens' Derrick Henry says slump is on him, but others call it 'collective effort'",
-      "href": "/nfl/story/_/id/50799364/baltimore-ravens-derrick-henry-slump-blame-collective"
     }
   ]
 }
