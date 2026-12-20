@@ -1,10 +1,25 @@
 {
   "source": "ESPN league news feeds",
-  "refreshedAt": "2026-12-20T01:58:39Z",
+  "refreshedAt": "2026-12-20T07:52:08Z",
   "items": [
     {
+      "league": "NFL",
+      "headline": "Bears' injury woes mount in secondary as Bills snap eight-game winning streak",
+      "href": "/nfl/story/_/id/50835805/bears-secondary-takes-more-injury-hits-loss-bills"
+    },
+    {
       "league": "NBA",
-      "headline": "NBA finds Bucks guilty of circumventing cap with Gary Trent Jr.'s deal",
+      "headline": "In final outing as teenager, Cooper Flagg pours in 48 points in Mavericks' win",
+      "href": "/nba/story/_/id/50835272/cooper-flagg-authors-48-point-night-mavericks-victory"
+    },
+    {
+      "league": "NFL",
+      "headline": "Josh Allen fires 4 TD passes as Bills edge Bears, win AFC East",
+      "href": "/nfl/story/_/id/50832416/bears-bills-josh-allen-caleb-williams"
+    },
+    {
+      "league": "NBA",
+      "headline": "NBA: Bucks guilty of circumventing cap with Gary Trent Jr.'s deal",
       "href": "/nba/story/_/id/50832043/sources-nba-finds-bucks-guilty-salary-cap-circumvention"
     },
     {
@@ -41,16 +56,6 @@
       "league": "NFL",
       "headline": "Patrick Mahomes, Josh Allen among NFL stars to never win a high school state title",
       "href": "/nfl/story/_/id/50821092/nfl-stars-high-school-state-title"
-    },
-    {
-      "league": "NBA",
-      "headline": "Mike Brown calls out starting five after 'inconsistent' Knicks lose to Wizards",
-      "href": "/nba/story/_/id/50825105/knicks-wade-too-many-dry-spells-loss-wizards"
-    },
-    {
-      "league": "NFL",
-      "headline": "Healthy and primed, watch out for Saints WR Jordyn Tyson",
-      "href": "/nfl/story/_/id/50808871/new-orleans-saints-jordyn-tyson-rookie-receiver-healthy"
     },
     {
       "league": "NFL",
