@@ -1,7 +1,17 @@
 {
   "source": "ESPN league news feeds",
-  "refreshedAt": "2026-12-20T13:55:36Z",
+  "refreshedAt": "2026-12-20T18:08:45Z",
   "items": [
+    {
+      "league": "MLB",
+      "headline": "Sources: Angels significantly pare down candidate list for head of baseball ops",
+      "href": "/mlb/story/_/id/50838704/sources-angels-pare-candidate-list-head-baseball-ops"
+    },
+    {
+      "league": "NFL",
+      "headline": "Sources: Packers brass not focused on Matt LaFleur, still eying playoff spot",
+      "href": "/nfl/story/_/id/50834602/sources-packers-not-focused-matt-lafleur-job-status"
+    },
     {
       "league": "NFL",
       "headline": "Sources: Buccaneers focused on supporting Bucky Irving, not RB's football future",
@@ -11,11 +21,6 @@
       "league": "NFL",
       "headline": "Sources: Lions expected to start Chris Hubbard at LT in SNF showdown vs. Vikings",
       "href": "/nfl/story/_/id/50834837/sources-lions-expected-start-chris-hubbard-lt"
-    },
-    {
-      "league": "NFL",
-      "headline": "Sources: Packers brass not focused on Matt LaFleur, still eying playoff spot",
-      "href": "/nfl/story/_/id/50834602/sources-packers-not-focused-matt-lafleur-job-status"
     },
     {
       "league": "NBA",
@@ -33,11 +38,6 @@
       "href": "/nfl/story/_/id/50835805/bears-secondary-takes-more-injury-hits-loss-bills"
     },
     {
-      "league": "NFL",
-      "headline": "Josh Allen fires 4 TD passes as Bills edge Bears, win AFC East",
-      "href": "/nfl/story/_/id/50832416/bears-bills-josh-allen-caleb-williams"
-    },
-    {
       "league": "NBA",
       "headline": "Nuggets' newcomers to make team debut vs. Lakers; Doncic ruled out",
       "href": "/nba/story/_/id/50829165/hachimura-jones-dunn-make-nuggets-debut-vs-lakers"
@@ -46,11 +46,6 @@
       "league": "NBA",
       "headline": "Sources: Knicks coaches, staffers have now all received rings",
       "href": "/nba/story/_/id/50830798/sources-knicks-coaches-staffers-now-all-received-rings"
-    },
-    {
-      "league": "NHL",
-      "headline": "Which NHL coaches have the most wins in history?",
-      "href": "/nhl/story/_/id/48431082/which-nhl-coaches-most-wins-history"
     },
     {
       "league": "MLB",
