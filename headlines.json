@@ -1,31 +1,21 @@
 {
   "source": "ESPN league news feeds",
-  "refreshedAt": "2026-12-20T18:08:45Z",
+  "refreshedAt": "2026-12-20T21:32:33Z",
   "items": [
     {
-      "league": "MLB",
-      "headline": "Sources: Angels significantly pare down candidate list for head of baseball ops",
-      "href": "/mlb/story/_/id/50838704/sources-angels-pare-candidate-list-head-baseball-ops"
-    },
-    {
       "league": "NFL",
-      "headline": "Sources: Packers brass not focused on Matt LaFleur, still eying playoff spot",
-      "href": "/nfl/story/_/id/50834602/sources-packers-not-focused-matt-lafleur-job-status"
-    },
-    {
-      "league": "NFL",
-      "headline": "Sources: Buccaneers focused on supporting Bucky Irving, not RB's football future",
-      "href": "/nfl/story/_/id/50834001/sources-buccaneers-focused-supporting-bucky-irving"
-    },
-    {
-      "league": "NFL",
-      "headline": "Sources: Lions expected to start Chris Hubbard at LT in SNF showdown vs. Vikings",
-      "href": "/nfl/story/_/id/50834837/sources-lions-expected-start-chris-hubbard-lt"
+      "headline": "Titans star rookie WR Carnell Tate leaves victory with ankle injury",
+      "href": "/nfl/story/_/id/50839573/titans-star-rookie-wr-carnell-tate-leaves-ankle-injury"
     },
     {
       "league": "NBA",
-      "headline": "NBA: Bucks guilty of circumventing cap with Gary Trent Jr.'s deal",
-      "href": "/nba/story/_/id/50832043/sources-nba-finds-bucks-guilty-salary-cap-circumvention"
+      "headline": "Grizzlies' Cameron Boozer on verge of return from ankle injury",
+      "href": "/nba/story/_/id/50840353/grizzlies-rookie-boozer-verge-return-ankle-injury"
+    },
+    {
+      "league": "NBA",
+      "headline": "Magic's Goga Bitadze out for season with ruptured pectoral tendon",
+      "href": "/nba/story/_/id/50839858/magic-bitadze-season-ruptured-pectoral-tendon"
     },
     {
       "league": "NBA",
@@ -33,9 +23,19 @@
       "href": "/nba/story/_/id/50835272/cooper-flagg-authors-48-point-night-mavericks-victory"
     },
     {
-      "league": "NFL",
-      "headline": "Bears' injury woes mount in secondary as Bills snap eight-game winning streak",
-      "href": "/nfl/story/_/id/50835805/bears-secondary-takes-more-injury-hits-loss-bills"
+      "league": "MLB",
+      "headline": "Sources: Angels significantly pare down candidate list for head of baseball ops",
+      "href": "/mlb/story/_/id/50838704/sources-angels-pare-candidate-list-head-baseball-ops"
+    },
+    {
+      "league": "NHL",
+      "headline": "Stars place Mikko Rantanen on IR with 'pretty serious' hand injury",
+      "href": "/nhl/story/_/id/50838955/stars-place-mikko-rantanen-injured-reserve"
+    },
+    {
+      "league": "NBA",
+      "headline": "NBA: Bucks guilty of circumventing cap with Gary Trent Jr.'s deal",
+      "href": "/nba/story/_/id/50832043/sources-nba-finds-bucks-guilty-salary-cap-circumvention"
     },
     {
       "league": "NBA",
