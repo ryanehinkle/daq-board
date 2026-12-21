@@ -1,11 +1,51 @@
 {
   "source": "ESPN league news feeds",
-  "refreshedAt": "2026-12-20T21:32:33Z",
+  "refreshedAt": "2026-12-21T00:40:10Z",
   "items": [
     {
+      "league": "NHL",
+      "headline": "Avalanche's MacKinnon ramps up timeline, returns to lineup after 16 games out",
+      "href": "/nhl/story/_/id/50843163/mackinnon-back-avalanc-lineup-rapid-recovery"
+    },
+    {
+      "league": "NHL",
+      "headline": "Islanders lose top scorer Bo Horvat for 4-6 weeks with lower body injury",
+      "href": "/nhl/story/_/id/50843220/islanders-lose-horvat-4-6-weeks-lower-body-injury"
+    },
+    {
       "league": "NFL",
-      "headline": "Titans star rookie WR Carnell Tate leaves victory with ankle injury",
-      "href": "/nfl/story/_/id/50839573/titans-star-rookie-wr-carnell-tate-leaves-ankle-injury"
+      "headline": "Source: Cowboys' George Pickens benched for 1st series for disciplinary reasons",
+      "href": "/nfl/story/_/id/50841379/pickens-benched-1st-series-disciplinary-reasons"
+    },
+    {
+      "league": "NFL",
+      "headline": "Jaguars clinch AFC South for back-to-back playoff trips for 1st time since '98-99",
+      "href": "/nfl/story/_/id/50843045/jaguars-clinch-second-straight-afc-south-title"
+    },
+    {
+      "league": "NFL",
+      "headline": "Ty'Ron Hopper loses front teeth, but Packers still show plenty of bite in win",
+      "href": "/nfl/story/_/id/50842617/tyron-hopper-loses-front-teeth-packers-win-dolphins"
+    },
+    {
+      "league": "NFL",
+      "headline": "Commanders coach Dan Quinn says he's not thinking about job security",
+      "href": "/nfl/story/_/id/50842522/commanders-coach-dan-quinn-not-thinking-job-security"
+    },
+    {
+      "league": "NFL",
+      "headline": "Bears expected to bring back C.J. Gardner-Johnson, coach Ben Johnson says",
+      "href": "/nfl/story/_/id/50841140/bears-expected-bring-back-cj-gardner-johnson"
+    },
+    {
+      "league": "NFL",
+      "headline": "Sources: Eagles' Joe Milton III has high ankle sprain, rest of season in jeopardy",
+      "href": "/nfl/story/_/id/50842348/sources-eagles-joe-milton-iii-high-ankle-sprain"
+    },
+    {
+      "league": "NBA",
+      "headline": "Source: 76ers' Joel Embiid (ankle) to be reevaluated in 1 week",
+      "href": "/nba/story/_/id/50841347/source-joel-embiid-ankle-reevaluated-one-week"
     },
     {
       "league": "NBA",
@@ -26,26 +66,6 @@
       "league": "MLB",
       "headline": "Sources: Angels significantly pare down candidate list for head of baseball ops",
       "href": "/mlb/story/_/id/50838704/sources-angels-pare-candidate-list-head-baseball-ops"
-    },
-    {
-      "league": "NHL",
-      "headline": "Stars place Mikko Rantanen on IR with 'pretty serious' hand injury",
-      "href": "/nhl/story/_/id/50838955/stars-place-mikko-rantanen-injured-reserve"
-    },
-    {
-      "league": "NBA",
-      "headline": "NBA: Bucks guilty of circumventing cap with Gary Trent Jr.'s deal",
-      "href": "/nba/story/_/id/50832043/sources-nba-finds-bucks-guilty-salary-cap-circumvention"
-    },
-    {
-      "league": "NBA",
-      "headline": "Nuggets' newcomers to make team debut vs. Lakers; Doncic ruled out",
-      "href": "/nba/story/_/id/50829165/hachimura-jones-dunn-make-nuggets-debut-vs-lakers"
-    },
-    {
-      "league": "NBA",
-      "headline": "Sources: Knicks coaches, staffers have now all received rings",
-      "href": "/nba/story/_/id/50830798/sources-knicks-coaches-staffers-now-all-received-rings"
     },
     {
       "league": "MLB",
