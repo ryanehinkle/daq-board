@@ -1,11 +1,41 @@
 {
   "source": "ESPN league news feeds",
-  "refreshedAt": "2026-12-21T15:51:52Z",
+  "refreshedAt": "2026-12-21T22:46:44Z",
   "items": [
     {
+      "league": "NBA",
+      "headline": "Sources: Nike cuts ties with Durant, in talks with LeBron over competing youth circuit",
+      "href": "/nba/story/_/id/50851513/nike-terminates-partnership-rockets-star-kevin-durant"
+    },
+    {
       "league": "NFL",
-      "headline": "Source: Titans star rookie WR Carnell Tate has low ankle sprain, is week-to-week",
-      "href": "/nfl/story/_/id/50848741/titans-star-rookie-wr-carnell-tate-low-ankle-sprain"
+      "headline": "Patriots place 1st-round pick OT Caleb Lomu (knee) on injured reserve",
+      "href": "/nfl/story/_/id/50851497/patriots-place-1st-round-pick-caleb-lomu-injured-reserve"
+    },
+    {
+      "league": "NFL",
+      "headline": "Steelers turn to Will Howard as QB1 with Mason Rudolph out with hamstring injury",
+      "href": "/nfl/story/_/id/50850741/steelers-start-howard-qb-rudolph-hamstring-injured"
+    },
+    {
+      "league": "NFL",
+      "headline": "Sources: Jaguars lose another OT as Cole Van Lanen has fractured ankle",
+      "href": "/nfl/story/_/id/50849816/sources-jaguars-ot-cole-van-lanen-fractured-ankle"
+    },
+    {
+      "league": "NBA",
+      "headline": "Spurs holding Victor Wembanyama out of Monday night game vs. Bucks",
+      "href": "/nba/story/_/id/50850222/spurs-holding-victor-wembanyama-vs-bucks-monday"
+    },
+    {
+      "league": "NFL",
+      "headline": "WR Davante Adams to return to practice, Rams hopeful he can play vs. Seahawks",
+      "href": "/nfl/story/_/id/50849417/rams-wr-davante-adams-return-practice-week"
+    },
+    {
+      "league": "NFL",
+      "headline": "Can any NFL team beat the 49ers in the playoffs? Sizing up 12 contenders",
+      "href": "/nfl/story/_/id/50838870/week-15-playoffs-beat-49ers-super-bowl-contenders-barnwell"
     },
     {
       "league": "NBA",
@@ -14,43 +44,13 @@
     },
     {
       "league": "NFL",
-      "headline": "Can any NFL team beat the 49ers in the playoffs? Sizing up 12 contenders",
-      "href": "/nfl/story/_/id/50838870/week-15-playoffs-beat-49ers-super-bowl-contenders-barnwell"
-    },
-    {
-      "league": "NFL",
-      "headline": "Warren says Steelers lacking game plan, culture after tie against Ravens",
-      "href": "/nfl/story/_/id/50843428/jaylen-warren-says-steelers-lacking-game-plan-culture"
-    },
-    {
-      "league": "NHL",
-      "headline": "Islanders lose top scorer Bo Horvat for 4-6 weeks with lower body injury",
-      "href": "/nhl/story/_/id/50843220/islanders-lose-horvat-4-6-weeks-lower-body-injury"
-    },
-    {
-      "league": "NHL",
-      "headline": "Avalanche's MacKinnon returns to lineup after 16 games out, scores 2 in win",
-      "href": "/nhl/story/_/id/50843163/mackinnon-back-avalanc-lineup-rapid-recovery"
-    },
-    {
-      "league": "NFL",
-      "headline": "Lions' Amon-Ra St. Brown to have rib injury reevaluated Monday",
-      "href": "/nfl/story/_/id/50845031/lions-amon-ra-st-brown-ribs-ruled-vs-vikings"
+      "headline": "Source: Titans WR Carnell Tate has low-grade ankle sprain, is week-to-week",
+      "href": "/nfl/story/_/id/50848741/titans-star-rookie-wr-carnell-tate-low-ankle-sprain"
     },
     {
       "league": "NHL",
       "headline": "Which NHL coaches have the most wins in history?",
       "href": "/nhl/story/_/id/48431082/which-nhl-coaches-most-wins-history"
-    },
-    {
-      "league": "NFL",
-      "headline": "Prescott 'frustrated' after Cowboys clinch another losing record",
-      "href": "/nfl/story/_/id/50844796/qb-prescott-frustrated-cowboys-clinch-losing-record"
-    },
-    {
-      "league": "NFL",
-      "headline": "Despite Saints' Week 15 win at Bucs, it's too little, too late",
-      "href": "/nfl/story/_/id/50843044/new-orleans-saints-week-15-win-too-little-too-late"
     },
     {
       "league": "MLB",
