@@ -1,46 +1,51 @@
 {
   "source": "ESPN league news feeds",
-  "refreshedAt": "2026-12-21T00:40:10Z",
+  "refreshedAt": "2026-12-21T06:20:59Z",
   "items": [
     {
+      "league": "NFL",
+      "headline": "Lions' Amon-Ra St. Brown to have rib injury reevaluated Monday",
+      "href": "/nfl/story/_/id/50845031/lions-amon-ra-st-brown-ribs-ruled-vs-vikings"
+    },
+    {
+      "league": "NFL",
+      "headline": "Warren says Steelers lacking game plan, culture after tie against Ravens",
+      "href": "/nfl/story/_/id/50843428/jaylen-warren-says-steelers-lacking-game-plan-culture"
+    },
+    {
+      "league": "NBA",
+      "headline": "Bucks' Gary Trent Jr. says he is focused on future in wake of NBA probe",
+      "href": "/nba/story/_/id/50843767/bucks-jenkins-details-difficult-day-wake-nba-probe"
+    },
+    {
       "league": "NHL",
-      "headline": "Avalanche's MacKinnon ramps up timeline, returns to lineup after 16 games out",
+      "headline": "Avalanche's MacKinnon returns to lineup after 16 games out, scores 2 in win",
       "href": "/nhl/story/_/id/50843163/mackinnon-back-avalanc-lineup-rapid-recovery"
+    },
+    {
+      "league": "NHL",
+      "headline": "Which NHL coaches have the most wins in history?",
+      "href": "/nhl/story/_/id/48431082/which-nhl-coaches-most-wins-history"
+    },
+    {
+      "league": "NFL",
+      "headline": "Prescott 'frustrated' after Cowboys clinch another losing record",
+      "href": "/nfl/story/_/id/50844796/qb-prescott-frustrated-cowboys-clinch-losing-record"
+    },
+    {
+      "league": "NFL",
+      "headline": "Despite Saints' Week 15 win at Bucs, it's too little, too late",
+      "href": "/nfl/story/_/id/50843044/new-orleans-saints-week-15-win-too-little-too-late"
+    },
+    {
+      "league": "NFL",
+      "headline": "Jaguars clinch AFC South for back-to-back playoff trips for 1st time since 1998-99",
+      "href": "/nfl/story/_/id/50843045/jaguars-clinch-second-straight-afc-south-title"
     },
     {
       "league": "NHL",
       "headline": "Islanders lose top scorer Bo Horvat for 4-6 weeks with lower body injury",
       "href": "/nhl/story/_/id/50843220/islanders-lose-horvat-4-6-weeks-lower-body-injury"
-    },
-    {
-      "league": "NFL",
-      "headline": "Source: Cowboys' George Pickens benched for 1st series for disciplinary reasons",
-      "href": "/nfl/story/_/id/50841379/pickens-benched-1st-series-disciplinary-reasons"
-    },
-    {
-      "league": "NFL",
-      "headline": "Jaguars clinch AFC South for back-to-back playoff trips for 1st time since '98-99",
-      "href": "/nfl/story/_/id/50843045/jaguars-clinch-second-straight-afc-south-title"
-    },
-    {
-      "league": "NFL",
-      "headline": "Ty'Ron Hopper loses front teeth, but Packers still show plenty of bite in win",
-      "href": "/nfl/story/_/id/50842617/tyron-hopper-loses-front-teeth-packers-win-dolphins"
-    },
-    {
-      "league": "NFL",
-      "headline": "Commanders coach Dan Quinn says he's not thinking about job security",
-      "href": "/nfl/story/_/id/50842522/commanders-coach-dan-quinn-not-thinking-job-security"
-    },
-    {
-      "league": "NFL",
-      "headline": "Bears expected to bring back C.J. Gardner-Johnson, coach Ben Johnson says",
-      "href": "/nfl/story/_/id/50841140/bears-expected-bring-back-cj-gardner-johnson"
-    },
-    {
-      "league": "NFL",
-      "headline": "Sources: Eagles' Joe Milton III has high ankle sprain, rest of season in jeopardy",
-      "href": "/nfl/story/_/id/50842348/sources-eagles-joe-milton-iii-high-ankle-sprain"
     },
     {
       "league": "NBA",
@@ -56,11 +61,6 @@
       "league": "NBA",
       "headline": "Magic's Goga Bitadze out for season with ruptured pectoral tendon",
       "href": "/nba/story/_/id/50839858/magic-bitadze-season-ruptured-pectoral-tendon"
-    },
-    {
-      "league": "NBA",
-      "headline": "In final outing as teenager, Cooper Flagg pours in 48 points in Mavericks win",
-      "href": "/nba/story/_/id/50835272/cooper-flagg-authors-48-point-night-mavericks-victory"
     },
     {
       "league": "MLB",
