@@ -1,11 +1,21 @@
 {
   "source": "ESPN league news feeds",
-  "refreshedAt": "2026-12-21T06:20:59Z",
+  "refreshedAt": "2026-12-21T15:51:52Z",
   "items": [
     {
       "league": "NFL",
-      "headline": "Lions' Amon-Ra St. Brown to have rib injury reevaluated Monday",
-      "href": "/nfl/story/_/id/50845031/lions-amon-ra-st-brown-ribs-ruled-vs-vikings"
+      "headline": "Source: Titans star rookie WR Carnell Tate has low ankle sprain, is week-to-week",
+      "href": "/nfl/story/_/id/50848741/titans-star-rookie-wr-carnell-tate-low-ankle-sprain"
+    },
+    {
+      "league": "NBA",
+      "headline": "The seven most intriguing NBA players ahead of trade deadline, 2027 playoffs",
+      "href": "/nba/story/_/id/50819571/players-impact-title-race-edwards-davis-irving"
+    },
+    {
+      "league": "NFL",
+      "headline": "Can any NFL team beat the 49ers in the playoffs? Sizing up 12 contenders",
+      "href": "/nfl/story/_/id/50838870/week-15-playoffs-beat-49ers-super-bowl-contenders-barnwell"
     },
     {
       "league": "NFL",
@@ -13,14 +23,19 @@
       "href": "/nfl/story/_/id/50843428/jaylen-warren-says-steelers-lacking-game-plan-culture"
     },
     {
-      "league": "NBA",
-      "headline": "Bucks' Gary Trent Jr. says he is focused on future in wake of NBA probe",
-      "href": "/nba/story/_/id/50843767/bucks-jenkins-details-difficult-day-wake-nba-probe"
+      "league": "NHL",
+      "headline": "Islanders lose top scorer Bo Horvat for 4-6 weeks with lower body injury",
+      "href": "/nhl/story/_/id/50843220/islanders-lose-horvat-4-6-weeks-lower-body-injury"
     },
     {
       "league": "NHL",
       "headline": "Avalanche's MacKinnon returns to lineup after 16 games out, scores 2 in win",
       "href": "/nhl/story/_/id/50843163/mackinnon-back-avalanc-lineup-rapid-recovery"
+    },
+    {
+      "league": "NFL",
+      "headline": "Lions' Amon-Ra St. Brown to have rib injury reevaluated Monday",
+      "href": "/nfl/story/_/id/50845031/lions-amon-ra-st-brown-ribs-ruled-vs-vikings"
     },
     {
       "league": "NHL",
@@ -36,31 +51,6 @@
       "league": "NFL",
       "headline": "Despite Saints' Week 15 win at Bucs, it's too little, too late",
       "href": "/nfl/story/_/id/50843044/new-orleans-saints-week-15-win-too-little-too-late"
-    },
-    {
-      "league": "NFL",
-      "headline": "Jaguars clinch AFC South for back-to-back playoff trips for 1st time since 1998-99",
-      "href": "/nfl/story/_/id/50843045/jaguars-clinch-second-straight-afc-south-title"
-    },
-    {
-      "league": "NHL",
-      "headline": "Islanders lose top scorer Bo Horvat for 4-6 weeks with lower body injury",
-      "href": "/nhl/story/_/id/50843220/islanders-lose-horvat-4-6-weeks-lower-body-injury"
-    },
-    {
-      "league": "NBA",
-      "headline": "Source: 76ers' Joel Embiid (ankle) to be reevaluated in 1 week",
-      "href": "/nba/story/_/id/50841347/source-joel-embiid-ankle-reevaluated-one-week"
-    },
-    {
-      "league": "NBA",
-      "headline": "Grizzlies' Cameron Boozer on verge of return from ankle injury",
-      "href": "/nba/story/_/id/50840353/grizzlies-rookie-boozer-verge-return-ankle-injury"
-    },
-    {
-      "league": "NBA",
-      "headline": "Magic's Goga Bitadze out for season with ruptured pectoral tendon",
-      "href": "/nba/story/_/id/50839858/magic-bitadze-season-ruptured-pectoral-tendon"
     },
     {
       "league": "MLB",
