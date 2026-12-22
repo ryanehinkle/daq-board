@@ -1,11 +1,46 @@
 {
   "source": "ESPN league news feeds",
-  "refreshedAt": "2026-12-22T10:44:09Z",
+  "refreshedAt": "2026-12-22T17:42:50Z",
   "items": [
     {
       "league": "NFL",
-      "headline": "Patriots control playoff hopes after Tommy DeVito wins 'street fight' on MNF",
-      "href": "/nfl/story/_/id/50855580/devito-patriots-control-playoff-hopes-upset-chiefs"
+      "headline": "Sources: Falcons to start Daniel Jones vs. Bucs",
+      "href": "/nfl/story/_/id/50859032/falcons-start-daniel-jones-vs-bucs-sources-say"
+    },
+    {
+      "league": "NHL",
+      "headline": "Oilers defenseman Evan Bouchard rounds out game to Norris Trophy-caliber level",
+      "href": "/nhl/story/_/id/50859260/oilers-evan-bouchard-rounds-game-norris-trophy-caliber"
+    },
+    {
+      "league": "NFL",
+      "headline": "Source: Bengals RB Chase Brown has ankle sprain, status in real doubt vs. Colts",
+      "href": "/nfl/story/_/id/50858667/source-bengals-rb-chase-brown-ankle-sprain"
+    },
+    {
+      "league": "NBA",
+      "headline": "Sources: LeBron James expected to remove backing from youth circuit",
+      "href": "/nba/story/_/id/50858715/sources-lebron-expected-remove-backing-youth-circuit"
+    },
+    {
+      "league": "NFL",
+      "headline": "Source: Vikings, still seeking dependable No. 3 WR, reach deal with Slayton",
+      "href": "/nfl/story/_/id/50858521/vikings-reach-deal-wr-darius-slayton"
+    },
+    {
+      "league": "NHL",
+      "headline": "Tye Kartye, among Rangers' leading scorers, agrees to 4-year extension",
+      "href": "/nhl/story/_/id/50858473/rangers-forward-tye-kartye-agrees-4-year-extension"
+    },
+    {
+      "league": "NFL",
+      "headline": "Eagles to start Tanner McKee at QB vs. Texans with Joe Milton III injured",
+      "href": "/nfl/story/_/id/50857960/eagles-start-mckee-qb-vs-texans-milton-injured"
+    },
+    {
+      "league": "NBA",
+      "headline": "Aaron Gordon 'caught off guard' by trade to Clippers; Rui Hachimura scores 23",
+      "href": "/nba/story/_/id/50857243/aaron-gordon-caught-guard-trade-clippers"
     },
     {
       "league": "NBA",
@@ -13,44 +48,9 @@
       "href": "/nba/story/_/id/50855095/hart-warns-knicks-improve-trades-made"
     },
     {
-      "league": "NFL",
-      "headline": "Sources: Lions WR St. Brown gets good news on injury, has chance to face Giants",
-      "href": "/nfl/story/_/id/50852208/lions-amon-ra-st-brown-gets-good-news-rib-injury"
-    },
-    {
-      "league": "NFL",
-      "headline": "Steelers turn to Will Howard as QB1 with Mason Rudolph out with hamstring injury",
-      "href": "/nfl/story/_/id/50850741/steelers-start-howard-qb-rudolph-hamstring-injured"
-    },
-    {
-      "league": "NFL",
-      "headline": "Patriots place 1st-round pick OT Caleb Lomu (knee) on injured reserve",
-      "href": "/nfl/story/_/id/50851497/patriots-place-1st-round-pick-caleb-lomu-injured-reserve"
-    },
-    {
-      "league": "NFL",
-      "headline": "Sources: Jaguars lose another OT as Cole Van Lanen has fractured ankle",
-      "href": "/nfl/story/_/id/50849816/sources-jaguars-ot-cole-van-lanen-fractured-ankle"
-    },
-    {
-      "league": "NFL",
-      "headline": "WR Davante Adams to return to practice, Rams hopeful he can play vs. Seahawks",
-      "href": "/nfl/story/_/id/50849417/rams-wr-davante-adams-return-practice-week"
-    },
-    {
-      "league": "NHL",
-      "headline": "Which NHL coaches have the most wins in history?",
-      "href": "/nhl/story/_/id/48431082/which-nhl-coaches-most-wins-history"
-    },
-    {
       "league": "MLB",
       "headline": "Sources: Angels significantly pare down candidate list for head of baseball ops",
       "href": "/mlb/story/_/id/50838704/sources-angels-pare-candidate-list-head-baseball-ops"
-    },
-    {
-      "league": "MLB",
-      "headline": "MLBPA's Meyer defends union solidarity after liaison to Latino players resigns",
-      "href": "/mlb/story/_/id/50822637/mlbpa-meyer-rips-owners-view-latino-players-break-ranks"
     }
   ]
 }
