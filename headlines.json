@@ -1,21 +1,26 @@
 {
   "source": "ESPN league news feeds",
-  "refreshedAt": "2026-12-21T22:46:44Z",
+  "refreshedAt": "2026-12-22T03:34:19Z",
   "items": [
     {
       "league": "NBA",
-      "headline": "Sources: Nike cuts ties with Durant, in talks with LeBron over competing youth circuit",
-      "href": "/nba/story/_/id/50851513/nike-terminates-partnership-rockets-star-kevin-durant"
-    },
-    {
-      "league": "NFL",
-      "headline": "Patriots place 1st-round pick OT Caleb Lomu (knee) on injured reserve",
-      "href": "/nfl/story/_/id/50851497/patriots-place-1st-round-pick-caleb-lomu-injured-reserve"
+      "headline": "Grizzlies' Cameron Boozer returns from ankle sprain in win over Pels",
+      "href": "/nba/story/_/id/50852816/grizzlies-cameron-boozer-back-ankle-sprain-vs-pels"
     },
     {
       "league": "NFL",
       "headline": "Steelers turn to Will Howard as QB1 with Mason Rudolph out with hamstring injury",
       "href": "/nfl/story/_/id/50850741/steelers-start-howard-qb-rudolph-hamstring-injured"
+    },
+    {
+      "league": "NFL",
+      "headline": "Sources: Lions WR St. Brown gets good news on injury, has chance to face Giants",
+      "href": "/nfl/story/_/id/50852208/lions-amon-ra-st-brown-gets-good-news-rib-injury"
+    },
+    {
+      "league": "NFL",
+      "headline": "Patriots place 1st-round pick OT Caleb Lomu (knee) on injured reserve",
+      "href": "/nfl/story/_/id/50851497/patriots-place-1st-round-pick-caleb-lomu-injured-reserve"
     },
     {
       "league": "NFL",
@@ -31,11 +36,6 @@
       "league": "NFL",
       "headline": "WR Davante Adams to return to practice, Rams hopeful he can play vs. Seahawks",
       "href": "/nfl/story/_/id/50849417/rams-wr-davante-adams-return-practice-week"
-    },
-    {
-      "league": "NFL",
-      "headline": "Can any NFL team beat the 49ers in the playoffs? Sizing up 12 contenders",
-      "href": "/nfl/story/_/id/50838870/week-15-playoffs-beat-49ers-super-bowl-contenders-barnwell"
     },
     {
       "league": "NBA",
