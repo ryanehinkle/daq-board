@@ -1,21 +1,26 @@
 {
   "source": "ESPN league news feeds",
-  "refreshedAt": "2026-12-22T03:34:19Z",
+  "refreshedAt": "2026-12-22T10:44:09Z",
   "items": [
     {
-      "league": "NBA",
-      "headline": "Grizzlies' Cameron Boozer returns from ankle sprain in win over Pels",
-      "href": "/nba/story/_/id/50852816/grizzlies-cameron-boozer-back-ankle-sprain-vs-pels"
+      "league": "NFL",
+      "headline": "Patriots control playoff hopes after Tommy DeVito wins 'street fight' on MNF",
+      "href": "/nfl/story/_/id/50855580/devito-patriots-control-playoff-hopes-upset-chiefs"
     },
     {
-      "league": "NFL",
-      "headline": "Steelers turn to Will Howard as QB1 with Mason Rudolph out with hamstring injury",
-      "href": "/nfl/story/_/id/50850741/steelers-start-howard-qb-rudolph-hamstring-injured"
+      "league": "NBA",
+      "headline": "Josh Hart warns 'trades will be made' if Knicks don't improve",
+      "href": "/nba/story/_/id/50855095/hart-warns-knicks-improve-trades-made"
     },
     {
       "league": "NFL",
       "headline": "Sources: Lions WR St. Brown gets good news on injury, has chance to face Giants",
       "href": "/nfl/story/_/id/50852208/lions-amon-ra-st-brown-gets-good-news-rib-injury"
+    },
+    {
+      "league": "NFL",
+      "headline": "Steelers turn to Will Howard as QB1 with Mason Rudolph out with hamstring injury",
+      "href": "/nfl/story/_/id/50850741/steelers-start-howard-qb-rudolph-hamstring-injured"
     },
     {
       "league": "NFL",
@@ -28,24 +33,9 @@
       "href": "/nfl/story/_/id/50849816/sources-jaguars-ot-cole-van-lanen-fractured-ankle"
     },
     {
-      "league": "NBA",
-      "headline": "Spurs holding Victor Wembanyama out of Monday night game vs. Bucks",
-      "href": "/nba/story/_/id/50850222/spurs-holding-victor-wembanyama-vs-bucks-monday"
-    },
-    {
       "league": "NFL",
       "headline": "WR Davante Adams to return to practice, Rams hopeful he can play vs. Seahawks",
       "href": "/nfl/story/_/id/50849417/rams-wr-davante-adams-return-practice-week"
-    },
-    {
-      "league": "NBA",
-      "headline": "The seven most intriguing NBA players ahead of trade deadline, 2027 playoffs",
-      "href": "/nba/story/_/id/50819571/players-impact-title-race-edwards-davis-irving"
-    },
-    {
-      "league": "NFL",
-      "headline": "Source: Titans WR Carnell Tate has low-grade ankle sprain, is week-to-week",
-      "href": "/nfl/story/_/id/50848741/titans-star-rookie-wr-carnell-tate-low-ankle-sprain"
     },
     {
       "league": "NHL",
