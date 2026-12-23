@@ -1,7 +1,12 @@
 {
   "source": "ESPN league news feeds",
-  "refreshedAt": "2026-12-22T22:29:49Z",
+  "refreshedAt": "2026-12-23T02:49:54Z",
   "items": [
+    {
+      "league": "NBA",
+      "headline": "Bucks fire GM Jon Horst in wake of suspension over Gary Trent Jr. deal",
+      "href": "/nba/story/_/id/50862295/bucks-fire-gm-horst-wake-suspension-trent-deal"
+    },
     {
       "league": "NFL",
       "headline": "Taylor defends leaving Bengals starters in blowout despite RB Brown's injury",
@@ -9,13 +14,18 @@
     },
     {
       "league": "NFL",
-      "headline": "Jones 'very disappointed' in being eliminated, talks risks with Schottenheimer",
-      "href": "/nfl/story/_/id/50860765/jerry-jones-talks-cowboys-being-eliminated-schottenheimer"
+      "headline": "Bears' Colston Loveland practices for first time since Thanksgiving knee injury",
+      "href": "/nfl/story/_/id/50862617/bears-te-colston-loveland-returns-practice"
+    },
+    {
+      "league": "NBA",
+      "headline": "76ers, already without Joel Embiid, rule LeBron James out Wednesday vs. Rockets",
+      "href": "/nba/story/_/id/50862122/76ers-already-embiid-rule-lebron-vs-rockets"
     },
     {
       "league": "NFL",
-      "headline": "Vikings, still seeking dependable No. 3 WR, reach deal with Darius Slayton",
-      "href": "/nfl/story/_/id/50858521/vikings-reach-deal-wr-darius-slayton"
+      "headline": "Jones 'very disappointed' in being eliminated, talks risks with Schottenheimer",
+      "href": "/nfl/story/_/id/50860765/jerry-jones-talks-cowboys-being-eliminated-schottenheimer"
     },
     {
       "league": "NBA",
@@ -26,11 +36,6 @@
       "league": "NHL",
       "headline": "Oilers defenseman Evan Bouchard rounds out game to Norris Trophy-caliber level",
       "href": "/nhl/story/_/id/50859260/oilers-evan-bouchard-rounds-game-norris-trophy-caliber"
-    },
-    {
-      "league": "NFL",
-      "headline": "Source: Bengals RB Chase Brown has ankle sprain, status in real doubt vs. Colts",
-      "href": "/nfl/story/_/id/50858667/source-bengals-rb-chase-brown-ankle-sprain"
     },
     {
       "league": "NHL",
