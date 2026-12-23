@@ -1,7 +1,12 @@
 {
   "source": "ESPN league news feeds",
-  "refreshedAt": "2026-12-23T02:49:54Z",
+  "refreshedAt": "2026-12-23T09:14:18Z",
   "items": [
+    {
+      "league": "NHL",
+      "headline": "Stars forward Jason Robertson exits win in first period with lower-body injury",
+      "href": "/nhl/story/_/id/50863951/stars-forward-robertson-exits-first-period-injury"
+    },
     {
       "league": "NBA",
       "headline": "Bucks fire GM Jon Horst in wake of suspension over Gary Trent Jr. deal",
@@ -41,11 +46,6 @@
       "league": "NHL",
       "headline": "Tye Kartye, among Rangers' leading scorers, agrees to 4-year extension",
       "href": "/nhl/story/_/id/50858473/rangers-forward-tye-kartye-agrees-4-year-extension"
-    },
-    {
-      "league": "NBA",
-      "headline": "Aaron Gordon 'caught off guard' by trade to Clippers; Rui Hachimura scores 23",
-      "href": "/nba/story/_/id/50857243/aaron-gordon-caught-guard-trade-clippers"
     },
     {
       "league": "MLB",
