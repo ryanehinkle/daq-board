@@ -1,7 +1,12 @@
 {
   "source": "ESPN league news feeds",
-  "refreshedAt": "2026-12-23T09:14:18Z",
+  "refreshedAt": "2026-12-23T16:41:46Z",
   "items": [
+    {
+      "league": "NFL",
+      "headline": "Sources: Eagles QB Joe Milton's season over due to high ankle sprain",
+      "href": "/nfl/story/_/id/50867307/eagles-qb-joe-milton-season-due-ankle-injury"
+    },
     {
       "league": "NHL",
       "headline": "Stars forward Jason Robertson exits win in first period with lower-body injury",
@@ -13,9 +18,9 @@
       "href": "/nba/story/_/id/50862295/bucks-fire-gm-horst-wake-suspension-trent-deal"
     },
     {
-      "league": "NFL",
-      "headline": "Taylor defends leaving Bengals starters in blowout despite RB Brown's injury",
-      "href": "/nfl/story/_/id/50861307/taylor-defends-leaving-bengals-starters-blowout-injury"
+      "league": "NHL",
+      "headline": "Tye Kartye, among Rangers' leading scorers, agrees to 4-year extension",
+      "href": "/nhl/story/_/id/50858473/rangers-forward-tye-kartye-agrees-4-year-extension"
     },
     {
       "league": "NFL",
@@ -28,24 +33,9 @@
       "href": "/nba/story/_/id/50862122/76ers-already-embiid-rule-lebron-vs-rockets"
     },
     {
-      "league": "NFL",
-      "headline": "Jones 'very disappointed' in being eliminated, talks risks with Schottenheimer",
-      "href": "/nfl/story/_/id/50860765/jerry-jones-talks-cowboys-being-eliminated-schottenheimer"
-    },
-    {
-      "league": "NBA",
-      "headline": "Sources: LeBron James expected to remove backing from youth circuit",
-      "href": "/nba/story/_/id/50858715/sources-lebron-expected-remove-backing-youth-circuit"
-    },
-    {
       "league": "NHL",
       "headline": "Oilers defenseman Evan Bouchard rounds out game to Norris Trophy-caliber level",
       "href": "/nhl/story/_/id/50859260/oilers-evan-bouchard-rounds-game-norris-trophy-caliber"
-    },
-    {
-      "league": "NHL",
-      "headline": "Tye Kartye, among Rangers' leading scorers, agrees to 4-year extension",
-      "href": "/nhl/story/_/id/50858473/rangers-forward-tye-kartye-agrees-4-year-extension"
     },
     {
       "league": "MLB",
