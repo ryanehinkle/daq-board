@@ -1,11 +1,46 @@
 {
   "source": "ESPN league news feeds",
-  "refreshedAt": "2026-12-23T16:41:46Z",
+  "refreshedAt": "2026-12-23T21:36:32Z",
   "items": [
+    {
+      "league": "NFL",
+      "headline": "Steelers sign veteran QB Rush to practice squad, place DL Benton on IR",
+      "href": "/nfl/story/_/id/50868826/steelers-sign-veteran-qb-rush-place-dl-benton-ir"
+    },
+    {
+      "league": "NFL",
+      "headline": "Eagles place Saquon Barkley on IR, ending RB's injury-plagued season",
+      "href": "/nfl/story/_/id/50868781/sources-eagles-put-saquon-barkley-season-ending-ir"
+    },
+    {
+      "league": "NFL",
+      "headline": "Sources: Raiders, QB Aidan O'Connell reach 3-year, $20M extension",
+      "href": "/nfl/story/_/id/50868631/sources-raiders-qb-aidan-oconnell-reach-20m-extension"
+    },
+    {
+      "league": "MLB",
+      "headline": "Manfred, in letter to Congress, says MLB has lost money for seven years",
+      "href": "/mlb/story/_/id/50868180/rob-manfred-says-mlb-lost-money-7-straight-seasons"
+    },
+    {
+      "league": "NFL",
+      "headline": "Cardinals confident RB Jeremiyah Love will be activated Thursday",
+      "href": "/nfl/story/_/id/50868284/cardinals-confident-rb-jeremiyah-love-activated-thursday"
+    },
+    {
+      "league": "NFL",
+      "headline": "Cowboys TE Jake Ferguson has season-ending surgery",
+      "href": "/nfl/story/_/id/50867378/cowboys-te-jake-ferguson-season-ending-surgery"
+    },
     {
       "league": "NFL",
       "headline": "Sources: Eagles QB Joe Milton's season over due to high ankle sprain",
       "href": "/nfl/story/_/id/50867307/eagles-qb-joe-milton-season-due-ankle-injury"
+    },
+    {
+      "league": "NBA",
+      "headline": "76ers' Wade says team not panicking ahead of game vs. Rockets",
+      "href": "/nba/story/_/id/50867702/76ers-wade-says-team-not-panicking-ahead-game-vs-rockets"
     },
     {
       "league": "NHL",
@@ -23,11 +58,6 @@
       "href": "/nhl/story/_/id/50858473/rangers-forward-tye-kartye-agrees-4-year-extension"
     },
     {
-      "league": "NFL",
-      "headline": "Bears' Colston Loveland practices for first time since Thanksgiving knee injury",
-      "href": "/nfl/story/_/id/50862617/bears-te-colston-loveland-returns-practice"
-    },
-    {
       "league": "NBA",
       "headline": "76ers, already without Joel Embiid, rule LeBron James out Wednesday vs. Rockets",
       "href": "/nba/story/_/id/50862122/76ers-already-embiid-rule-lebron-vs-rockets"
@@ -36,11 +66,6 @@
       "league": "NHL",
       "headline": "Oilers defenseman Evan Bouchard rounds out game to Norris Trophy-caliber level",
       "href": "/nhl/story/_/id/50859260/oilers-evan-bouchard-rounds-game-norris-trophy-caliber"
-    },
-    {
-      "league": "MLB",
-      "headline": "Sources: Angels significantly pare down candidate list for head of baseball ops",
-      "href": "/mlb/story/_/id/50838704/sources-angels-pare-candidate-list-head-baseball-ops"
     }
   ]
 }
