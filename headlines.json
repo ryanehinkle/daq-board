@@ -1,6 +1,6 @@
 {
   "source": "ESPN league news feeds",
-  "refreshedAt": "2026-12-24T08:04:54Z",
+  "refreshedAt": "2026-12-24T15:38:32Z",
   "items": [
     {
       "league": "NBA",
@@ -9,13 +9,23 @@
     },
     {
       "league": "NBA",
+      "headline": "Kevin Durant says his 'heart is with Nike at all times,' days after it terminated his deal",
+      "href": "/nba/story/_/id/50871145/kevin-durant-says-heart-nike-all-s-days-terminated-deal"
+    },
+    {
+      "league": "NBA",
+      "headline": "Sources: Timberwolves' Donte DiVincenzo to return on Christmas from torn Achilles",
+      "href": "/nba/story/_/id/50872471/wolves-divincenzo-make-season-debut-christmas"
+    },
+    {
+      "league": "NBA",
       "headline": "Tyrese Maxey puzzled as 76ers blown out again by Rockets",
       "href": "/nba/story/_/id/50871531/tyrese-maxey-puzzled-76ers-blown-again-rockets"
     },
     {
       "league": "NBA",
-      "headline": "Kevin Durant says his 'heart is with Nike at all times,' days after it terminated his deal",
-      "href": "/nba/story/_/id/50871145/kevin-durant-says-heart-nike-all-s-days-terminated-deal"
+      "headline": "Stephen Curry plays through elbow injury as Warriors lose to Clippers",
+      "href": "/nba/story/_/id/50872572/stephen-curry-plays-elbow-injury-warriors-lose"
     },
     {
       "league": "NBA",
@@ -33,34 +43,9 @@
       "href": "/nfl/story/_/id/50869338/rams-rule-davante-adams-game-vs-seahawks"
     },
     {
-      "league": "NFL",
-      "headline": "Giants' Dart works on side with trainers, but return unlikely",
-      "href": "/nfl/story/_/id/50868963/giants-dart-works-side-trainers-return-unlikely"
-    },
-    {
-      "league": "NFL",
-      "headline": "Eagles place Saquon Barkley on IR, ending RB's injury-plagued season",
-      "href": "/nfl/story/_/id/50868781/sources-eagles-put-saquon-barkley-season-ending-ir"
-    },
-    {
-      "league": "NFL",
-      "headline": "Steelers sign veteran QB Rush to practice squad, place DL Benton on IR",
-      "href": "/nfl/story/_/id/50868826/steelers-sign-veteran-qb-rush-place-dl-benton-ir"
-    },
-    {
       "league": "MLB",
       "headline": "Manfred, in letter to Congress, says MLB has lost money for seven years",
       "href": "/mlb/story/_/id/50868180/rob-manfred-says-mlb-lost-money-7-straight-seasons"
-    },
-    {
-      "league": "NFL",
-      "headline": "Sources: Raiders, QB Aidan O'Connell reach 3-year, $20M extension",
-      "href": "/nfl/story/_/id/50868631/sources-raiders-qb-aidan-oconnell-reach-20m-extension"
-    },
-    {
-      "league": "NFL",
-      "headline": "Cardinals confident RB Jeremiyah Love will be activated Thursday",
-      "href": "/nfl/story/_/id/50868284/cardinals-confident-rb-jeremiyah-love-activated-thursday"
     },
     {
       "league": "NHL",
@@ -71,6 +56,11 @@
       "league": "NHL",
       "headline": "Tye Kartye, among Rangers' leading scorers, agrees to 4-year extension",
       "href": "/nhl/story/_/id/50858473/rangers-forward-tye-kartye-agrees-4-year-extension"
+    },
+    {
+      "league": "NHL",
+      "headline": "Oilers defenseman Evan Bouchard rounds out game to Norris Trophy-caliber level",
+      "href": "/nhl/story/_/id/50859260/oilers-evan-bouchard-rounds-game-norris-trophy-caliber"
     }
   ]
 }
