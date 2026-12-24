@@ -1,16 +1,36 @@
 {
   "source": "ESPN league news feeds",
-  "refreshedAt": "2026-12-24T01:52:57Z",
+  "refreshedAt": "2026-12-24T08:04:54Z",
   "items": [
+    {
+      "league": "NBA",
+      "headline": "Lawsuit asks judge to rule Charter has 'no obligation or liability' under Lakers' TV deal",
+      "href": "/nba/story/_/id/50871492/lakers-sued-charter-spectrum-sportsnet-2-others-tv-rights"
+    },
+    {
+      "league": "NBA",
+      "headline": "Tyrese Maxey puzzled as 76ers blown out again by Rockets",
+      "href": "/nba/story/_/id/50871531/tyrese-maxey-puzzled-76ers-blown-again-rockets"
+    },
+    {
+      "league": "NBA",
+      "headline": "Kevin Durant says his 'heart is with Nike at all times,' days after it terminated his deal",
+      "href": "/nba/story/_/id/50871145/kevin-durant-says-heart-nike-all-s-days-terminated-deal"
+    },
+    {
+      "league": "NBA",
+      "headline": "Heat say dancer awake and alert after medical emergency during halftime performance",
+      "href": "/nba/story/_/id/50871216/heat-dancer-taken-stretcher-suffering-medical-emergency"
+    },
+    {
+      "league": "NFL",
+      "headline": "Shane Day says Chargers 'need to fix' turnover issue",
+      "href": "/nfl/story/_/id/50870457/oc-shane-day-says-chargers-need-fix-turnover-issue"
+    },
     {
       "league": "NFL",
       "headline": "Rams rule star WR Davante Adams out for Christmas showdown vs. Seahawks",
       "href": "/nfl/story/_/id/50869338/rams-rule-davante-adams-game-vs-seahawks"
-    },
-    {
-      "league": "NBA",
-      "headline": "Anthony Davis ruled out; Jaylon Tyson out at least 7-10 days",
-      "href": "/nba/story/_/id/50869599/anthony-davis-ruled-jaylon-tyson-least-7-10-days"
     },
     {
       "league": "NFL",
@@ -43,29 +63,9 @@
       "href": "/nfl/story/_/id/50868284/cardinals-confident-rb-jeremiyah-love-activated-thursday"
     },
     {
-      "league": "NFL",
-      "headline": "Cowboys TE Jake Ferguson has season-ending surgery",
-      "href": "/nfl/story/_/id/50867378/cowboys-te-jake-ferguson-season-ending-surgery"
-    },
-    {
-      "league": "NFL",
-      "headline": "Sources: Eagles QB Joe Milton's season over due to high ankle sprain",
-      "href": "/nfl/story/_/id/50867307/eagles-qb-joe-milton-season-due-ankle-injury"
-    },
-    {
-      "league": "NBA",
-      "headline": "76ers' Wade says team not panicking ahead of game vs. Rockets",
-      "href": "/nba/story/_/id/50867702/76ers-wade-says-team-not-panicking-ahead-game-vs-rockets"
-    },
-    {
       "league": "NHL",
       "headline": "Stars forward Jason Robertson exits win in first period with lower-body injury",
       "href": "/nhl/story/_/id/50863951/stars-forward-robertson-exits-first-period-injury"
-    },
-    {
-      "league": "NBA",
-      "headline": "Bucks fire GM Jon Horst in wake of suspension over Gary Trent Jr. deal",
-      "href": "/nba/story/_/id/50862295/bucks-fire-gm-horst-wake-suspension-trent-deal"
     },
     {
       "league": "NHL",
