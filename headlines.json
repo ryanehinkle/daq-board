@@ -1,11 +1,21 @@
 {
   "source": "ESPN league news feeds",
-  "refreshedAt": "2026-12-23T21:36:32Z",
+  "refreshedAt": "2026-12-24T01:52:57Z",
   "items": [
     {
       "league": "NFL",
-      "headline": "Steelers sign veteran QB Rush to practice squad, place DL Benton on IR",
-      "href": "/nfl/story/_/id/50868826/steelers-sign-veteran-qb-rush-place-dl-benton-ir"
+      "headline": "Rams rule star WR Davante Adams out for Christmas showdown vs. Seahawks",
+      "href": "/nfl/story/_/id/50869338/rams-rule-davante-adams-game-vs-seahawks"
+    },
+    {
+      "league": "NBA",
+      "headline": "Anthony Davis ruled out; Jaylon Tyson out at least 7-10 days",
+      "href": "/nba/story/_/id/50869599/anthony-davis-ruled-jaylon-tyson-least-7-10-days"
+    },
+    {
+      "league": "NFL",
+      "headline": "Giants' Dart works on side with trainers, but return unlikely",
+      "href": "/nfl/story/_/id/50868963/giants-dart-works-side-trainers-return-unlikely"
     },
     {
       "league": "NFL",
@@ -14,13 +24,18 @@
     },
     {
       "league": "NFL",
-      "headline": "Sources: Raiders, QB Aidan O'Connell reach 3-year, $20M extension",
-      "href": "/nfl/story/_/id/50868631/sources-raiders-qb-aidan-oconnell-reach-20m-extension"
+      "headline": "Steelers sign veteran QB Rush to practice squad, place DL Benton on IR",
+      "href": "/nfl/story/_/id/50868826/steelers-sign-veteran-qb-rush-place-dl-benton-ir"
     },
     {
       "league": "MLB",
       "headline": "Manfred, in letter to Congress, says MLB has lost money for seven years",
       "href": "/mlb/story/_/id/50868180/rob-manfred-says-mlb-lost-money-7-straight-seasons"
+    },
+    {
+      "league": "NFL",
+      "headline": "Sources: Raiders, QB Aidan O'Connell reach 3-year, $20M extension",
+      "href": "/nfl/story/_/id/50868631/sources-raiders-qb-aidan-oconnell-reach-20m-extension"
     },
     {
       "league": "NFL",
@@ -56,16 +71,6 @@
       "league": "NHL",
       "headline": "Tye Kartye, among Rangers' leading scorers, agrees to 4-year extension",
       "href": "/nhl/story/_/id/50858473/rangers-forward-tye-kartye-agrees-4-year-extension"
-    },
-    {
-      "league": "NBA",
-      "headline": "76ers, already without Joel Embiid, rule LeBron James out Wednesday vs. Rockets",
-      "href": "/nba/story/_/id/50862122/76ers-already-embiid-rule-lebron-vs-rockets"
-    },
-    {
-      "league": "NHL",
-      "headline": "Oilers defenseman Evan Bouchard rounds out game to Norris Trophy-caliber level",
-      "href": "/nhl/story/_/id/50859260/oilers-evan-bouchard-rounds-game-norris-trophy-caliber"
     }
   ]
 }
