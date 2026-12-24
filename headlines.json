@@ -1,21 +1,26 @@
 {
   "source": "ESPN league news feeds",
-  "refreshedAt": "2026-12-24T15:38:32Z",
+  "refreshedAt": "2026-12-24T20:51:37Z",
   "items": [
     {
       "league": "NBA",
-      "headline": "Lawsuit asks judge to rule Charter has 'no obligation or liability' under Lakers' TV deal",
-      "href": "/nba/story/_/id/50871492/lakers-sued-charter-spectrum-sportsnet-2-others-tv-rights"
-    },
-    {
-      "league": "NBA",
-      "headline": "Kevin Durant says his 'heart is with Nike at all times,' days after it terminated his deal",
-      "href": "/nba/story/_/id/50871145/kevin-durant-says-heart-nike-all-s-days-terminated-deal"
+      "headline": "Timberwolves' Anthony Edwards starts on-court workouts, targeting January return",
+      "href": "/nba/story/_/id/50874652/timberwolves-anthony-edwards-knee-targeting-january-return"
     },
     {
       "league": "NBA",
       "headline": "Sources: Timberwolves' Donte DiVincenzo to return on Christmas from torn Achilles",
       "href": "/nba/story/_/id/50872471/wolves-divincenzo-make-season-debut-christmas"
+    },
+    {
+      "league": "NBA",
+      "headline": "Sources: 76ers' Jaylen Brown partners with ANTA to power 741",
+      "href": "/nba/story/_/id/50874352/sources-76ers-jaylen-brown-partners-anta-power-741"
+    },
+    {
+      "league": "NBA",
+      "headline": "Lawsuit asks judge to rule Charter has 'no obligation or liability' under Lakers' TV deal",
+      "href": "/nba/story/_/id/50871492/lakers-sued-charter-spectrum-sportsnet-2-others-tv-rights"
     },
     {
       "league": "NBA",
@@ -31,16 +36,6 @@
       "league": "NBA",
       "headline": "Heat say dancer awake and alert after medical emergency during halftime performance",
       "href": "/nba/story/_/id/50871216/heat-dancer-taken-stretcher-suffering-medical-emergency"
-    },
-    {
-      "league": "NFL",
-      "headline": "Shane Day says Chargers 'need to fix' turnover issue",
-      "href": "/nfl/story/_/id/50870457/oc-shane-day-says-chargers-need-fix-turnover-issue"
-    },
-    {
-      "league": "NFL",
-      "headline": "Rams rule star WR Davante Adams out for Christmas showdown vs. Seahawks",
-      "href": "/nfl/story/_/id/50869338/rams-rule-davante-adams-game-vs-seahawks"
     },
     {
       "league": "MLB",
