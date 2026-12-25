@@ -1,7 +1,22 @@
 {
   "source": "ESPN league news feeds",
-  "refreshedAt": "2026-12-25T00:56:40Z",
+  "refreshedAt": "2026-12-25T07:28:42Z",
   "items": [
+    {
+      "league": "NBA",
+      "headline": "Lakers' Luka Doncic out with quad injury for Christmas Day clash with Sixers",
+      "href": "/nba/story/_/id/50876022/lakers-luka-doncic-miss-christmas-day-clash-sixers"
+    },
+    {
+      "league": "NFL",
+      "headline": "Texans score late to beat Eagles in sloppy Christmas Eve game",
+      "href": "/nfl/story/_/id/50874851/2026-nfl-philadelphia-eagles-houston-texans-christmas-eve"
+    },
+    {
+      "league": "NFL",
+      "headline": "Eagles LB Jeremiah Trotter Jr. carted off with knee injury, ruled out vs. Texans",
+      "href": "/nfl/story/_/id/50876393/eagles-lb-jeremiah-trotter-carted-knee-injury-vs-texans"
+    },
     {
       "league": "NBA",
       "headline": "Sources: DeMar DeRozan, Nuggets exploring split amid frustration over his role",
@@ -34,11 +49,6 @@
     },
     {
       "league": "NBA",
-      "headline": "Lawsuit asks judge to rule Charter has 'no obligation or liability' under Lakers' TV deal",
-      "href": "/nba/story/_/id/50871492/lakers-sued-charter-spectrum-sportsnet-2-others-tv-rights"
-    },
-    {
-      "league": "NBA",
       "headline": "Timberwolves' Anthony Edwards starts on-court workouts, targeting January return",
       "href": "/nba/story/_/id/50874652/timberwolves-anthony-edwards-knee-targeting-january-return"
     },
@@ -46,16 +56,6 @@
       "league": "NBA",
       "headline": "Sources: Timberwolves' Donte DiVincenzo to return on Christmas from torn Achilles",
       "href": "/nba/story/_/id/50872471/wolves-divincenzo-make-season-debut-christmas"
-    },
-    {
-      "league": "NBA",
-      "headline": "Sources: 76ers' Jaylen Brown partners with ANTA to power 741",
-      "href": "/nba/story/_/id/50874352/sources-76ers-jaylen-brown-partners-anta-power-741"
-    },
-    {
-      "league": "NBA",
-      "headline": "Tyrese Maxey puzzled as 76ers blown out again by Rockets",
-      "href": "/nba/story/_/id/50871531/tyrese-maxey-puzzled-76ers-blown-again-rockets"
     },
     {
       "league": "MLB",
