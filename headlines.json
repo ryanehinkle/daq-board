@@ -1,7 +1,42 @@
 {
   "source": "ESPN league news feeds",
-  "refreshedAt": "2026-12-24T20:51:37Z",
+  "refreshedAt": "2026-12-25T00:56:40Z",
   "items": [
+    {
+      "league": "NBA",
+      "headline": "Sources: DeMar DeRozan, Nuggets exploring split amid frustration over his role",
+      "href": "/nba/story/_/id/50875643/demar-derozan-nuggets-exploring-split-amid-reduced-role"
+    },
+    {
+      "league": "NBA",
+      "headline": "Knicks lock up Karl-Anthony Towns with four-year, $220 million extension",
+      "href": "/nba/story/_/id/50875713/knicks-lock-karl-anthony-towns-220-million-extension"
+    },
+    {
+      "league": "NFL",
+      "headline": "Cardinals' Jeremiyah Love activated from IR, might return Sunday vs. Saints",
+      "href": "/nfl/story/_/id/50875333/cardinals-jeremiyah-love-activated-ir-return-vs-saints"
+    },
+    {
+      "league": "NFL",
+      "headline": "Bears TE Colston Loveland set to return Christmas Day against Packers",
+      "href": "/nfl/story/_/id/50875118/bears-colston-loveland-set-return-christmas-day-vs-packers"
+    },
+    {
+      "league": "NFL",
+      "headline": "Charbonnet out for Seahawks vs. Rams; Wilson set to lead backfield",
+      "href": "/nfl/story/_/id/50875170/seahawks-rule-charbonnet-jobe-christmas-game-rams"
+    },
+    {
+      "league": "NFL",
+      "headline": "Sources: Broncos' Alex Singleton has ankle procedure, targets playoff return",
+      "href": "/nfl/story/_/id/50874973/sources-broncos-alex-singleton-ankle-playoffs"
+    },
+    {
+      "league": "NBA",
+      "headline": "Lawsuit asks judge to rule Charter has 'no obligation or liability' under Lakers' TV deal",
+      "href": "/nba/story/_/id/50871492/lakers-sued-charter-spectrum-sportsnet-2-others-tv-rights"
+    },
     {
       "league": "NBA",
       "headline": "Timberwolves' Anthony Edwards starts on-court workouts, targeting January return",
@@ -19,23 +54,8 @@
     },
     {
       "league": "NBA",
-      "headline": "Lawsuit asks judge to rule Charter has 'no obligation or liability' under Lakers' TV deal",
-      "href": "/nba/story/_/id/50871492/lakers-sued-charter-spectrum-sportsnet-2-others-tv-rights"
-    },
-    {
-      "league": "NBA",
       "headline": "Tyrese Maxey puzzled as 76ers blown out again by Rockets",
       "href": "/nba/story/_/id/50871531/tyrese-maxey-puzzled-76ers-blown-again-rockets"
-    },
-    {
-      "league": "NBA",
-      "headline": "Stephen Curry plays through elbow injury as Warriors lose to Clippers",
-      "href": "/nba/story/_/id/50872572/stephen-curry-plays-elbow-injury-warriors-lose"
-    },
-    {
-      "league": "NBA",
-      "headline": "Heat say dancer awake and alert after medical emergency during halftime performance",
-      "href": "/nba/story/_/id/50871216/heat-dancer-taken-stretcher-suffering-medical-emergency"
     },
     {
       "league": "MLB",
@@ -51,11 +71,6 @@
       "league": "NHL",
       "headline": "Tye Kartye, among Rangers' leading scorers, agrees to 4-year extension",
       "href": "/nhl/story/_/id/50858473/rangers-forward-tye-kartye-agrees-4-year-extension"
-    },
-    {
-      "league": "NHL",
-      "headline": "Oilers defenseman Evan Bouchard rounds out game to Norris Trophy-caliber level",
-      "href": "/nhl/story/_/id/50859260/oilers-evan-bouchard-rounds-game-norris-trophy-caliber"
     }
   ]
 }
