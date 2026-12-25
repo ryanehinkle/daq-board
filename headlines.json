@@ -1,7 +1,12 @@
 {
   "source": "ESPN league news feeds",
-  "refreshedAt": "2026-12-25T07:28:42Z",
+  "refreshedAt": "2026-12-25T15:03:54Z",
   "items": [
+    {
+      "league": "NBA",
+      "headline": "Knicks lock up Karl-Anthony Towns with four-year, $220 million extension",
+      "href": "/nba/story/_/id/50875713/knicks-lock-karl-anthony-towns-220-million-extension"
+    },
     {
       "league": "NBA",
       "headline": "Lakers' Luka Doncic out with quad injury for Christmas Day clash with Sixers",
@@ -24,31 +29,6 @@
     },
     {
       "league": "NBA",
-      "headline": "Knicks lock up Karl-Anthony Towns with four-year, $220 million extension",
-      "href": "/nba/story/_/id/50875713/knicks-lock-karl-anthony-towns-220-million-extension"
-    },
-    {
-      "league": "NFL",
-      "headline": "Cardinals' Jeremiyah Love activated from IR, might return Sunday vs. Saints",
-      "href": "/nfl/story/_/id/50875333/cardinals-jeremiyah-love-activated-ir-return-vs-saints"
-    },
-    {
-      "league": "NFL",
-      "headline": "Bears TE Colston Loveland set to return Christmas Day against Packers",
-      "href": "/nfl/story/_/id/50875118/bears-colston-loveland-set-return-christmas-day-vs-packers"
-    },
-    {
-      "league": "NFL",
-      "headline": "Charbonnet out for Seahawks vs. Rams; Wilson set to lead backfield",
-      "href": "/nfl/story/_/id/50875170/seahawks-rule-charbonnet-jobe-christmas-game-rams"
-    },
-    {
-      "league": "NFL",
-      "headline": "Sources: Broncos' Alex Singleton has ankle procedure, targets playoff return",
-      "href": "/nfl/story/_/id/50874973/sources-broncos-alex-singleton-ankle-playoffs"
-    },
-    {
-      "league": "NBA",
       "headline": "Timberwolves' Anthony Edwards starts on-court workouts, targeting January return",
       "href": "/nba/story/_/id/50874652/timberwolves-anthony-edwards-knee-targeting-january-return"
     },
@@ -58,19 +38,19 @@
       "href": "/nba/story/_/id/50872471/wolves-divincenzo-make-season-debut-christmas"
     },
     {
+      "league": "NBA",
+      "headline": "Sources: 76ers' Jaylen Brown partners with ANTA to power 741",
+      "href": "/nba/story/_/id/50874352/sources-76ers-jaylen-brown-partners-anta-power-741"
+    },
+    {
+      "league": "NBA",
+      "headline": "Stephen Curry plays through elbow injury as Warriors lose to Clippers",
+      "href": "/nba/story/_/id/50872572/stephen-curry-plays-elbow-injury-warriors-lose"
+    },
+    {
       "league": "MLB",
       "headline": "Manfred, in letter to Congress, says MLB has lost money for seven years",
       "href": "/mlb/story/_/id/50868180/rob-manfred-says-mlb-lost-money-7-straight-seasons"
-    },
-    {
-      "league": "NHL",
-      "headline": "Stars forward Jason Robertson exits win in first period with lower-body injury",
-      "href": "/nhl/story/_/id/50863951/stars-forward-robertson-exits-first-period-injury"
-    },
-    {
-      "league": "NHL",
-      "headline": "Tye Kartye, among Rangers' leading scorers, agrees to 4-year extension",
-      "href": "/nhl/story/_/id/50858473/rangers-forward-tye-kartye-agrees-4-year-extension"
     }
   ]
 }
