@@ -1,6 +1,6 @@
 {
   "source": "ESPN league news feeds",
-  "refreshedAt": "2026-12-25T15:03:54Z",
+  "refreshedAt": "2026-12-25T20:30:07Z",
   "items": [
     {
       "league": "NBA",
@@ -18,11 +18,6 @@
       "href": "/nfl/story/_/id/50874851/2026-nfl-philadelphia-eagles-houston-texans-christmas-eve"
     },
     {
-      "league": "NFL",
-      "headline": "Eagles LB Jeremiah Trotter Jr. carted off with knee injury, ruled out vs. Texans",
-      "href": "/nfl/story/_/id/50876393/eagles-lb-jeremiah-trotter-carted-knee-injury-vs-texans"
-    },
-    {
       "league": "NBA",
       "headline": "Sources: DeMar DeRozan, Nuggets exploring split amid frustration over his role",
       "href": "/nba/story/_/id/50875643/demar-derozan-nuggets-exploring-split-amid-reduced-role"
@@ -34,18 +29,8 @@
     },
     {
       "league": "NBA",
-      "headline": "Sources: Timberwolves' Donte DiVincenzo to return on Christmas from torn Achilles",
-      "href": "/nba/story/_/id/50872471/wolves-divincenzo-make-season-debut-christmas"
-    },
-    {
-      "league": "NBA",
       "headline": "Sources: 76ers' Jaylen Brown partners with ANTA to power 741",
       "href": "/nba/story/_/id/50874352/sources-76ers-jaylen-brown-partners-anta-power-741"
-    },
-    {
-      "league": "NBA",
-      "headline": "Stephen Curry plays through elbow injury as Warriors lose to Clippers",
-      "href": "/nba/story/_/id/50872572/stephen-curry-plays-elbow-injury-warriors-lose"
     },
     {
       "league": "MLB",
