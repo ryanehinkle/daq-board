@@ -1,26 +1,16 @@
 {
   "source": "ESPN league news feeds",
-  "refreshedAt": "2026-12-26T13:38:53Z",
+  "refreshedAt": "2026-12-26T18:23:51Z",
   "items": [
     {
       "league": "NFL",
-      "headline": "Receivers Evans, Samuel among four 49ers ruled out Sunday",
-      "href": "/nfl/story/_/id/50879937/receivers-evans-samuel-four-49ers-ruled-sunday"
+      "headline": "Steelers rule out TE Pat Freiermuth (knee, hamstring)",
+      "href": "/nfl/story/_/id/50885262/steelers-rule-te-pat-freiermuth-knee-hamstring"
     },
     {
       "league": "NFL",
       "headline": "Seahawks gift coal to Rams, troll rivals multiple times after Christmas win",
       "href": "/nfl/story/_/id/50882069/seahawks-troll-rams-christmas"
-    },
-    {
-      "league": "NFL",
-      "headline": "Bills' DJ Moore returns from injury scare to catch game-winning TD",
-      "href": "/nfl/story/_/id/50881668/bills-wr-dj-moore-returns-injury-scare-catch-key-td"
-    },
-    {
-      "league": "NFL",
-      "headline": "Bills clear path to No. 1 seed with thrilling win over Broncos",
-      "href": "/nfl/story/_/id/50880329/broncos-bills-christmas-day-afc-top-seed"
     },
     {
       "league": "NBA",
