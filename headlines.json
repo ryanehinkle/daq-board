@@ -1,36 +1,51 @@
 {
   "source": "ESPN league news feeds",
-  "refreshedAt": "2026-12-25T20:30:07Z",
+  "refreshedAt": "2026-12-26T00:29:22Z",
   "items": [
     {
       "league": "NBA",
-      "headline": "Knicks lock up Karl-Anthony Towns with four-year, $220 million extension",
-      "href": "/nba/story/_/id/50875713/knicks-lock-karl-anthony-towns-220-million-extension"
+      "headline": "Wembanyama battles through physical Knicks defense for clutch win at MSG",
+      "href": "/nba/story/_/id/50880361/wemby-battles-physical-knicks-defense-clutch-win"
     },
     {
       "league": "NBA",
-      "headline": "Lakers' Luka Doncic out with quad injury for Christmas Day clash with Sixers",
-      "href": "/nba/story/_/id/50876022/lakers-luka-doncic-miss-christmas-day-clash-sixers"
+      "headline": "Celtics run win streak to 11 with blowout victory over Heat",
+      "href": "/nba/story/_/id/50880221/celtics-run-win-streak-11-blowout-win-heat"
+    },
+    {
+      "league": "NBA",
+      "headline": "Sources: Trent to sign with Blazers after release from Bucks",
+      "href": "/nba/story/_/id/50879867/sources-trent-sign-blazers-release-bucks"
     },
     {
       "league": "NFL",
-      "headline": "Texans score late to beat Eagles in sloppy Christmas Eve game",
-      "href": "/nfl/story/_/id/50874851/2026-nfl-philadelphia-eagles-houston-texans-christmas-eve"
+      "headline": "Bears clinch playoff berth with wild win over Packers",
+      "href": "/nfl/story/_/id/50878714/bears-caleb-williams-packers-jordan-love"
     },
     {
       "league": "NBA",
-      "headline": "Sources: DeMar DeRozan, Nuggets exploring split amid frustration over his role",
-      "href": "/nba/story/_/id/50875643/demar-derozan-nuggets-exploring-split-amid-reduced-role"
+      "headline": "Luka Claus returns as Doncic surprises Lakers' arena staff with Christmas gift",
+      "href": "/nba/story/_/id/50879890/luka-doncic-lakers-staff-christmas-gift"
     },
     {
-      "league": "NBA",
-      "headline": "Timberwolves' Anthony Edwards starts on-court workouts, targeting January return",
-      "href": "/nba/story/_/id/50874652/timberwolves-anthony-edwards-knee-targeting-january-return"
+      "league": "NFL",
+      "headline": "Receivers Evans, Samuel among four 49ers ruled out Sunday",
+      "href": "/nfl/story/_/id/50879937/receivers-evans-samuel-four-49ers-ruled-sunday"
     },
     {
-      "league": "NBA",
-      "headline": "Sources: 76ers' Jaylen Brown partners with ANTA to power 741",
-      "href": "/nba/story/_/id/50874352/sources-76ers-jaylen-brown-partners-anta-power-741"
+      "league": "NFL",
+      "headline": "Browns RB Judkins to return from 2-game absence vs. Ravens",
+      "href": "/nfl/story/_/id/50879760/browns-rb-judkins-return-2-game-absence-vs-ravens"
+    },
+    {
+      "league": "NFL",
+      "headline": "Ravens sack leader Green ruled out vs. Browns with foot injury",
+      "href": "/nfl/story/_/id/50879594/ravens-sack-leader-green-ruled-vs-browns-foot-injury"
+    },
+    {
+      "league": "NFL",
+      "headline": "Titans rookie WR Carnell Tate ruled out vs. Raiders with ankle injury",
+      "href": "/nfl/story/_/id/50879568/titans-rookie-wr-carnell-tate-ruled-ankle-injury"
     },
     {
       "league": "MLB",
