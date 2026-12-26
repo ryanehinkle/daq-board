@@ -1,6 +1,6 @@
 {
   "source": "ESPN league news feeds",
-  "refreshedAt": "2026-12-26T06:31:59Z",
+  "refreshedAt": "2026-12-26T13:38:53Z",
   "items": [
     {
       "league": "NFL",
@@ -38,24 +38,9 @@
       "href": "/nba/story/_/id/50879867/sources-trent-sign-blazers-release-bucks"
     },
     {
-      "league": "NFL",
-      "headline": "Bears clinch playoff berth with wild win over Packers",
-      "href": "/nfl/story/_/id/50878714/bears-caleb-williams-packers-jordan-love"
-    },
-    {
       "league": "NBA",
       "headline": "Luka Claus returns as Doncic surprises Lakers' arena staff with Christmas gift",
       "href": "/nba/story/_/id/50879890/luka-doncic-lakers-staff-christmas-gift"
-    },
-    {
-      "league": "NFL",
-      "headline": "Browns RB Judkins to return from 2-game absence vs. Ravens",
-      "href": "/nfl/story/_/id/50879760/browns-rb-judkins-return-2-game-absence-vs-ravens"
-    },
-    {
-      "league": "NFL",
-      "headline": "Ravens sack leader Green ruled out vs. Browns with foot injury",
-      "href": "/nfl/story/_/id/50879594/ravens-sack-leader-green-ruled-vs-browns-foot-injury"
     },
     {
       "league": "MLB",
