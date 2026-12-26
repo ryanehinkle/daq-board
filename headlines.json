@@ -1,16 +1,36 @@
 {
   "source": "ESPN league news feeds",
-  "refreshedAt": "2026-12-26T00:29:22Z",
+  "refreshedAt": "2026-12-26T06:31:59Z",
   "items": [
     {
-      "league": "NBA",
-      "headline": "Wembanyama battles through physical Knicks defense for clutch win at MSG",
-      "href": "/nba/story/_/id/50880361/wemby-battles-physical-knicks-defense-clutch-win"
+      "league": "NFL",
+      "headline": "Receivers Evans, Samuel among four 49ers ruled out Sunday",
+      "href": "/nfl/story/_/id/50879937/receivers-evans-samuel-four-49ers-ruled-sunday"
+    },
+    {
+      "league": "NFL",
+      "headline": "Seahawks gift coal to Rams, troll rivals multiple times after Christmas win",
+      "href": "/nfl/story/_/id/50882069/seahawks-troll-rams-christmas"
+    },
+    {
+      "league": "NFL",
+      "headline": "Bills' DJ Moore returns from injury scare to catch game-winning TD",
+      "href": "/nfl/story/_/id/50881668/bills-wr-dj-moore-returns-injury-scare-catch-key-td"
+    },
+    {
+      "league": "NFL",
+      "headline": "Bills clear path to No. 1 seed with thrilling win over Broncos",
+      "href": "/nfl/story/_/id/50880329/broncos-bills-christmas-day-afc-top-seed"
     },
     {
       "league": "NBA",
       "headline": "Celtics run win streak to 11 with blowout victory over Heat",
       "href": "/nba/story/_/id/50880221/celtics-run-win-streak-11-blowout-win-heat"
+    },
+    {
+      "league": "NBA",
+      "headline": "Wembanyama battles through physical Knicks defense for clutch win at MSG",
+      "href": "/nba/story/_/id/50880361/wemby-battles-physical-knicks-defense-clutch-win"
     },
     {
       "league": "NBA",
@@ -29,11 +49,6 @@
     },
     {
       "league": "NFL",
-      "headline": "Receivers Evans, Samuel among four 49ers ruled out Sunday",
-      "href": "/nfl/story/_/id/50879937/receivers-evans-samuel-four-49ers-ruled-sunday"
-    },
-    {
-      "league": "NFL",
       "headline": "Browns RB Judkins to return from 2-game absence vs. Ravens",
       "href": "/nfl/story/_/id/50879760/browns-rb-judkins-return-2-game-absence-vs-ravens"
     },
@@ -41,11 +56,6 @@
       "league": "NFL",
       "headline": "Ravens sack leader Green ruled out vs. Browns with foot injury",
       "href": "/nfl/story/_/id/50879594/ravens-sack-leader-green-ruled-vs-browns-foot-injury"
-    },
-    {
-      "league": "NFL",
-      "headline": "Titans rookie WR Carnell Tate ruled out vs. Raiders with ankle injury",
-      "href": "/nfl/story/_/id/50879568/titans-rookie-wr-carnell-tate-ruled-ankle-injury"
     },
     {
       "league": "MLB",
