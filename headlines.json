@@ -1,7 +1,12 @@
 {
   "source": "ESPN league news feeds",
-  "refreshedAt": "2026-12-26T18:23:51Z",
+  "refreshedAt": "2026-12-26T22:13:37Z",
   "items": [
+    {
+      "league": "NFL",
+      "headline": "Bengals' Chase Brown out vs. Colts; Samaje Perine to be RB1",
+      "href": "/nfl/story/_/id/50886237/bengals-chase-brown-vs-colts-samaje-perine-rb1"
+    },
     {
       "league": "NFL",
       "headline": "Steelers rule out TE Pat Freiermuth (knee, hamstring)",
@@ -31,11 +36,6 @@
       "league": "NBA",
       "headline": "Luka Claus returns as Doncic surprises Lakers' arena staff with Christmas gift",
       "href": "/nba/story/_/id/50879890/luka-doncic-lakers-staff-christmas-gift"
-    },
-    {
-      "league": "MLB",
-      "headline": "Manfred, in letter to Congress, says MLB has lost money for seven years",
-      "href": "/mlb/story/_/id/50868180/rob-manfred-says-mlb-lost-money-7-straight-seasons"
     }
   ]
 }
