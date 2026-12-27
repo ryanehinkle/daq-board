@@ -1,7 +1,27 @@
 {
   "source": "ESPN league news feeds",
-  "refreshedAt": "2026-12-27T19:14:25Z",
+  "refreshedAt": "2026-12-27T22:55:25Z",
   "items": [
+    {
+      "league": "NFL",
+      "headline": "Jets QB Geno Smith suffers knee injury on low hit by Patriots' Milton Williams",
+      "href": "/nfl/story/_/id/50893338/jets-qb-geno-smith-suffers-knee-injury-ruled-out"
+    },
+    {
+      "league": "NHL",
+      "headline": "Canadiens' Dylan Larkin, Juraj Slafkovsky out indefinitely",
+      "href": "/nhl/story/_/id/50893340/canadiens-dylan-larkin-juraj-slafkovsky-indefinite"
+    },
+    {
+      "league": "NBA",
+      "headline": "Pistons' John Collins exits with ankle injury, adding to team's injury woes",
+      "href": "/nba/story/_/id/50888189/pistons-john-collins-exits-adding-team-injury-woes"
+    },
+    {
+      "league": "NFL",
+      "headline": "Panthers lose LG Damien Lewis to knee injury vs. Steelers",
+      "href": "/nfl/story/_/id/50893247/panthers-g-damien-lewis-injures-knee-vs-steelers-ruled-out"
+    },
     {
       "league": "NBA",
       "headline": "Victor Wembanyama to sit out Hawks matchup after Christmas Day ankle sprain",
@@ -16,31 +36,6 @@
       "league": "NBA",
       "headline": "Bulls' Caleb Wilson shakes off rust, adjusts to bench role in return from injury",
       "href": "/nba/story/_/id/50889353/bulls-caleb-wilson-adjusts-bench-role-return-injury"
-    },
-    {
-      "league": "NFL",
-      "headline": "Sources: Bears' Kyle Monangai avoided major injury on Zaire Franklin leg grab",
-      "href": "/nfl/story/_/id/50891303/sources-bears-kyle-monangai-avoids-major-knee-injury"
-    },
-    {
-      "league": "NFL",
-      "headline": "Sources: Lions LT Penei Sewell needs knee surgery, wants to return this season",
-      "href": "/nfl/story/_/id/50888676/sources-lions-star-lt-penei-sewell-needs-knee-surgery"
-    },
-    {
-      "league": "NFL",
-      "headline": "Sources: Drake Maye likely to practice next week, could play for Pats in Week 18",
-      "href": "/nfl/story/_/id/50885553/sources-patriots-drake-maye-likely-practice-next-week"
-    },
-    {
-      "league": "NFL",
-      "headline": "Buccaneers RB Bucky Irving not expected to play again this season, sources say",
-      "href": "/nfl/story/_/id/50890541/sources-bucky-irving-not-expected-play-again-season"
-    },
-    {
-      "league": "NBA",
-      "headline": "Pistons' John Collins exits with ankle injury, adding to team's injury woes",
-      "href": "/nba/story/_/id/50888189/pistons-john-collins-exits-adding-team-injury-woes"
     }
   ]
 }
