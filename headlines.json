@@ -1,7 +1,27 @@
 {
   "source": "ESPN league news feeds",
-  "refreshedAt": "2026-12-27T01:35:41Z",
+  "refreshedAt": "2026-12-27T07:44:59Z",
   "items": [
+    {
+      "league": "NFL",
+      "headline": "Kirk Cousins hears boos after late INT costs Vikings shot to clinch playoff spot",
+      "href": "/nfl/story/_/id/50889752/kirk-cousins-late-int-costs-vikings-shot-clinch-playoff-berth"
+    },
+    {
+      "league": "NBA",
+      "headline": "Bulls' Caleb Wilson shakes off rust, adjusts to bench role in return from injury",
+      "href": "/nba/story/_/id/50889353/bulls-caleb-wilson-adjusts-bench-role-return-injury"
+    },
+    {
+      "league": "NBA",
+      "headline": "Pistons' John Collins exits with ankle injury, adding to team's injury woes",
+      "href": "/nba/story/_/id/50888189/pistons-john-collins-exits-adding-team-injury-woes"
+    },
+    {
+      "league": "NFL",
+      "headline": "Samaje Perine sparks Bengals' win with career performance",
+      "href": "/nfl/story/_/id/50888491/samaje-perine-sparks-bengals-win-career-performance"
+    },
     {
       "league": "NBA",
       "headline": "Pistons' Cunningham (knee) to miss at least two more weeks",
@@ -16,26 +36,6 @@
       "league": "NFL",
       "headline": "Steelers rule out TE Pat Freiermuth (knee, hamstring)",
       "href": "/nfl/story/_/id/50885262/steelers-rule-te-pat-freiermuth-knee-hamstring"
-    },
-    {
-      "league": "NBA",
-      "headline": "Celtics run win streak to 11 with blowout victory over Heat",
-      "href": "/nba/story/_/id/50880221/celtics-run-win-streak-11-blowout-win-heat"
-    },
-    {
-      "league": "NBA",
-      "headline": "Wembanyama battles through physical Knicks defense for clutch win at MSG",
-      "href": "/nba/story/_/id/50880361/wemby-battles-physical-knicks-defense-clutch-win"
-    },
-    {
-      "league": "NBA",
-      "headline": "Sources: Trent to sign with Blazers after release from Bucks",
-      "href": "/nba/story/_/id/50879867/sources-trent-sign-blazers-release-bucks"
-    },
-    {
-      "league": "NBA",
-      "headline": "Luka Claus returns as Doncic surprises Lakers' arena staff with Christmas gift",
-      "href": "/nba/story/_/id/50879890/luka-doncic-lakers-staff-christmas-gift"
     }
   ]
 }
