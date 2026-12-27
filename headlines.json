@@ -1,7 +1,12 @@
 {
   "source": "ESPN league news feeds",
-  "refreshedAt": "2026-12-26T22:13:37Z",
+  "refreshedAt": "2026-12-27T01:35:41Z",
   "items": [
+    {
+      "league": "NBA",
+      "headline": "Pistons' Cunningham (knee) to miss at least two more weeks",
+      "href": "/nba/story/_/id/50886862/pistons-star-cade-cunningham-miss-least-two-more-weeks"
+    },
     {
       "league": "NFL",
       "headline": "Bengals' Chase Brown out vs. Colts; Samaje Perine to be RB1",
@@ -11,11 +16,6 @@
       "league": "NFL",
       "headline": "Steelers rule out TE Pat Freiermuth (knee, hamstring)",
       "href": "/nfl/story/_/id/50885262/steelers-rule-te-pat-freiermuth-knee-hamstring"
-    },
-    {
-      "league": "NFL",
-      "headline": "Seahawks gift coal to Rams, troll rivals multiple times after Christmas win",
-      "href": "/nfl/story/_/id/50882069/seahawks-troll-rams-christmas"
     },
     {
       "league": "NBA",
