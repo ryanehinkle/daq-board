@@ -1,11 +1,26 @@
 {
   "source": "ESPN league news feeds",
-  "refreshedAt": "2026-12-27T07:44:59Z",
+  "refreshedAt": "2026-12-27T14:50:34Z",
   "items": [
     {
       "league": "NFL",
       "headline": "Kirk Cousins hears boos after late INT costs Vikings shot to clinch playoff spot",
       "href": "/nfl/story/_/id/50889752/kirk-cousins-late-int-costs-vikings-shot-clinch-playoff-berth"
+    },
+    {
+      "league": "NFL",
+      "headline": "Sources: Lions LT Penei Sewell needs knee surgery, wants to return this season",
+      "href": "/nfl/story/_/id/50888676/sources-lions-star-lt-penei-sewell-needs-knee-surgery"
+    },
+    {
+      "league": "NFL",
+      "headline": "Sources: Drake Maye likely to practice next week, could play for Pats in Week 18",
+      "href": "/nfl/story/_/id/50885553/sources-patriots-drake-maye-likely-practice-next-week"
+    },
+    {
+      "league": "NFL",
+      "headline": "Buccaneers RB Bucky Irving not expected to play again this season, sources say",
+      "href": "/nfl/story/_/id/50890541/sources-bucky-irving-not-expected-play-again-season"
     },
     {
       "league": "NBA",
@@ -18,24 +33,9 @@
       "href": "/nba/story/_/id/50888189/pistons-john-collins-exits-adding-team-injury-woes"
     },
     {
-      "league": "NFL",
-      "headline": "Samaje Perine sparks Bengals' win with career performance",
-      "href": "/nfl/story/_/id/50888491/samaje-perine-sparks-bengals-win-career-performance"
-    },
-    {
       "league": "NBA",
       "headline": "Pistons' Cunningham (knee) to miss at least two more weeks",
       "href": "/nba/story/_/id/50886862/pistons-star-cade-cunningham-miss-least-two-more-weeks"
-    },
-    {
-      "league": "NFL",
-      "headline": "Bengals' Chase Brown out vs. Colts; Samaje Perine to be RB1",
-      "href": "/nfl/story/_/id/50886237/bengals-chase-brown-vs-colts-samaje-perine-rb1"
-    },
-    {
-      "league": "NFL",
-      "headline": "Steelers rule out TE Pat Freiermuth (knee, hamstring)",
-      "href": "/nfl/story/_/id/50885262/steelers-rule-te-pat-freiermuth-knee-hamstring"
     }
   ]
 }
