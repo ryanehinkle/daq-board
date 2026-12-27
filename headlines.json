@@ -1,11 +1,26 @@
 {
   "source": "ESPN league news feeds",
-  "refreshedAt": "2026-12-27T14:50:34Z",
+  "refreshedAt": "2026-12-27T19:14:25Z",
   "items": [
     {
+      "league": "NBA",
+      "headline": "Victor Wembanyama to sit out Hawks matchup after Christmas Day ankle sprain",
+      "href": "/nba/story/_/id/50892707/spurs-holding-victor-wembanyama-due-sprained-ankle"
+    },
+    {
       "league": "NFL",
-      "headline": "Kirk Cousins hears boos after late INT costs Vikings shot to clinch playoff spot",
-      "href": "/nfl/story/_/id/50889752/kirk-cousins-late-int-costs-vikings-shot-clinch-playoff-berth"
+      "headline": "Source: Bengals DE Shemar Stewart week-to-week with knee injury",
+      "href": "/nfl/story/_/id/50892704/bengals-de-shemar-stewart-week-week-knee-injury"
+    },
+    {
+      "league": "NBA",
+      "headline": "Bulls' Caleb Wilson shakes off rust, adjusts to bench role in return from injury",
+      "href": "/nba/story/_/id/50889353/bulls-caleb-wilson-adjusts-bench-role-return-injury"
+    },
+    {
+      "league": "NFL",
+      "headline": "Sources: Bears' Kyle Monangai avoided major injury on Zaire Franklin leg grab",
+      "href": "/nfl/story/_/id/50891303/sources-bears-kyle-monangai-avoids-major-knee-injury"
     },
     {
       "league": "NFL",
@@ -24,18 +39,8 @@
     },
     {
       "league": "NBA",
-      "headline": "Bulls' Caleb Wilson shakes off rust, adjusts to bench role in return from injury",
-      "href": "/nba/story/_/id/50889353/bulls-caleb-wilson-adjusts-bench-role-return-injury"
-    },
-    {
-      "league": "NBA",
       "headline": "Pistons' John Collins exits with ankle injury, adding to team's injury woes",
       "href": "/nba/story/_/id/50888189/pistons-john-collins-exits-adding-team-injury-woes"
-    },
-    {
-      "league": "NBA",
-      "headline": "Pistons' Cunningham (knee) to miss at least two more weeks",
-      "href": "/nba/story/_/id/50886862/pistons-star-cade-cunningham-miss-least-two-more-weeks"
     }
   ]
 }
