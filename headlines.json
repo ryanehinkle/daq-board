@@ -1,7 +1,12 @@
 {
   "source": "ESPN league news feeds",
-  "refreshedAt": "2026-12-28T02:40:03Z",
+  "refreshedAt": "2026-12-28T10:23:36Z",
   "items": [
+    {
+      "league": "NFL",
+      "headline": "Cowboys' Jerry Jones says changes to come in 2027, but mum on names, details",
+      "href": "/nfl/story/_/id/50898509/cowboys-jerry-jones-says-changes-come-2027-mum-names-details"
+    },
     {
       "league": "NFL",
       "headline": "Cowboys' Shavon Revel Jr. (ankle) carted off, ruled out of SNF vs. Jaguars",
@@ -9,38 +14,18 @@
     },
     {
       "league": "NHL",
+      "headline": "Toronto Maple Leafs fire Jim Hiller, name Gerard Gallant interim coach",
+      "href": "/nhl/story/_/id/50898048/toronto-maple-leafs-fire-jim-hiller-40-games-coach"
+    },
+    {
+      "league": "NBA",
+      "headline": "Wolves' Jonathan Kuminga exits vs. former team with shoulder injury",
+      "href": "/nba/story/_/id/50897619/wolves-kuminga-exits-vs-former-team-shoulder-injury"
+    },
+    {
+      "league": "NHL",
       "headline": "Which NHL coaches have the most wins in history?",
       "href": "/nhl/story/_/id/48431082/which-nhl-coaches-most-wins-history"
-    },
-    {
-      "league": "NBA",
-      "headline": "Jenkins: Terminating Gary Trent Jr.'s contract was 'best decision' for Bucks",
-      "href": "/nba/story/_/id/50895377/releasing-trent-best-interests-bucks-jenkins-says"
-    },
-    {
-      "league": "NBA",
-      "headline": "Tyler Herro (back) returns to Bucks' starting lineup in loss to Magic",
-      "href": "/nba/story/_/id/50895606/tyler-herro-back-returns-bucks-starting-lineup-magic"
-    },
-    {
-      "league": "NFL",
-      "headline": "Monken defends QB Sanders, says offensive struggles are on 'all of us'",
-      "href": "/nfl/story/_/id/50896211/monken-defends-sanders-says-struggles-all-us"
-    },
-    {
-      "league": "NBA",
-      "headline": "Knicks' Josh Hart reflects on his own contract hopes after KAT extension",
-      "href": "/nba/story/_/id/50895707/knicks-josh-hart-reflects-own-contract-hopes-karl-anthony-towns-extension"
-    },
-    {
-      "league": "NBA",
-      "headline": "76ers rule out LeBron James (lower back) vs. Clippers",
-      "href": "/nba/story/_/id/50895374/76ers-rule-lebron-james-lower-back-vs-clippers"
-    },
-    {
-      "league": "NFL",
-      "headline": "Panthers troll Steelers multiple times after win to headline NFL Week 16 trolls",
-      "href": "/nfl/story/_/id/50896096/nfl-week-16-trolls"
     },
     {
       "league": "NHL",
@@ -49,13 +34,13 @@
     },
     {
       "league": "NFL",
-      "headline": "Dolphins, on cusp of clinching No. 1 pick, express urgency to win",
-      "href": "/nfl/story/_/id/50895354/dolphins-cusp-securing-no-1-pick-preach-urgency-win"
+      "headline": "Monken defends QB Sanders, says offensive struggles are on 'all of us'",
+      "href": "/nfl/story/_/id/50896211/monken-defends-sanders-says-struggles-all-us"
     },
     {
-      "league": "NBA",
-      "headline": "Victor Wembanyama to sit out Hawks matchup after Christmas Day ankle sprain",
-      "href": "/nba/story/_/id/50892707/spurs-holding-victor-wembanyama-due-sprained-ankle"
+      "league": "NFL",
+      "headline": "Panthers troll Steelers multiple times after win to headline NFL Week 16 trolls",
+      "href": "/nfl/story/_/id/50896096/nfl-week-16-trolls"
     }
   ]
 }
