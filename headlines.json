@@ -1,26 +1,56 @@
 {
   "source": "ESPN league news feeds",
-  "refreshedAt": "2026-12-28T10:23:36Z",
+  "refreshedAt": "2026-12-28T20:57:54Z",
   "items": [
     {
       "league": "NFL",
-      "headline": "Cowboys' Jerry Jones says changes to come in 2027, but mum on names, details",
-      "href": "/nfl/story/_/id/50898509/cowboys-jerry-jones-says-changes-come-2027-mum-names-details"
+      "headline": "Raiders starting center Tyler Linderbaum needs season-ending bicep surgery",
+      "href": "/nfl/story/_/id/50903148/raiders-tyler-linderbaum-needs-season-ending-bicep-surgery"
     },
     {
       "league": "NFL",
-      "headline": "Cowboys' Shavon Revel Jr. (ankle) carted off, ruled out of SNF vs. Jaguars",
-      "href": "/nfl/story/_/id/50897235/cowboys-shavon-revel-jr-injures-ankle-ruled-vs-jaguars"
+      "headline": "Colts' Charvarius Ward plans to play in '27 a year after considering retirement",
+      "href": "/nfl/story/_/id/50903120/colts-charvarius-ward-sure-plans-play-2027"
+    },
+    {
+      "league": "NFL",
+      "headline": "Commanders turn to another ex-49er to aid hurting WR corps, sign Jauan Jennings",
+      "href": "/nfl/story/_/id/50902991/commanders-sign-wr-jauan-jennings-practice-squad"
+    },
+    {
+      "league": "NBA",
+      "headline": "Sources: Nuggets granting veteran DeMar DeRozan his release",
+      "href": "/nba/story/_/id/50902680/sources-nuggets-granting-veteran-demar-derozan-release"
+    },
+    {
+      "league": "NFL",
+      "headline": "Panthers get 'great news' on OL Damien Lewis' knee injury, says Dave Canales",
+      "href": "/nfl/story/_/id/50902545/panthers-get-great-news-ol-damien-lewis-knee-injury"
+    },
+    {
+      "league": "NFL",
+      "headline": "Sources: Eagles LB Jeremiah Trotter Jr. has torn ACL",
+      "href": "/nfl/story/_/id/50901583/eagles-lb-jeremiah-trotter-jr-torn-acl-sources-say"
+    },
+    {
+      "league": "NFL",
+      "headline": "Patriots' Drake Maye to remain out vs. Broncos but could return for season finale",
+      "href": "/nfl/story/_/id/50902045/patriots-qb-drake-maye-not-practicing-likely-vs-broncos"
+    },
+    {
+      "league": "NFL",
+      "headline": "Rams WR Davante Adams not expected to play Sunday vs. Bucs, Sean McVay says",
+      "href": "/nfl/story/_/id/50902206/rams-davante-adams-not-expected-play-sunday-sean-mcvay"
+    },
+    {
+      "league": "NFL",
+      "headline": "Glenn says Smith is Jets' QB1 if healthy despite Klubnik's strong showing",
+      "href": "/nfl/story/_/id/50901961/geno-smith-jets-clear-cut-qb1-healthy-aaron-glen-says"
     },
     {
       "league": "NHL",
       "headline": "Toronto Maple Leafs fire Jim Hiller, name Gerard Gallant interim coach",
       "href": "/nhl/story/_/id/50898048/toronto-maple-leafs-fire-jim-hiller-40-games-coach"
-    },
-    {
-      "league": "NBA",
-      "headline": "Wolves' Jonathan Kuminga exits vs. former team with shoulder injury",
-      "href": "/nba/story/_/id/50897619/wolves-kuminga-exits-vs-former-team-shoulder-injury"
     },
     {
       "league": "NHL",
@@ -31,16 +61,6 @@
       "league": "NHL",
       "headline": "Canadiens' Dylan Larkin, Juraj Slafkovsky out 4-6 weeks with lower-body injuries",
       "href": "/nhl/story/_/id/50893340/canadiens-dylan-larkin-juraj-slafkovsky-indefinite"
-    },
-    {
-      "league": "NFL",
-      "headline": "Monken defends QB Sanders, says offensive struggles are on 'all of us'",
-      "href": "/nfl/story/_/id/50896211/monken-defends-sanders-says-struggles-all-us"
-    },
-    {
-      "league": "NFL",
-      "headline": "Panthers troll Steelers multiple times after win to headline NFL Week 16 trolls",
-      "href": "/nfl/story/_/id/50896096/nfl-week-16-trolls"
     }
   ]
 }
