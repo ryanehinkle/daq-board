@@ -1,21 +1,46 @@
 {
   "source": "ESPN league news feeds",
-  "refreshedAt": "2026-12-29T11:33:11Z",
+  "refreshedAt": "2026-12-29T19:03:04Z",
   "items": [
     {
-      "league": "NFL",
-      "headline": "Saints contract incentives: Who could cash in, who could miss out?",
-      "href": "/nfl/story/_/id/50906168/new-orleans-saints-contract-incentives-cash-miss-out"
+      "league": "NBA",
+      "headline": "Sources: Warriors land Anthony Davis, ship Draymond Green to Wizards",
+      "href": "/nba/story/_/id/50911368/sources-anthony-davis-warriors-wiz-get-draymond-green"
     },
     {
       "league": "NFL",
-      "headline": "Lions safety Brian Branch exits with concussion, back injury",
-      "href": "/nfl/story/_/id/50906457/lions-safety-brian-branch-exits-concussion-back-injury"
+      "headline": "Cardinals fire GM Monti Ossenfort after going 19-47 in his four seasons",
+      "href": "/nfl/story/_/id/50911343/cardinals-fire-gm-monti-ossenfort-four-seasons"
+    },
+    {
+      "league": "NBA",
+      "headline": "NBA trade tracker: Every deal of the 2026-27 season",
+      "href": "/nba/story/_/id/50433531/nba-trade-tracker-deal-details-2026-27-season"
+    },
+    {
+      "league": "NBA",
+      "headline": "Blazers' Damian Lillard to return after missing time due to blood clot concern",
+      "href": "/nba/story/_/id/50911182/blazers-damian-lillard-blood-clot-concern-cleared-play"
     },
     {
       "league": "NFL",
-      "headline": "Lions hold off Giants as defense fuels fourth straight win",
-      "href": "/nfl/story/_/id/50905519/2026-nfl-week-16-detroit-lions-new-york-giants"
+      "headline": "Sources: Giants QB J.J. McCarthy has fractured thumb, could require surgery",
+      "href": "/nfl/story/_/id/50910489/sources-giants-qb-jj-mccarthy-fractured-thumb"
+    },
+    {
+      "league": "NBA",
+      "headline": "Timberwolves' Rudy Gobert has 1st NBA 3-pointer wiped out by sneaker on the line",
+      "href": "/nba/story/_/id/50909063/wolves-gobert-1st-nba-3-pointer-wiped-toe-line"
+    },
+    {
+      "league": "NFL",
+      "headline": "Lions' Jahmyr Gibbs suffers hip contusion late in MNF win",
+      "href": "/nfl/story/_/id/50909618/lions-jahmyr-gibbs-suffer-hip-contusion-late-mnf-win"
+    },
+    {
+      "league": "NBA",
+      "headline": "NBA MVP tiers: What coaches, execs say about eight players leading the race",
+      "href": "/nba/story/_/id/50900926/nba-mvp-race-tiers-luka-wemby-giannis"
     },
     {
       "league": "NHL",
@@ -33,44 +58,9 @@
       "href": "/nhl/story/_/id/50905830/tampa-bay-lightning-forward-jake-guentzel-exits-injury"
     },
     {
-      "league": "NFL",
-      "headline": "Sources: Trotter bros -- Bucs' Josiah, Eagles' Jeremiah -- both have torn ACLs",
-      "href": "/nfl/story/_/id/50905521/trotter-brothers-suffer-torn-acls"
-    },
-    {
       "league": "NBA",
       "headline": "Nuggets grant veteran DeMar DeRozan his release",
       "href": "/nba/story/_/id/50902680/sources-nuggets-granting-veteran-demar-derozan-release"
-    },
-    {
-      "league": "NFL",
-      "headline": "Sources: Packers LB Franklin expected to be fined, not suspended for Monangai play",
-      "href": "/nfl/story/_/id/50904019/packers-not-expecting-franklin-suspension-monangai-injury"
-    },
-    {
-      "league": "NFL",
-      "headline": "Sources: Dolphins QB Malik Willis to have season-ending core muscle surgery",
-      "href": "/nfl/story/_/id/50902371/dolphins-shut-qb-malik-willis"
-    },
-    {
-      "league": "NFL",
-      "headline": "Raiders starting center Tyler Linderbaum needs season-ending bicep surgery",
-      "href": "/nfl/story/_/id/50903148/raiders-tyler-linderbaum-needs-season-ending-bicep-surgery"
-    },
-    {
-      "league": "NFL",
-      "headline": "Colts' Charvarius Ward plans to play in '27 a year after considering retirement",
-      "href": "/nfl/story/_/id/50903120/colts-charvarius-ward-sure-plans-play-2027"
-    },
-    {
-      "league": "NFL",
-      "headline": "Commanders turn to another ex-49er to aid hurting WR corps, sign Jauan Jennings",
-      "href": "/nfl/story/_/id/50902991/commanders-sign-wr-jauan-jennings-practice-squad"
-    },
-    {
-      "league": "NFL",
-      "headline": "Panthers get 'great news' on OL Damien Lewis' knee injury, says Dave Canales",
-      "href": "/nfl/story/_/id/50902545/panthers-get-great-news-ol-damien-lewis-knee-injury"
     }
   ]
 }
