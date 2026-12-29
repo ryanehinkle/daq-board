@@ -1,16 +1,36 @@
 {
   "source": "ESPN league news feeds",
-  "refreshedAt": "2026-12-29T03:32:16Z",
+  "refreshedAt": "2026-12-29T11:33:11Z",
   "items": [
+    {
+      "league": "NFL",
+      "headline": "Saints contract incentives: Who could cash in, who could miss out?",
+      "href": "/nfl/story/_/id/50906168/new-orleans-saints-contract-incentives-cash-miss-out"
+    },
+    {
+      "league": "NFL",
+      "headline": "Lions safety Brian Branch exits with concussion, back injury",
+      "href": "/nfl/story/_/id/50906457/lions-safety-brian-branch-exits-concussion-back-injury"
+    },
+    {
+      "league": "NFL",
+      "headline": "Lions hold off Giants as defense fuels fourth straight win",
+      "href": "/nfl/story/_/id/50905519/2026-nfl-week-16-detroit-lions-new-york-giants"
+    },
+    {
+      "league": "NHL",
+      "headline": "In final scheduled game vs. McDavid, Ovechkin gets 1,700th point as Capitals win",
+      "href": "/nhl/story/_/id/50906780/alex-ovechkin-reaches-1700th-points-capitals-top-oilers"
+    },
+    {
+      "league": "NHL",
+      "headline": "Sabres' Josh Norris out at least a month with lower-body injury",
+      "href": "/nhl/story/_/id/50906592/sabres-forward-josh-norris-miss-least-month-due-injury-coach-lindy-ruff-says"
+    },
     {
       "league": "NHL",
       "headline": "Forward Jake Guentzel exits Lightning's 6-2 loss to Hurricanes with injury",
       "href": "/nhl/story/_/id/50905830/tampa-bay-lightning-forward-jake-guentzel-exits-injury"
-    },
-    {
-      "league": "NBA",
-      "headline": "Nuggets grant veteran DeMar DeRozan his release",
-      "href": "/nba/story/_/id/50902680/sources-nuggets-granting-veteran-demar-derozan-release"
     },
     {
       "league": "NFL",
@@ -18,9 +38,9 @@
       "href": "/nfl/story/_/id/50905521/trotter-brothers-suffer-torn-acls"
     },
     {
-      "league": "NFL",
-      "headline": "Glenn says Smith is Jets' QB1 if healthy despite Klubnik's strong showing",
-      "href": "/nfl/story/_/id/50901961/geno-smith-jets-clear-cut-qb1-healthy-aaron-glen-says"
+      "league": "NBA",
+      "headline": "Nuggets grant veteran DeMar DeRozan his release",
+      "href": "/nba/story/_/id/50902680/sources-nuggets-granting-veteran-demar-derozan-release"
     },
     {
       "league": "NFL",
@@ -51,26 +71,6 @@
       "league": "NFL",
       "headline": "Panthers get 'great news' on OL Damien Lewis' knee injury, says Dave Canales",
       "href": "/nfl/story/_/id/50902545/panthers-get-great-news-ol-damien-lewis-knee-injury"
-    },
-    {
-      "league": "NFL",
-      "headline": "Sources: Eagles LB Jeremiah Trotter Jr. has torn ACL",
-      "href": "/nfl/story/_/id/50901583/eagles-lb-jeremiah-trotter-jr-torn-acl-sources-say"
-    },
-    {
-      "league": "NFL",
-      "headline": "Patriots' Drake Maye to remain out vs. Broncos but could return for season finale",
-      "href": "/nfl/story/_/id/50902045/patriots-qb-drake-maye-not-practicing-likely-vs-broncos"
-    },
-    {
-      "league": "NFL",
-      "headline": "Rams WR Davante Adams not expected to play Sunday vs. Bucs, Sean McVay says",
-      "href": "/nfl/story/_/id/50902206/rams-davante-adams-not-expected-play-sunday-sean-mcvay"
-    },
-    {
-      "league": "NHL",
-      "headline": "Toronto Maple Leafs fire Jim Hiller, name Gerard Gallant interim coach",
-      "href": "/nhl/story/_/id/50898048/toronto-maple-leafs-fire-jim-hiller-40-games-coach"
     }
   ]
 }
