@@ -1,7 +1,37 @@
 {
   "source": "ESPN league news feeds",
-  "refreshedAt": "2026-12-28T20:57:54Z",
+  "refreshedAt": "2026-12-29T03:32:16Z",
   "items": [
+    {
+      "league": "NHL",
+      "headline": "Forward Jake Guentzel exits Lightning's 6-2 loss to Hurricanes with injury",
+      "href": "/nhl/story/_/id/50905830/tampa-bay-lightning-forward-jake-guentzel-exits-injury"
+    },
+    {
+      "league": "NBA",
+      "headline": "Nuggets grant veteran DeMar DeRozan his release",
+      "href": "/nba/story/_/id/50902680/sources-nuggets-granting-veteran-demar-derozan-release"
+    },
+    {
+      "league": "NFL",
+      "headline": "Sources: Trotter bros -- Bucs' Josiah, Eagles' Jeremiah -- both have torn ACLs",
+      "href": "/nfl/story/_/id/50905521/trotter-brothers-suffer-torn-acls"
+    },
+    {
+      "league": "NFL",
+      "headline": "Glenn says Smith is Jets' QB1 if healthy despite Klubnik's strong showing",
+      "href": "/nfl/story/_/id/50901961/geno-smith-jets-clear-cut-qb1-healthy-aaron-glen-says"
+    },
+    {
+      "league": "NFL",
+      "headline": "Sources: Packers LB Franklin expected to be fined, not suspended for Monangai play",
+      "href": "/nfl/story/_/id/50904019/packers-not-expecting-franklin-suspension-monangai-injury"
+    },
+    {
+      "league": "NFL",
+      "headline": "Sources: Dolphins QB Malik Willis to have season-ending core muscle surgery",
+      "href": "/nfl/story/_/id/50902371/dolphins-shut-qb-malik-willis"
+    },
     {
       "league": "NFL",
       "headline": "Raiders starting center Tyler Linderbaum needs season-ending bicep surgery",
@@ -16,11 +46,6 @@
       "league": "NFL",
       "headline": "Commanders turn to another ex-49er to aid hurting WR corps, sign Jauan Jennings",
       "href": "/nfl/story/_/id/50902991/commanders-sign-wr-jauan-jennings-practice-squad"
-    },
-    {
-      "league": "NBA",
-      "headline": "Sources: Nuggets granting veteran DeMar DeRozan his release",
-      "href": "/nba/story/_/id/50902680/sources-nuggets-granting-veteran-demar-derozan-release"
     },
     {
       "league": "NFL",
@@ -43,24 +68,9 @@
       "href": "/nfl/story/_/id/50902206/rams-davante-adams-not-expected-play-sunday-sean-mcvay"
     },
     {
-      "league": "NFL",
-      "headline": "Glenn says Smith is Jets' QB1 if healthy despite Klubnik's strong showing",
-      "href": "/nfl/story/_/id/50901961/geno-smith-jets-clear-cut-qb1-healthy-aaron-glen-says"
-    },
-    {
       "league": "NHL",
       "headline": "Toronto Maple Leafs fire Jim Hiller, name Gerard Gallant interim coach",
       "href": "/nhl/story/_/id/50898048/toronto-maple-leafs-fire-jim-hiller-40-games-coach"
-    },
-    {
-      "league": "NHL",
-      "headline": "Which NHL coaches have the most wins in history?",
-      "href": "/nhl/story/_/id/48431082/which-nhl-coaches-most-wins-history"
-    },
-    {
-      "league": "NHL",
-      "headline": "Canadiens' Dylan Larkin, Juraj Slafkovsky out 4-6 weeks with lower-body injuries",
-      "href": "/nhl/story/_/id/50893340/canadiens-dylan-larkin-juraj-slafkovsky-indefinite"
     }
   ]
 }
