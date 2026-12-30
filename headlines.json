@@ -1,36 +1,51 @@
 {
   "source": "ESPN league news feeds",
-  "refreshedAt": "2026-12-30T14:58:17Z",
+  "refreshedAt": "2026-12-30T21:09:52Z",
   "items": [
     {
+      "league": "NBA",
+      "headline": "76ers rule out LeBron, Embiid vs. Suns; Brown no longer on injury report",
+      "href": "/nba/story/_/id/50922635/76ers-rule-lebron-embiid-wednesday-night-vs-suns"
+    },
+    {
       "league": "NFL",
-      "headline": "Source: Aaron Rodgers among contingency QBs considered by injury-plagued Giants",
+      "headline": "Rams' Stetson Bennett suspended by NFL for two games for PED policy violation",
+      "href": "/nfl/story/_/id/50922646/rams-qb-stetson-bennett-suspended-two-games-nfl"
+    },
+    {
+      "league": "NFL",
+      "headline": "Bengals RB Chase Brown set to return for potential AFC North clincher vs. Ravens",
+      "href": "/nfl/story/_/id/50922126/bengals-rb-chase-brown-set-return-vs-ravens"
+    },
+    {
+      "league": "NFL",
+      "headline": "Packers' Zaire Franklin fined by NFL, not suspended for Kyle Monangai leg grab",
+      "href": "/nfl/story/_/id/50922210/zaire-franklin-fined-not-suspended-kyle-monangai-grab"
+    },
+    {
+      "league": "NFL",
+      "headline": "Sirianni declines to say if he's received assurances from Eagles on job status",
+      "href": "/nfl/story/_/id/50921202/sirianni-declines-say-received-reassurances-eagles"
+    },
+    {
+      "league": "NFL",
+      "headline": "Colts LT Bernhard Raimann won't play again in 2026 due to lingering hip injury",
+      "href": "/nfl/story/_/id/50921528/colts-shut-bernhard-raimann-left-tackle-faces-hip-surgery"
+    },
+    {
+      "league": "NFL",
+      "headline": "Falcons RB Bijan Robinson says he'll return from knee injury, play in Week 17",
+      "href": "/nfl/story/_/id/50921171/falcons-bijan-robinson-says-play-week-17-vs-saints"
+    },
+    {
+      "league": "NFL",
+      "headline": "Sources: Aaron Rodgers among contingency QBs considered by injury-plagued Giants",
       "href": "/nfl/story/_/id/50919778/source-aaron-rodgers-qbs-considered-giants"
     },
     {
       "league": "NBA",
       "headline": "Luka Doncic returns to lineup in style, scores 40 as Lakers knock off Rockets",
       "href": "/nba/story/_/id/50918357/luka-doncic-returns-style-drops-40-lakers-top-rockets"
-    },
-    {
-      "league": "NBA",
-      "headline": "Cooper Flagg hurts arm, caps 39-point triple-double in Mavs' win over Heat",
-      "href": "/nba/story/_/id/50916901/cooper-flagg-hurts-arm-caps-39-point-triple-double-mavs-win"
-    },
-    {
-      "league": "NFL",
-      "headline": "Source: Former All-Pro LB Matt Milano signs with Bears on practice squad",
-      "href": "/nfl/story/_/id/50912996/source-lb-matt-milano-signs-bears-practice-squad"
-    },
-    {
-      "league": "NFL",
-      "headline": "Goodell applauds Fins, Bolts playing to win despite No. 1 pick closer with loss",
-      "href": "/nfl/story/_/id/50913905/goodell-applauds-dolphins-chargers-trying-win-game"
-    },
-    {
-      "league": "NFL",
-      "headline": "Bears' Ben Johnson calls out Franklin's actions that led to Monangai injury",
-      "href": "/nfl/story/_/id/50913686/bears-ben-johnson-addresses-zaire-franklin-post-whistle-actions-injured-kyle-monangai"
     }
   ]
 }
