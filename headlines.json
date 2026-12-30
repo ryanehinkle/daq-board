@@ -1,31 +1,26 @@
 {
   "source": "ESPN league news feeds",
-  "refreshedAt": "2026-12-30T06:59:14Z",
+  "refreshedAt": "2026-12-30T14:58:17Z",
   "items": [
     {
+      "league": "NFL",
+      "headline": "Source: Aaron Rodgers among contingency QBs considered by injury-plagued Giants",
+      "href": "/nfl/story/_/id/50919778/source-aaron-rodgers-qbs-considered-giants"
+    },
+    {
       "league": "NBA",
-      "headline": "Cooper Flagg hurts arm, then caps 39-point triple-double in Mavs' win over Heat",
+      "headline": "Luka Doncic returns to lineup in style, scores 40 as Lakers knock off Rockets",
+      "href": "/nba/story/_/id/50918357/luka-doncic-returns-style-drops-40-lakers-top-rockets"
+    },
+    {
+      "league": "NBA",
+      "headline": "Cooper Flagg hurts arm, caps 39-point triple-double in Mavs' win over Heat",
       "href": "/nba/story/_/id/50916901/cooper-flagg-hurts-arm-caps-39-point-triple-double-mavs-win"
     },
     {
       "league": "NFL",
-      "headline": "Bears' Ben Johnson calls out Franklin's actions that led to Monangai injury",
-      "href": "/nfl/story/_/id/50913686/bears-ben-johnson-addresses-zaire-franklin-post-whistle-actions-injured-kyle-monangai"
-    },
-    {
-      "league": "NBA",
-      "headline": "Sixers rule out Jaylen Brown (hamstring management) vs. Kings",
-      "href": "/nba/story/_/id/50913274/sixers-jaylen-brown-hamstring-management-vs-kings"
-    },
-    {
-      "league": "NBA",
-      "headline": "Anthony Davis traded from Wizards to Warriors: Answering the biggest questions",
-      "href": "/nba/story/_/id/50911589/warriors-wizards-trade-questions-anthony-davis-draymond"
-    },
-    {
-      "league": "NBA",
-      "headline": "Anthony Davis, Draymond Green blockbuster trade shocks the sports world",
-      "href": "/nba/story/_/id/50911857/anthony-davis-draymond-green-warriors-wizards-reaction"
+      "headline": "Source: Former All-Pro LB Matt Milano signs with Bears on practice squad",
+      "href": "/nfl/story/_/id/50912996/source-lb-matt-milano-signs-bears-practice-squad"
     },
     {
       "league": "NFL",
@@ -34,23 +29,8 @@
     },
     {
       "league": "NFL",
-      "headline": "Source: Former All-Pro LB Matt Milano signs with Bears on practice squad",
-      "href": "/nfl/story/_/id/50912996/source-lb-matt-milano-signs-bears-practice-squad"
-    },
-    {
-      "league": "NBA",
-      "headline": "Hornets PG White to miss at least 2 weeks with groin strain",
-      "href": "/nba/story/_/id/50912452/hornets-pg-white-miss-least-2-weeks-groin-strain"
-    },
-    {
-      "league": "NFL",
-      "headline": "Chiefs sign S Justin Reid to practice squad, reuniting with 2-time SB winner",
-      "href": "/nfl/story/_/id/50911893/chiefs-bring-back-s-justin-reid-add-veteran-practice-squad"
-    },
-    {
-      "league": "NFL",
-      "headline": "Eli Manning among 3 to not return to final voting round for Hall of Fame",
-      "href": "/nfl/story/_/id/50911695/eli-manning-3-not-return-hall-fame-final-vote"
+      "headline": "Bears' Ben Johnson calls out Franklin's actions that led to Monangai injury",
+      "href": "/nfl/story/_/id/50913686/bears-ben-johnson-addresses-zaire-franklin-post-whistle-actions-injured-kyle-monangai"
     }
   ]
 }
