@@ -1,46 +1,66 @@
 {
   "source": "ESPN league news feeds",
-  "refreshedAt": "2026-12-29T19:03:04Z",
+  "refreshedAt": "2026-12-30T00:26:10Z",
   "items": [
+    {
+      "league": "NBA",
+      "headline": "Anthony Davis, Draymond Green blockbuster trade shocks the sports world",
+      "href": "/nba/story/_/id/50911857/anthony-davis-draymond-green-warriors-wizards-reaction"
+    },
+    {
+      "league": "NFL",
+      "headline": "Bears' Ben Johnson calls out Franklin's actions that led to Monangai injury",
+      "href": "/nfl/story/_/id/50913686/bears-ben-johnson-addresses-zaire-franklin-post-whistle-actions-injured-kyle-monangai"
+    },
+    {
+      "league": "NFL",
+      "headline": "Goodell applauds Fins, Bolts playing to win despite No. 1 pick closer with loss",
+      "href": "/nfl/story/_/id/50913905/goodell-applauds-dolphins-chargers-trying-win-game"
+    },
+    {
+      "league": "NBA",
+      "headline": "Sixers rule out Jaylen Brown (hamstring management) vs. Kings",
+      "href": "/nba/story/_/id/50913274/sixers-jaylen-brown-hamstring-management-vs-kings"
+    },
+    {
+      "league": "NBA",
+      "headline": "Anthony Davis traded from Wizards to Warriors: Answering the biggest questions",
+      "href": "/nba/story/_/id/50911589/warriors-wizards-trade-questions-anthony-davis-draymond"
+    },
+    {
+      "league": "NFL",
+      "headline": "Source: Former All-Pro LB Matt Milano signs with Bears on practice squad",
+      "href": "/nfl/story/_/id/50912996/source-lb-matt-milano-signs-bears-practice-squad"
+    },
+    {
+      "league": "NBA",
+      "headline": "2026-27 NBA trade grades: Anthony Davis, Aaron Gordon and more",
+      "href": "/nba/story/_/id/50423627/2026-27-nba-trade-grades-contracts-new-deals-rosters-teams"
+    },
+    {
+      "league": "NBA",
+      "headline": "NBA trade grades: Davis to Warriors, Green to Wizards",
+      "href": "/nba/story/_/id/50911348/nba-trade-grades-warriors-wizards-davis-green-porzingis"
+    },
     {
       "league": "NBA",
       "headline": "Sources: Warriors land Anthony Davis, ship Draymond Green to Wizards",
       "href": "/nba/story/_/id/50911368/sources-anthony-davis-warriors-wiz-get-draymond-green"
     },
     {
-      "league": "NFL",
-      "headline": "Cardinals fire GM Monti Ossenfort after going 19-47 in his four seasons",
-      "href": "/nfl/story/_/id/50911343/cardinals-fire-gm-monti-ossenfort-four-seasons"
-    },
-    {
       "league": "NBA",
-      "headline": "NBA trade tracker: Every deal of the 2026-27 season",
-      "href": "/nba/story/_/id/50433531/nba-trade-tracker-deal-details-2026-27-season"
-    },
-    {
-      "league": "NBA",
-      "headline": "Blazers' Damian Lillard to return after missing time due to blood clot concern",
-      "href": "/nba/story/_/id/50911182/blazers-damian-lillard-blood-clot-concern-cleared-play"
+      "headline": "Hornets PG White to miss at least 2 weeks with groin strain",
+      "href": "/nba/story/_/id/50912452/hornets-pg-white-miss-least-2-weeks-groin-strain"
     },
     {
       "league": "NFL",
-      "headline": "Sources: Giants QB J.J. McCarthy has fractured thumb, could require surgery",
-      "href": "/nfl/story/_/id/50910489/sources-giants-qb-jj-mccarthy-fractured-thumb"
+      "headline": "Chiefs sign S Justin Reid to practice squad, reuniting with 2-time SB winner",
+      "href": "/nfl/story/_/id/50911893/chiefs-bring-back-s-justin-reid-add-veteran-practice-squad"
     },
     {
       "league": "NBA",
-      "headline": "Timberwolves' Rudy Gobert has 1st NBA 3-pointer wiped out by sneaker on the line",
-      "href": "/nba/story/_/id/50909063/wolves-gobert-1st-nba-3-pointer-wiped-toe-line"
-    },
-    {
-      "league": "NFL",
-      "headline": "Lions' Jahmyr Gibbs suffers hip contusion late in MNF win",
-      "href": "/nfl/story/_/id/50909618/lions-jahmyr-gibbs-suffer-hip-contusion-late-mnf-win"
-    },
-    {
-      "league": "NBA",
-      "headline": "NBA MVP tiers: What coaches, execs say about eight players leading the race",
-      "href": "/nba/story/_/id/50900926/nba-mvp-race-tiers-luka-wemby-giannis"
+      "headline": "Anthony Davis-Draymond Green trade leads list of surprising NBA deals",
+      "href": "/nba/story/_/id/43671482/most-surprising-shocking-unexpected-nba-trades-2000"
     },
     {
       "league": "NHL",
@@ -51,16 +71,6 @@
       "league": "NHL",
       "headline": "Sabres' Josh Norris out at least a month with lower-body injury",
       "href": "/nhl/story/_/id/50906592/sabres-forward-josh-norris-miss-least-month-due-injury-coach-lindy-ruff-says"
-    },
-    {
-      "league": "NHL",
-      "headline": "Forward Jake Guentzel exits Lightning's 6-2 loss to Hurricanes with injury",
-      "href": "/nhl/story/_/id/50905830/tampa-bay-lightning-forward-jake-guentzel-exits-injury"
-    },
-    {
-      "league": "NBA",
-      "headline": "Nuggets grant veteran DeMar DeRozan his release",
-      "href": "/nba/story/_/id/50902680/sources-nuggets-granting-veteran-demar-derozan-release"
     }
   ]
 }
