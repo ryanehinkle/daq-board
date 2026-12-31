@@ -1,16 +1,41 @@
 {
   "source": "ESPN league news feeds",
-  "refreshedAt": "2026-12-30T21:09:52Z",
+  "refreshedAt": "2026-12-31T01:42:11Z",
   "items": [
     {
+      "league": "NFL",
+      "headline": "Lions' Jahmyr Gibbs (hip) off injury report, on track for showdown with Bears",
+      "href": "/nfl/story/_/id/50924521/lions-jahmyr-gibbs-track-nfc-north-showdown-vs-bears"
+    },
+    {
+      "league": "NHL",
+      "headline": "Lightning suspend Kucherov until 'suitable trade' can be made",
+      "href": "/nhl/story/_/id/50922850/lightning-suspend-kucherov-suitable-trade-made"
+    },
+    {
       "league": "NBA",
-      "headline": "76ers rule out LeBron, Embiid vs. Suns; Brown no longer on injury report",
-      "href": "/nba/story/_/id/50922635/76ers-rule-lebron-embiid-wednesday-night-vs-suns"
+      "headline": "Pistons center Jalen Duren to return Wednesday vs. Pelicans",
+      "href": "/nba/story/_/id/50923822/pistons-center-jalen-duren-return-wednesday-vs-pelicans"
+    },
+    {
+      "league": "NFL",
+      "headline": "Saints QB Tyler Shough placed on IR, to remain starter in '27, says Kellen Moore",
+      "href": "/nfl/story/_/id/50923654/saints-qb-shough-placed-ir-remain-starter-2027"
+    },
+    {
+      "league": "NBA",
+      "headline": "Rockets' Kevin Durant, Fred VanVleet to sit out Wednesday against Warriors",
+      "href": "/nba/story/_/id/50923142/rockets-durant-vanvleet-sit-wednesday-vs-warriors"
     },
     {
       "league": "NFL",
       "headline": "Rams' Stetson Bennett suspended by NFL for two games for PED policy violation",
       "href": "/nfl/story/_/id/50922646/rams-qb-stetson-bennett-suspended-two-games-nfl"
+    },
+    {
+      "league": "NBA",
+      "headline": "76ers rule out LeBron, Embiid vs. Suns; Brown no longer on injury report",
+      "href": "/nba/story/_/id/50922635/76ers-rule-lebron-embiid-wednesday-night-vs-suns"
     },
     {
       "league": "NFL",
@@ -36,11 +61,6 @@
       "league": "NFL",
       "headline": "Falcons RB Bijan Robinson says he'll return from knee injury, play in Week 17",
       "href": "/nfl/story/_/id/50921171/falcons-bijan-robinson-says-play-week-17-vs-saints"
-    },
-    {
-      "league": "NFL",
-      "headline": "Sources: Aaron Rodgers among contingency QBs considered by injury-plagued Giants",
-      "href": "/nfl/story/_/id/50919778/source-aaron-rodgers-qbs-considered-giants"
     },
     {
       "league": "NBA",
