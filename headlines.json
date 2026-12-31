@@ -1,7 +1,32 @@
 {
   "source": "ESPN league news feeds",
-  "refreshedAt": "2026-12-31T08:37:11Z",
+  "refreshedAt": "2026-12-31T16:44:17Z",
   "items": [
+    {
+      "league": "NHL",
+      "headline": "Source: Lightning's Nikita Kucherov willing to miss rest of season",
+      "href": "/nhl/story/_/id/50930019/source-mvp-nikita-kucherov-willing-miss-rest-season"
+    },
+    {
+      "league": "NFL",
+      "headline": "Bengals can clinch AFC North, snap 3-year playoff drought",
+      "href": "/nfl/story/_/id/50922447/bengals-afc-north-clinch-ravens"
+    },
+    {
+      "league": "NFL",
+      "headline": "Source: Falcons' Pearce held out of practice for violating team policies",
+      "href": "/nfl/story/_/id/50929617/source-discipline-falcons-pearce-unrelated-pending-case"
+    },
+    {
+      "league": "NFL",
+      "headline": "Bengals RG Dalton Risner hospitalized after emergency surgery for knee infection",
+      "href": "/nfl/story/_/id/50929118/bengals-rg-dalton-risner-hospitalized-knee-infection"
+    },
+    {
+      "league": "NFL",
+      "headline": "Sources: Giants explored reunion with QB Jones, who opted to stay in Atlanta",
+      "href": "/nfl/story/_/id/50928261/sources-giants-explored-reunion-former-qb-daniel-jones"
+    },
     {
       "league": "NHL",
       "headline": "Which NHL coaches have the most wins in history?",
@@ -46,31 +71,6 @@
       "league": "NFL",
       "headline": "Saints QB Tyler Shough placed on IR, to remain starter in '27, says Kellen Moore",
       "href": "/nfl/story/_/id/50923654/saints-qb-shough-placed-ir-remain-starter-2027"
-    },
-    {
-      "league": "NFL",
-      "headline": "Rams' Stetson Bennett suspended by NFL for two games for PED policy violation",
-      "href": "/nfl/story/_/id/50922646/rams-qb-stetson-bennett-suspended-two-games-nfl"
-    },
-    {
-      "league": "NFL",
-      "headline": "Bengals RB Chase Brown set to return for potential AFC North clincher vs. Ravens",
-      "href": "/nfl/story/_/id/50922126/bengals-rb-chase-brown-set-return-vs-ravens"
-    },
-    {
-      "league": "NFL",
-      "headline": "Packers' Zaire Franklin fined by NFL, not suspended for Kyle Monangai leg grab",
-      "href": "/nfl/story/_/id/50922210/zaire-franklin-fined-not-suspended-kyle-monangai-grab"
-    },
-    {
-      "league": "NFL",
-      "headline": "Sirianni declines to say if he's received assurances from Eagles on job status",
-      "href": "/nfl/story/_/id/50921202/sirianni-declines-say-received-reassurances-eagles"
-    },
-    {
-      "league": "NFL",
-      "headline": "Colts LT Bernhard Raimann won't play again in 2026 due to lingering hip injury",
-      "href": "/nfl/story/_/id/50921528/colts-shut-bernhard-raimann-left-tackle-faces-hip-surgery"
     }
   ]
 }
