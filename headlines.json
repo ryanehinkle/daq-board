@@ -1,7 +1,42 @@
 {
   "source": "ESPN league news feeds",
-  "refreshedAt": "2026-12-31T16:44:17Z",
+  "refreshedAt": "2026-12-31T22:17:48Z",
   "items": [
+    {
+      "league": "NBA",
+      "headline": "Sources: Warriors lose Podziemski for at least 2 weeks due to oblique strain",
+      "href": "/nba/story/_/id/50932377/warriors-podziemski-two-weeks-oblique-strain"
+    },
+    {
+      "league": "NFL",
+      "headline": "Cowboys' George Pickens says punctuality questions to be kept in-house",
+      "href": "/nfl/story/_/id/50932344/george-pickens-talks-punctuality-status-cowboys"
+    },
+    {
+      "league": "NFL",
+      "headline": "Falcons release James Pearce after 2 fights with teammate Za'Darius Smith",
+      "href": "/nfl/story/_/id/50930690/sources-falcons-release-pearce-fights-teammate"
+    },
+    {
+      "league": "NFL",
+      "headline": "Chiefs WR Worthy (shoulder) out vs. Chargers, missing first game of season",
+      "href": "/nfl/story/_/id/50931954/chiefs-wr-worthy-shoulder-chargers"
+    },
+    {
+      "league": "NFL",
+      "headline": "Vikings, with glut of QBs, waive veteran Carson Wentz",
+      "href": "/nfl/story/_/id/50931510/vikings-glut-qbs-waive-veteran-carson-wentz"
+    },
+    {
+      "league": "NBA",
+      "headline": "Sources: Kushner, Iger sign definitive $12.5B purchase agreement for Lakers",
+      "href": "/nba/story/_/id/50930925/kushner-iger-sign-purchase-agreement-lakers"
+    },
+    {
+      "league": "NHL",
+      "headline": "Nikita Kucherov matchmaker: 8 possible trades for the reigning NHL MVP",
+      "href": "/nhl/story/_/id/50928947/nhl-2026-27-nikita-kucherov-trade-teams-lightning-prospects-draft-picks-rumors-buzz"
+    },
     {
       "league": "NHL",
       "headline": "Source: Lightning's Nikita Kucherov willing to miss rest of season",
@@ -9,12 +44,7 @@
     },
     {
       "league": "NFL",
-      "headline": "Bengals can clinch AFC North, snap 3-year playoff drought",
-      "href": "/nfl/story/_/id/50922447/bengals-afc-north-clinch-ravens"
-    },
-    {
-      "league": "NFL",
-      "headline": "Source: Falcons' Pearce held out of practice for violating team policies",
+      "headline": "Source: Falcons' Pearce misses practice for violating team policies, out Sunday",
       "href": "/nfl/story/_/id/50929617/source-discipline-falcons-pearce-unrelated-pending-case"
     },
     {
@@ -23,54 +53,14 @@
       "href": "/nfl/story/_/id/50929118/bengals-rg-dalton-risner-hospitalized-knee-infection"
     },
     {
-      "league": "NFL",
-      "headline": "Sources: Giants explored reunion with QB Jones, who opted to stay in Atlanta",
-      "href": "/nfl/story/_/id/50928261/sources-giants-explored-reunion-former-qb-daniel-jones"
-    },
-    {
       "league": "NHL",
       "headline": "Which NHL coaches have the most wins in history?",
       "href": "/nhl/story/_/id/48431082/which-nhl-coaches-most-wins-history"
     },
     {
       "league": "NBA",
-      "headline": "Rockets' Kevin Durant, Fred VanVleet sit out loss to Warriors",
-      "href": "/nba/story/_/id/50923142/rockets-durant-vanvleet-sit-wednesday-vs-warriors"
-    },
-    {
-      "league": "NBA",
-      "headline": "76ers rule out LeBron James, Joel Embiid ahead of loss to Suns",
-      "href": "/nba/story/_/id/50922635/76ers-rule-lebron-embiid-wednesday-night-vs-suns"
-    },
-    {
-      "league": "NFL",
-      "headline": "49ers lead NFL with 10 Pro Bowl picks; Panthers among seven teams shut out",
-      "href": "/nfl/story/_/id/50925986/49ers-lead-nfl-10-pro-bowl-picks-bengals-land-seven"
-    },
-    {
-      "league": "NFL",
-      "headline": "2027 Pro Bowl contract incentives: Who will cash in?",
-      "href": "/nfl/story/_/id/50922319/2027-nfl-pro-bowl-contract-incentives-cash-in"
-    },
-    {
-      "league": "NBA",
       "headline": "Pistons center Jalen Duren returns from injury vs. Pelicans",
       "href": "/nba/story/_/id/50923822/pistons-center-jalen-duren-return-wednesday-vs-pelicans"
-    },
-    {
-      "league": "NFL",
-      "headline": "Lions' Jahmyr Gibbs (hip) off injury report, on track for showdown with Bears",
-      "href": "/nfl/story/_/id/50924521/lions-jahmyr-gibbs-track-nfc-north-showdown-vs-bears"
-    },
-    {
-      "league": "NHL",
-      "headline": "Lightning suspend Kucherov until 'suitable trade' can be made",
-      "href": "/nhl/story/_/id/50922850/lightning-suspend-kucherov-suitable-trade-made"
-    },
-    {
-      "league": "NFL",
-      "headline": "Saints QB Tyler Shough placed on IR, to remain starter in '27, says Kellen Moore",
-      "href": "/nfl/story/_/id/50923654/saints-qb-shough-placed-ir-remain-starter-2027"
     }
   ]
 }
