@@ -1,7 +1,37 @@
 {
   "source": "ESPN league news feeds",
-  "refreshedAt": "2026-12-31T01:42:11Z",
+  "refreshedAt": "2026-12-31T08:37:11Z",
   "items": [
+    {
+      "league": "NHL",
+      "headline": "Which NHL coaches have the most wins in history?",
+      "href": "/nhl/story/_/id/48431082/which-nhl-coaches-most-wins-history"
+    },
+    {
+      "league": "NBA",
+      "headline": "Rockets' Kevin Durant, Fred VanVleet sit out loss to Warriors",
+      "href": "/nba/story/_/id/50923142/rockets-durant-vanvleet-sit-wednesday-vs-warriors"
+    },
+    {
+      "league": "NBA",
+      "headline": "76ers rule out LeBron James, Joel Embiid ahead of loss to Suns",
+      "href": "/nba/story/_/id/50922635/76ers-rule-lebron-embiid-wednesday-night-vs-suns"
+    },
+    {
+      "league": "NFL",
+      "headline": "49ers lead NFL with 10 Pro Bowl picks; Panthers among seven teams shut out",
+      "href": "/nfl/story/_/id/50925986/49ers-lead-nfl-10-pro-bowl-picks-bengals-land-seven"
+    },
+    {
+      "league": "NFL",
+      "headline": "2027 Pro Bowl contract incentives: Who will cash in?",
+      "href": "/nfl/story/_/id/50922319/2027-nfl-pro-bowl-contract-incentives-cash-in"
+    },
+    {
+      "league": "NBA",
+      "headline": "Pistons center Jalen Duren returns from injury vs. Pelicans",
+      "href": "/nba/story/_/id/50923822/pistons-center-jalen-duren-return-wednesday-vs-pelicans"
+    },
     {
       "league": "NFL",
       "headline": "Lions' Jahmyr Gibbs (hip) off injury report, on track for showdown with Bears",
@@ -13,29 +43,14 @@
       "href": "/nhl/story/_/id/50922850/lightning-suspend-kucherov-suitable-trade-made"
     },
     {
-      "league": "NBA",
-      "headline": "Pistons center Jalen Duren to return Wednesday vs. Pelicans",
-      "href": "/nba/story/_/id/50923822/pistons-center-jalen-duren-return-wednesday-vs-pelicans"
-    },
-    {
       "league": "NFL",
       "headline": "Saints QB Tyler Shough placed on IR, to remain starter in '27, says Kellen Moore",
       "href": "/nfl/story/_/id/50923654/saints-qb-shough-placed-ir-remain-starter-2027"
     },
     {
-      "league": "NBA",
-      "headline": "Rockets' Kevin Durant, Fred VanVleet to sit out Wednesday against Warriors",
-      "href": "/nba/story/_/id/50923142/rockets-durant-vanvleet-sit-wednesday-vs-warriors"
-    },
-    {
       "league": "NFL",
       "headline": "Rams' Stetson Bennett suspended by NFL for two games for PED policy violation",
       "href": "/nfl/story/_/id/50922646/rams-qb-stetson-bennett-suspended-two-games-nfl"
-    },
-    {
-      "league": "NBA",
-      "headline": "76ers rule out LeBron, Embiid vs. Suns; Brown no longer on injury report",
-      "href": "/nba/story/_/id/50922635/76ers-rule-lebron-embiid-wednesday-night-vs-suns"
     },
     {
       "league": "NFL",
@@ -56,16 +71,6 @@
       "league": "NFL",
       "headline": "Colts LT Bernhard Raimann won't play again in 2026 due to lingering hip injury",
       "href": "/nfl/story/_/id/50921528/colts-shut-bernhard-raimann-left-tackle-faces-hip-surgery"
-    },
-    {
-      "league": "NFL",
-      "headline": "Falcons RB Bijan Robinson says he'll return from knee injury, play in Week 17",
-      "href": "/nfl/story/_/id/50921171/falcons-bijan-robinson-says-play-week-17-vs-saints"
-    },
-    {
-      "league": "NBA",
-      "headline": "Luka Doncic returns to lineup in style, scores 40 as Lakers knock off Rockets",
-      "href": "/nba/story/_/id/50918357/luka-doncic-returns-style-drops-40-lakers-top-rockets"
     }
   ]
 }
