@@ -1,11 +1,21 @@
 {
   "source": "ESPN league news feeds",
-  "refreshedAt": "2026-12-31T22:17:48Z",
+  "refreshedAt": "2027-01-01T02:53:26Z",
   "items": [
     {
+      "league": "NFL",
+      "headline": "Sources: 49ers expected to be without Christian McCaffrey (kidney) vs. Eagles",
+      "href": "/nfl/story/_/id/50933338/sources-49ers-christian-mccaffrey-likely-vs-eagles"
+    },
+    {
+      "league": "NFL",
+      "headline": "Falcons release James Pearce after 2 fights with teammate Za'Darius Smith",
+      "href": "/nfl/story/_/id/50930690/sources-falcons-release-pearce-fights-teammate"
+    },
+    {
       "league": "NBA",
-      "headline": "Sources: Warriors lose Podziemski for at least 2 weeks due to oblique strain",
-      "href": "/nba/story/_/id/50932377/warriors-podziemski-two-weeks-oblique-strain"
+      "headline": "Sources: Kushner, Iger sign definitive $12.5B purchase agreement for Lakers",
+      "href": "/nba/story/_/id/50930925/kushner-iger-sign-purchase-agreement-lakers"
     },
     {
       "league": "NFL",
@@ -13,9 +23,24 @@
       "href": "/nfl/story/_/id/50932344/george-pickens-talks-punctuality-status-cowboys"
     },
     {
+      "league": "NBA",
+      "headline": "Sources: Kristaps Porzingis to forgo nearly $20M in buyout with Wizards",
+      "href": "/nba/story/_/id/50933215/kristaps-porzingis-forgo-nearly-20m-buyout-wizards"
+    },
+    {
+      "league": "NBA",
+      "headline": "'Forever grateful' Warriors plan to retire Draymond Green's No. 23 jersey",
+      "href": "/nba/story/_/id/50933236/warriors-plan-retire-draymond-green-no-23-jersey"
+    },
+    {
       "league": "NFL",
-      "headline": "Falcons release James Pearce after 2 fights with teammate Za'Darius Smith",
-      "href": "/nfl/story/_/id/50930690/sources-falcons-release-pearce-fights-teammate"
+      "headline": "Packers' Franklin hasn't heard from Monangai since reaching out",
+      "href": "/nfl/story/_/id/50932518/packers-franklin-monangai-wellness-check"
+    },
+    {
+      "league": "NBA",
+      "headline": "Sources: Warriors lose Podziemski for at least 2 weeks due to oblique strain",
+      "href": "/nba/story/_/id/50932377/warriors-podziemski-two-weeks-oblique-strain"
     },
     {
       "league": "NFL",
@@ -28,11 +53,6 @@
       "href": "/nfl/story/_/id/50931510/vikings-glut-qbs-waive-veteran-carson-wentz"
     },
     {
-      "league": "NBA",
-      "headline": "Sources: Kushner, Iger sign definitive $12.5B purchase agreement for Lakers",
-      "href": "/nba/story/_/id/50930925/kushner-iger-sign-purchase-agreement-lakers"
-    },
-    {
       "league": "NHL",
       "headline": "Nikita Kucherov matchmaker: 8 possible trades for the reigning NHL MVP",
       "href": "/nhl/story/_/id/50928947/nhl-2026-27-nikita-kucherov-trade-teams-lightning-prospects-draft-picks-rumors-buzz"
@@ -43,24 +63,9 @@
       "href": "/nhl/story/_/id/50930019/source-mvp-nikita-kucherov-willing-miss-rest-season"
     },
     {
-      "league": "NFL",
-      "headline": "Source: Falcons' Pearce misses practice for violating team policies, out Sunday",
-      "href": "/nfl/story/_/id/50929617/source-discipline-falcons-pearce-unrelated-pending-case"
-    },
-    {
-      "league": "NFL",
-      "headline": "Bengals RG Dalton Risner hospitalized after emergency surgery for knee infection",
-      "href": "/nfl/story/_/id/50929118/bengals-rg-dalton-risner-hospitalized-knee-infection"
-    },
-    {
       "league": "NHL",
       "headline": "Which NHL coaches have the most wins in history?",
       "href": "/nhl/story/_/id/48431082/which-nhl-coaches-most-wins-history"
-    },
-    {
-      "league": "NBA",
-      "headline": "Pistons center Jalen Duren returns from injury vs. Pelicans",
-      "href": "/nba/story/_/id/50923822/pistons-center-jalen-duren-return-wednesday-vs-pelicans"
     }
   ]
 }
