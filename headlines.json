@@ -1,7 +1,27 @@
 {
   "source": "ESPN league news feeds",
-  "refreshedAt": "2027-01-01T10:32:42Z",
+  "refreshedAt": "2027-01-01T18:28:05Z",
   "items": [
+    {
+      "league": "NFL",
+      "headline": "Source: WR Jennings to make Commanders' debut vs. Jaguars",
+      "href": "/nfl/story/_/id/50939231/source-wr-jennings-make-commanders-debut-vs-jaguars"
+    },
+    {
+      "league": "NFL",
+      "headline": "WR CeeDee Lamb not expected to clear protocol ahead of Giants game, coach says",
+      "href": "/nfl/story/_/id/50938742/wr-ceedee-lamb-not-expected-clear-concussion-protocol"
+    },
+    {
+      "league": "NBA",
+      "headline": "'Forever grateful' Warriors plan to retire Draymond Green's No. 23 jersey",
+      "href": "/nba/story/_/id/50933236/warriors-plan-retire-draymond-green-no-23-jersey"
+    },
+    {
+      "league": "NFL",
+      "headline": "Tennessee Titans to hand out Nissan Stadium replica in final game at stadium",
+      "href": "/nfl/story/_/id/50935269/nissan-stadium-final-game-replica"
+    },
     {
       "league": "NFL",
       "headline": "Bengals pull off OT stunner against Ravens to clinch AFC North",
@@ -13,44 +33,9 @@
       "href": "/nhl/story/_/id/50934736/trocheck-late-goal-mammoth-avs-winter-classic"
     },
     {
-      "league": "NFL",
-      "headline": "Sources: 49ers expected to be without Christian McCaffrey (kidney) vs. Eagles",
-      "href": "/nfl/story/_/id/50933338/sources-49ers-christian-mccaffrey-likely-vs-eagles"
-    },
-    {
-      "league": "NFL",
-      "headline": "Cowboys' George Pickens says punctuality questions to be kept in-house",
-      "href": "/nfl/story/_/id/50932344/george-pickens-talks-punctuality-status-cowboys"
-    },
-    {
       "league": "NBA",
       "headline": "Sources: Kristaps Porzingis to forgo nearly $20M in buyout with Wizards",
       "href": "/nba/story/_/id/50933215/kristaps-porzingis-forgo-nearly-20m-buyout-wizards"
-    },
-    {
-      "league": "NBA",
-      "headline": "'Forever grateful' Warriors plan to retire Draymond Green's No. 23 jersey",
-      "href": "/nba/story/_/id/50933236/warriors-plan-retire-draymond-green-no-23-jersey"
-    },
-    {
-      "league": "NFL",
-      "headline": "Packers' Franklin hasn't heard from Monangai since reaching out",
-      "href": "/nfl/story/_/id/50932518/packers-franklin-monangai-wellness-check"
-    },
-    {
-      "league": "NFL",
-      "headline": "Chiefs WR Worthy (shoulder) out vs. Chargers, missing first game of season",
-      "href": "/nfl/story/_/id/50931954/chiefs-wr-worthy-shoulder-chargers"
-    },
-    {
-      "league": "NFL",
-      "headline": "Vikings, with glut of QBs, waive veteran Carson Wentz",
-      "href": "/nfl/story/_/id/50931510/vikings-glut-qbs-waive-veteran-carson-wentz"
-    },
-    {
-      "league": "NHL",
-      "headline": "Nikita Kucherov matchmaker: 8 possible trades for the reigning NHL MVP",
-      "href": "/nhl/story/_/id/50928947/nhl-2026-27-nikita-kucherov-trade-teams-lightning-prospects-draft-picks-rumors-buzz"
     }
   ]
 }
