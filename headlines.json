@@ -1,11 +1,16 @@
 {
   "source": "ESPN league news feeds",
-  "refreshedAt": "2027-01-02T05:51:03Z",
+  "refreshedAt": "2027-01-02T12:42:05Z",
   "items": [
     {
       "league": "NBA",
       "headline": "Steph Curry, Steve Kerr not part of Warriors' decision to trade Draymond Green",
       "href": "/nba/story/_/id/50942653/steph-curry-steve-kerr-warriors-trade-draymond-green"
+    },
+    {
+      "league": "NFL",
+      "headline": "Lions' Jack Campbell gives positive update on health in wake of neck injury",
+      "href": "/nfl/story/_/id/50940981/lions-jack-campbell-gives-positive-update-health"
     },
     {
       "league": "NBA",
@@ -21,11 +26,6 @@
       "league": "NBA",
       "headline": "Warriors GM says Kristaps Porzingis' no-show was a 'lowbrow move'",
       "href": "/nba/story/_/id/50940501/warriors-gm-says-kristaps-porzingis-no-show-was-low-brow"
-    },
-    {
-      "league": "NFL",
-      "headline": "Lions' Jack Campbell gives positive update on health in wake of neck injury",
-      "href": "/nfl/story/_/id/50940981/lions-jack-campbell-gives-positive-update-health"
     },
     {
       "league": "NHL",
