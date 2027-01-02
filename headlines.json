@@ -1,6 +1,6 @@
 {
   "source": "ESPN league news feeds",
-  "refreshedAt": "2027-01-02T12:42:05Z",
+  "refreshedAt": "2027-01-02T18:44:49Z",
   "items": [
     {
       "league": "NBA",
@@ -21,11 +21,6 @@
       "league": "NBA",
       "headline": "Nuggets' Kris Dunn suspended 1 game for 'forcibly' hitting Rudy Gobert in face",
       "href": "/nba/story/_/id/50942409/nuggets-kris-dunn-suspended-1-game-nba"
-    },
-    {
-      "league": "NBA",
-      "headline": "Warriors GM says Kristaps Porzingis' no-show was a 'lowbrow move'",
-      "href": "/nba/story/_/id/50940501/warriors-gm-says-kristaps-porzingis-no-show-was-low-brow"
     },
     {
       "league": "NHL",
@@ -71,6 +66,11 @@
       "league": "NFL",
       "headline": "Falcons RB Robinson, WR London to play; no injury designation for DE Smith",
       "href": "/nfl/story/_/id/50939346/falcons-rb-robinson-wr-london-de-smith-play-vs-saints"
+    },
+    {
+      "league": "NFL",
+      "headline": "Source: WR Jennings to make Commanders debut vs. Jaguars",
+      "href": "/nfl/story/_/id/50939231/source-wr-jennings-make-commanders-debut-vs-jaguars"
     }
   ]
 }
