@@ -1,11 +1,26 @@
 {
   "source": "ESPN league news feeds",
-  "refreshedAt": "2027-01-01T23:59:06Z",
+  "refreshedAt": "2027-01-02T05:51:03Z",
   "items": [
     {
-      "league": "NFL",
-      "headline": "Seahawks' Zach Charbonnet set to return vs. Panthers",
-      "href": "/nfl/story/_/id/50940991/seahawks-zach-charbonnet-set-return-vs-panthers"
+      "league": "NBA",
+      "headline": "Steph Curry, Steve Kerr not part of Warriors' decision to trade Draymond Green",
+      "href": "/nba/story/_/id/50942653/steph-curry-steve-kerr-warriors-trade-draymond-green"
+    },
+    {
+      "league": "NBA",
+      "headline": "Mavericks rule out Cooper Flagg (arm) against Rockets",
+      "href": "/nba/story/_/id/50941790/mavericks-rule-cooper-flagg-arm-rockets"
+    },
+    {
+      "league": "NBA",
+      "headline": "Nuggets' Kris Dunn suspended 1 game for 'forcibly' hitting Rudy Gobert in face",
+      "href": "/nba/story/_/id/50942409/nuggets-kris-dunn-suspended-1-game-nba"
+    },
+    {
+      "league": "NBA",
+      "headline": "Warriors GM says Kristaps Porzingis' no-show was a 'lowbrow move'",
+      "href": "/nba/story/_/id/50940501/warriors-gm-says-kristaps-porzingis-no-show-was-low-brow"
     },
     {
       "league": "NFL",
@@ -13,9 +28,19 @@
       "href": "/nfl/story/_/id/50940981/lions-jack-campbell-gives-positive-update-health"
     },
     {
-      "league": "NBA",
-      "headline": "Warriors GM says Kristaps Porzingis' no-show was a 'lowbrow move'",
-      "href": "/nba/story/_/id/50940501/warriors-gm-says-kristaps-porzingis-no-show-was-low-brow"
+      "league": "NHL",
+      "headline": "Amid trade request, NHLPA files grievance on behalf of Lightning star Kucherov",
+      "href": "/nhl/story/_/id/50941911/nhlpa-files-grievance-behalf-lightning-star-kucherov"
+    },
+    {
+      "league": "NHL",
+      "headline": "Blackhawks goalie Drew Commesso gets win against hometown Bruins",
+      "href": "/nhl/story/_/id/50941707/blackhawks-goalie-drew-commesso-win-hometown-bruins"
+    },
+    {
+      "league": "NFL",
+      "headline": "Seahawks' Zach Charbonnet set to return vs. Panthers",
+      "href": "/nfl/story/_/id/50940991/seahawks-zach-charbonnet-set-return-vs-panthers"
     },
     {
       "league": "NBA",
@@ -46,26 +71,6 @@
       "league": "NFL",
       "headline": "Falcons RB Robinson, WR London to play; no injury designation for DE Smith",
       "href": "/nfl/story/_/id/50939346/falcons-rb-robinson-wr-london-de-smith-play-vs-saints"
-    },
-    {
-      "league": "NFL",
-      "headline": "Source: WR Jennings to make Commanders debut vs. Jaguars",
-      "href": "/nfl/story/_/id/50939231/source-wr-jennings-make-commanders-debut-vs-jaguars"
-    },
-    {
-      "league": "NBA",
-      "headline": "'Forever grateful' Warriors plan to retire Draymond Green's No. 23 jersey",
-      "href": "/nba/story/_/id/50933236/warriors-plan-retire-draymond-green-no-23-jersey"
-    },
-    {
-      "league": "NFL",
-      "headline": "Tennessee Titans to hand out Nissan Stadium replica in final game at stadium",
-      "href": "/nfl/story/_/id/50935269/nissan-stadium-final-game-replica"
-    },
-    {
-      "league": "NHL",
-      "headline": "Trocheck's late tip-in lifts Mammoth over Avs in Winter Classic",
-      "href": "/nhl/story/_/id/50934736/trocheck-late-goal-mammoth-avs-winter-classic"
     }
   ]
 }
